@@ -1,0 +1,8 @@
+{
+  "steps": [
+    {
+      "take": "data/engine2d/inis/vehicles/jobgraphics.cif",
+      "from": "wonder-pl"
+    }
+  ]
+}

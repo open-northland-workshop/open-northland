@@ -1,0 +1,9 @@
+{
+  "steps": [
+    {
+      "take": "data/text/eng/hypertext/credits/fonts/font10.fnt",
+      "from": "northland-en",
+      "to": "fonts/"
+    }
+  ]
+}

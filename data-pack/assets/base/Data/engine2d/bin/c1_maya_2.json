@@ -1,0 +1,20 @@
+{
+  "steps": [
+    {
+      "run": "cultures1-sprites",
+      "take": "data_v/**",
+      "from": "cultures-1",
+      "with": {
+        "name": "c1_maya_2",
+        "frames": [
+          "maya_home 0 haus_maya -104 -131",
+          "maya_hunter 0 haus_maya -85 -107",
+          "maya_littlehomea 0 haus_maya -72 -118",
+          "maya_littlehomeb 0 haus_maya -59 -105",
+          "maya_littlehomec 0 haus_maya -72 -103",
+          "missioncd 245 data_v/fhll_data/pictures/scout.pcx -107 -203"
+        ]
+      }
+    }
+  ]
+}

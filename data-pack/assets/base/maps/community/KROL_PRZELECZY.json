@@ -1,0 +1,14 @@
+{
+  "steps": [
+    {
+      "take": "CnModMaps/KROL_PRZELECZY/**",
+      "from": "cnmod-1.3.2",
+      "to": "KROL_PRZELECZY/"
+    },
+    {
+      "take": "maps/KROL_PRZELECZY/opennorthland.json",
+      "from": "open-northland",
+      "to": "KROL_PRZELECZY/"
+    }
+  ]
+}

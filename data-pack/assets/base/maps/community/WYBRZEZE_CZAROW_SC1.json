@@ -1,0 +1,14 @@
+{
+  "steps": [
+    {
+      "take": "CnModMaps/WYBRZEZE_CZAROW_SC1/**",
+      "from": "cnmod-1.3.2",
+      "to": "WYBRZEZE_CZAROW_SC1/"
+    },
+    {
+      "take": "maps/WYBRZEZE_CZAROW_SC1/opennorthland.json",
+      "from": "open-northland",
+      "to": "WYBRZEZE_CZAROW_SC1/"
+    }
+  ]
+}

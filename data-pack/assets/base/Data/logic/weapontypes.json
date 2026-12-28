@@ -1,0 +1,8 @@
+{
+  "steps": [
+    {
+      "take": "data/logic/weapontypes.cif",
+      "from": "wonder-pl"
+    }
+  ]
+}

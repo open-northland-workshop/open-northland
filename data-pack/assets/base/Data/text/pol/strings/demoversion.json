@@ -1,0 +1,9 @@
+{
+  "steps": [
+    {
+      "take": "data/text/pol/strings/demoversion/demo.cif",
+      "from": "wonder-pl",
+      "to": "demoversion/"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "steps": [
+    {
+      "take": "data/text/eng/strings/demoversion/demo.cif",
+      "from": "northland-en",
+      "to": "demoversion/"
+    }
+  ]
+}

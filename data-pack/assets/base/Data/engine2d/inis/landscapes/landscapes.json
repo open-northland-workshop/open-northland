@@ -1,0 +1,22 @@
+{
+  "steps": [
+    {
+      "take": "data/engine2d/inis/landscapes/landscapes.cif",
+      "from": "wonder-pl"
+    },
+    {
+      "patch": "landscapes.cif",
+      "sha256": "23081e703bc1fc8bcc401857157ae575b8c4db48a58a193cc849e6ef12f19129",
+      "why": "Add landscape objects.",
+      "encoding": "cp1252",
+      "file": "landscapes.add-landscapes.patch"
+    },
+    {
+      "patch": "landscapes.cif",
+      "sha256": "4ac323f98a713bb4b9072626a85f2ec43a5eefa17acc9c0c6a5ac516ac3e80f5",
+      "why": "Add the stone wall kit and take the wall building off the construction list.",
+      "encoding": "cp1252",
+      "file": "landscapes.add-stone-walls.patch"
+    }
+  ]
+}

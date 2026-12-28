@@ -1,0 +1,9 @@
+{
+  "steps": [
+    {
+      "take": "CnModMaps/Arabskie Wyspy - wolna gra mieszana/text/rus/briefings/Fonts/font10.fnt",
+      "from": "cnmod-1.3.2",
+      "to": "fonts/"
+    }
+  ]
+}

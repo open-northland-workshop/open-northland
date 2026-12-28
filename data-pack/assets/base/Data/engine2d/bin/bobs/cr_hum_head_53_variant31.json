@@ -1,0 +1,17 @@
+{
+  "steps": [
+    {
+      "take": "data/engine2d/bin/bobs/cr_hum_head_53.bmd",
+      "from": "wonder-pl",
+      "to": "cr_hum_head_53_variant31.bmd"
+    },
+    {
+      "frames": "cr_hum_head_53_variant31.bmd",
+      "take": "graphics/sprites/byzantine/cr_hum_head_53_variant31.bmd",
+      "from": "open-northland-restricted-assets",
+      "map": [
+        "984-992 = 0-8"
+      ]
+    }
+  ]
+}

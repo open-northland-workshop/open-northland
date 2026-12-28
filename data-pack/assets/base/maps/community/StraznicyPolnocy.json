@@ -1,0 +1,638 @@
+{
+  "steps": [
+    {
+      "take": "CnModMaps/StraznicyPolnocy/**",
+      "from": "cnmod-1.3.2",
+      "to": "StraznicyPolnocy/"
+    },
+    {
+      "take": "maps/StraznicyPolnocy/opennorthland.json",
+      "from": "open-northland",
+      "to": "StraznicyPolnocy/"
+    },
+    {
+      "patch": "StraznicyPolnocy/text/eng/briefings/0500.hlt",
+      "sha256": "9e06569562e1a32948f69524344421228288949ba1d35d597adf3ad6624f4cef",
+      "why": "Speak a page the original leaves silent.",
+      "edits": [
+        "@ 4  insert: <onscreencallback:2000,500,0>"
+      ]
+    },
+    {
+      "patch": "StraznicyPolnocy/text/eng/briefings/0501.hlt",
+      "sha256": "746f074b1a8c99979cdbbb6ec0e7b09ef254878e511a59ac537afbc9b585ac97",
+      "why": "Speak a page the original leaves silent.",
+      "edits": [
+        "@ 5  insert: <onscreencallback:2000,501,0>"
+      ]
+    },
+    {
+      "patch": "StraznicyPolnocy/text/eng/briefings/0502.hlt",
+      "sha256": "62f20adcc504b221566669597617f66465b95eb03ca142dd3805d8697e4dbdee",
+      "why": "Speak a page the original leaves silent.",
+      "edits": [
+        "@ 4  insert: <onscreencallback:2000,502,0>"
+      ]
+    },
+    {
+      "patch": "StraznicyPolnocy/text/eng/briefings/0503.hlt",
+      "sha256": "25a85b27da0bc9a33c13a45e8bfff84cb1fbec17e0d4dfaa00fd2ec1e2f3de50",
+      "why": "Speak a page the original leaves silent.",
+      "edits": [
+        "@ 5  insert: <onscreencallback:2000,503,0>"
+      ]
+    },
+    {
+      "patch": "StraznicyPolnocy/text/eng/briefings/0504.hlt",
+      "sha256": "160cb6d45398f25431f8e0e49180a6d28ad7a202f98635398fbf39ba7150ab24",
+      "why": "Speak a page the original leaves silent.",
+      "edits": [
+        "@ 4  insert: <onscreencallback:2000,504,0>"
+      ]
+    },
+    {
+      "patch": "StraznicyPolnocy/text/eng/briefings/0505.hlt",
+      "sha256": "a8440b3662ea0a5d4ce0a7c90d54767bb9228bbf3b1ecd289b912f9f589873cc",
+      "why": "Speak a page the original leaves silent.",
+      "edits": [
+        "@ 4  insert: <onscreencallback:2000,505,0>"
+      ]
+    },
+    {
+      "patch": "StraznicyPolnocy/text/eng/briefings/0506.hlt",
+      "sha256": "7c10e8f3d398362a3fbbfe8e1d1bd38d01722662448643e7aa6ed5f47eef37c7",
+      "why": "Speak a page the original leaves silent.",
+      "edits": [
+        "@ 4  insert: <onscreencallback:2000,506,0>"
+      ]
+    },
+    {
+      "patch": "StraznicyPolnocy/text/eng/briefings/0507.hlt",
+      "sha256": "2718092fbc72dc4b520eeebb95abce122cfd0467f308fdad0750e85399a3dfec",
+      "why": "Speak a page the original leaves silent.",
+      "edits": [
+        "@ 4  insert: <onscreencallback:2000,507,0>"
+      ]
+    },
+    {
+      "patch": "StraznicyPolnocy/text/eng/briefings/0508.hlt",
+      "sha256": "2dbd77f1c9493c4becacd34a2d793096925521b16d8302afb81b231ff73b3be4",
+      "why": "Speak a page the original leaves silent.",
+      "edits": [
+        "@ 4  insert: <onscreencallback:2000,508,0>"
+      ]
+    },
+    {
+      "patch": "StraznicyPolnocy/text/eng/briefings/0509.hlt",
+      "sha256": "bdbb78c1cc4c15f31d5d17de9d5007d525eee6f998d98fe52cac9e3a25c47439",
+      "why": "Speak a page the original leaves silent.",
+      "edits": [
+        "@ 4  insert: <onscreencallback:2000,509,0>"
+      ]
+    },
+    {
+      "patch": "StraznicyPolnocy/text/eng/briefings/0510.hlt",
+      "sha256": "e74ab674f72a41a352db1dc595b3aa0169adecfb022ec24ee7cc60384a1d5d6b",
+      "why": "Speak a page the original leaves silent.",
+      "edits": [
+        "@ 4  insert: <onscreencallback:2000,510,0>"
+      ]
+    },
+    {
+      "patch": "StraznicyPolnocy/text/eng/briefings/0511.hlt",
+      "sha256": "ec199f158ba0763d5e1cfe3aabe6de719f22074b99c9e8652e386481d74d2dab",
+      "why": "Speak a page the original leaves silent.",
+      "edits": [
+        "@ 4  insert: <onscreencallback:2000,511,0>"
+      ]
+    },
+    {
+      "patch": "StraznicyPolnocy/text/eng/briefings/0512.hlt",
+      "sha256": "41fde677c7a66ed4f14bafab4b40c8f0d60cf72bc4d37f6e4291744b2864858f",
+      "why": "Speak a page the original leaves silent.",
+      "edits": [
+        "@ 4  insert: <onscreencallback:2000,512,0>"
+      ]
+    },
+    {
+      "patch": "StraznicyPolnocy/text/eng/briefings/0513.hlt",
+      "sha256": "6aab0b62f0591b71fde139d2cbcb60371beafb64dfb3bd61928b009d28887cab",
+      "why": "Speak a page the original leaves silent.",
+      "edits": [
+        "@ 4  insert: <onscreencallback:2000,513,0>"
+      ]
+    },
+    {
+      "patch": "StraznicyPolnocy/text/eng/briefings/0514.hlt",
+      "sha256": "5e4f3b67de36544aa6dadcca7ab92e0144f5cbdc5c88f6f3a8d3f627940595c7",
+      "why": "Speak a page the original leaves silent.",
+      "edits": [
+        "@ 4  insert: <onscreencallback:2000,514,0>"
+      ]
+    },
+    {
+      "patch": "StraznicyPolnocy/text/eng/briefings/0515.hlt",
+      "sha256": "68e27d79d8cf52da6c9eb880aeb4a4ea2e2eafc8ffeb4cd67081fd7e3132f852",
+      "why": "Speak a page the original leaves silent.",
+      "edits": [
+        "@ 4  insert: <onscreencallback:2000,515,0>"
+      ]
+    },
+    {
+      "patch": "StraznicyPolnocy/text/eng/briefings/0516.hlt",
+      "sha256": "e40b8a3d04124262b9942790872efce111c5561ac9051b4da26c02ddaef420c0",
+      "why": "Speak a page the original leaves silent.",
+      "edits": [
+        "@ 4  insert: <onscreencallback:2000,516,0>"
+      ]
+    },
+    {
+      "patch": "StraznicyPolnocy/text/eng/briefings/0517.hlt",
+      "sha256": "505fc4976f562937ee4e3fa11282b0032c3f99e98400713865d411ad7c7ba031",
+      "why": "Speak a page the original leaves silent.",
+      "edits": [
+        "@ 4  insert: <onscreencallback:2000,517,0>"
+      ]
+    },
+    {
+      "patch": "StraznicyPolnocy/text/eng/briefings/0518.hlt",
+      "sha256": "fc48e047721a2d58dbcac6d0bcce071b503e8e173a0185a21b293ff4103fbbdb",
+      "why": "Speak a page the original leaves silent.",
+      "edits": [
+        "@ 4  insert: <onscreencallback:2000,518,0>"
+      ]
+    },
+    {
+      "patch": "StraznicyPolnocy/text/eng/briefings/0519.hlt",
+      "sha256": "cbf238ab09d617bb3249a7108c51352aa0d7fb70f95ae65b8e91e52502fe8dd1",
+      "why": "Speak a page the original leaves silent.",
+      "edits": [
+        "@ 4  insert: <onscreencallback:2000,519,0>"
+      ]
+    },
+    {
+      "patch": "StraznicyPolnocy/text/eng/briefings/0520.hlt",
+      "sha256": "be64f6ac2800f74cff34fa81e3c0f8ca2621e72a45423c7e5b138234156d390a",
+      "why": "Speak a page the original leaves silent.",
+      "edits": [
+        "@ 5  insert: <onscreencallback:2000,520,0>"
+      ]
+    },
+    {
+      "patch": "StraznicyPolnocy/text/eng/briefings/0521.hlt",
+      "sha256": "a38c5d8a3f07b3ccd4db7a3f617aea5bc3c14b0a6c43100748696d4ab9f61d9b",
+      "why": "Speak a page the original leaves silent.",
+      "edits": [
+        "@ 4  insert: <onscreencallback:2000,521,0>"
+      ]
+    },
+    {
+      "patch": "StraznicyPolnocy/text/eng/briefings/0522.hlt",
+      "sha256": "2fbffbe221eec6fcfbd429da93d046378c06977af2cdc4c1097c7b47ad38615b",
+      "why": "Speak a page the original leaves silent.",
+      "edits": [
+        "@ 5  insert: <onscreencallback:2000,522,0>"
+      ]
+    },
+    {
+      "patch": "StraznicyPolnocy/text/eng/briefings/0523.hlt",
+      "sha256": "ed29c8298b60a33b9494cdf1deb4394f47bcd7f6020546eb5c51dfd7fa74a578",
+      "why": "Speak a page the original leaves silent.",
+      "edits": [
+        "@ 4  insert: <onscreencallback:2000,523,0>"
+      ]
+    },
+    {
+      "patch": "StraznicyPolnocy/text/eng/briefings/0524.hlt",
+      "sha256": "396668e3f74496700c3d2294b26555a0d3bc0deb4aa5edf6ba0f5c9c006397dd",
+      "why": "Speak a page the original leaves silent.",
+      "edits": [
+        "@ 5  insert: <onscreencallback:2000,524,0>"
+      ]
+    },
+    {
+      "patch": "StraznicyPolnocy/text/eng/briefings/0525.hlt",
+      "sha256": "d6fe26044807d57c4f8c7e26f5340afb8d884f095c2686b499cdcda19046730a",
+      "why": "Speak a page the original leaves silent.",
+      "edits": [
+        "@ 5  insert: <onscreencallback:2000,525,0>"
+      ]
+    },
+    {
+      "patch": "StraznicyPolnocy/text/eng/briefings/0526.hlt",
+      "sha256": "741d687d99d039572edbe8bbcd4de228929ac0f38d71e1031b5ba7fb8bcd5c4d",
+      "why": "Speak a page the original leaves silent.",
+      "edits": [
+        "@ 5  insert: <onscreencallback:2000,526,0>"
+      ]
+    },
+    {
+      "patch": "StraznicyPolnocy/text/eng/briefings/0527.hlt",
+      "sha256": "1af38186d8986994a9361f0bc08e584a23097997375ee32878de76af9e4610dd",
+      "why": "Speak a page the original leaves silent.",
+      "edits": [
+        "@ 4  insert: <onscreencallback:2000,527,0>"
+      ]
+    },
+    {
+      "patch": "StraznicyPolnocy/text/eng/briefings/0529.hlt",
+      "sha256": "005a11fb5d57d0d3896fac595ca723c31053722a356be7fd553ba489c03b9a8f",
+      "why": "Speak a page the original leaves silent.",
+      "edits": [
+        "@ 4  insert: <onscreencallback:2000,529,0>"
+      ]
+    },
+    {
+      "patch": "StraznicyPolnocy/text/eng/briefings/0530.hlt",
+      "sha256": "1c0860f1d18e774a7bb61eba359263850d77362c43043b0e25999b650b94530a",
+      "why": "Speak a page the original leaves silent.",
+      "edits": [
+        "@ 5  insert: <onscreencallback:2000,530,0>"
+      ]
+    },
+    {
+      "patch": "StraznicyPolnocy/text/eng/briefings/0531.hlt",
+      "sha256": "43033d8406f727494a8b53ff65b457a4264a2a209fc95c53b679553b6249fbfc",
+      "why": "Speak a page the original leaves silent.",
+      "edits": [
+        "@ 4  insert: <onscreencallback:2000,531,0>"
+      ]
+    },
+    {
+      "patch": "StraznicyPolnocy/text/eng/briefings/0533.hlt",
+      "sha256": "4bf0e2abe48ae00d61db7ac5e93cdab48bbb34bea9c0a1e1330886b256f71fe9",
+      "why": "Speak a page the original leaves silent.",
+      "edits": [
+        "@ 4  insert: <onscreencallback:2000,533,0>"
+      ]
+    },
+    {
+      "patch": "StraznicyPolnocy/text/eng/briefings/0534.hlt",
+      "sha256": "2841ad16bed105ad6133cd3a53715a3f97db17d6a4cdb0e037c1c166bb66c176",
+      "why": "Speak a page the original leaves silent.",
+      "edits": [
+        "@ 4  insert: <onscreencallback:2000,534,0>"
+      ]
+    },
+    {
+      "patch": "StraznicyPolnocy/text/eng/briefings/0535.hlt",
+      "sha256": "60ae4200dd4b33d9bacd54fbef6cd16a402df2d6e2a1b15d29a31a6bb50340f3",
+      "why": "Speak a page the original leaves silent.",
+      "edits": [
+        "@ 4  insert: <onscreencallback:2000,535,0>"
+      ]
+    },
+    {
+      "patch": "StraznicyPolnocy/text/eng/briefings/0536.hlt",
+      "sha256": "c7272f65a3a65d969131843ef4be4ed7a1b5dd367d9d7dfbc8ef7c20d34e3c43",
+      "why": "Speak a page the original leaves silent.",
+      "edits": [
+        "@ 4  insert: <onscreencallback:2000,536,0>"
+      ]
+    },
+    {
+      "patch": "StraznicyPolnocy/text/eng/briefings/0537.hlt",
+      "sha256": "4117cb5b008af2855808a1450196f3fabff52219409bd570b2b174f5e6dbb4ff",
+      "why": "Speak a page the original leaves silent.",
+      "edits": [
+        "@ 5  insert: <onscreencallback:2000,537,0>"
+      ]
+    },
+    {
+      "patch": "StraznicyPolnocy/text/eng/briefings/0538.hlt",
+      "sha256": "c9c8f03bfe9499d8883006c490d78f84a399ef369378893b8d53b8a1b6abfdc4",
+      "why": "Speak a page the original leaves silent.",
+      "edits": [
+        "@ 5  insert: <onscreencallback:2000,538,0>"
+      ]
+    },
+    {
+      "patch": "StraznicyPolnocy/text/eng/briefings/0539.hlt",
+      "sha256": "dffc803edb5f5c39a51c2dcfcb3b9d5c8b88da136a2dcbd741986d282e787e3b",
+      "why": "Speak a page the original leaves silent.",
+      "edits": [
+        "@ 5  insert: <onscreencallback:2000,539,0>"
+      ]
+    },
+    {
+      "patch": "StraznicyPolnocy/text/eng/briefings/0540.hlt",
+      "sha256": "9248ebdbe313b80a85a53cdaf77660aa5cdaa6a795f1be47fe0b6aa74c28ceef",
+      "why": "Speak a page the original leaves silent.",
+      "edits": [
+        "@ 4  insert: <onscreencallback:2000,540,0>"
+      ]
+    },
+    {
+      "patch": "StraznicyPolnocy/text/pol/briefings/0500.hlt",
+      "sha256": "9e06569562e1a32948f69524344421228288949ba1d35d597adf3ad6624f4cef",
+      "why": "Speak a page the original leaves silent.",
+      "edits": [
+        "@ 4  insert: <onscreencallback:2000,500,0>"
+      ]
+    },
+    {
+      "patch": "StraznicyPolnocy/text/pol/briefings/0501.hlt",
+      "sha256": "746f074b1a8c99979cdbbb6ec0e7b09ef254878e511a59ac537afbc9b585ac97",
+      "why": "Speak a page the original leaves silent.",
+      "edits": [
+        "@ 5  insert: <onscreencallback:2000,501,0>"
+      ]
+    },
+    {
+      "patch": "StraznicyPolnocy/text/pol/briefings/0502.hlt",
+      "sha256": "62f20adcc504b221566669597617f66465b95eb03ca142dd3805d8697e4dbdee",
+      "why": "Speak a page the original leaves silent.",
+      "edits": [
+        "@ 4  insert: <onscreencallback:2000,502,0>"
+      ]
+    },
+    {
+      "patch": "StraznicyPolnocy/text/pol/briefings/0503.hlt",
+      "sha256": "25a85b27da0bc9a33c13a45e8bfff84cb1fbec17e0d4dfaa00fd2ec1e2f3de50",
+      "why": "Speak a page the original leaves silent.",
+      "edits": [
+        "@ 5  insert: <onscreencallback:2000,503,0>"
+      ]
+    },
+    {
+      "patch": "StraznicyPolnocy/text/pol/briefings/0504.hlt",
+      "sha256": "160cb6d45398f25431f8e0e49180a6d28ad7a202f98635398fbf39ba7150ab24",
+      "why": "Speak a page the original leaves silent.",
+      "edits": [
+        "@ 4  insert: <onscreencallback:2000,504,0>"
+      ]
+    },
+    {
+      "patch": "StraznicyPolnocy/text/pol/briefings/0505.hlt",
+      "sha256": "a8440b3662ea0a5d4ce0a7c90d54767bb9228bbf3b1ecd289b912f9f589873cc",
+      "why": "Speak a page the original leaves silent.",
+      "edits": [
+        "@ 4  insert: <onscreencallback:2000,505,0>"
+      ]
+    },
+    {
+      "patch": "StraznicyPolnocy/text/pol/briefings/0506.hlt",
+      "sha256": "7c10e8f3d398362a3fbbfe8e1d1bd38d01722662448643e7aa6ed5f47eef37c7",
+      "why": "Speak a page the original leaves silent.",
+      "edits": [
+        "@ 4  insert: <onscreencallback:2000,506,0>"
+      ]
+    },
+    {
+      "patch": "StraznicyPolnocy/text/pol/briefings/0507.hlt",
+      "sha256": "2718092fbc72dc4b520eeebb95abce122cfd0467f308fdad0750e85399a3dfec",
+      "why": "Speak a page the original leaves silent.",
+      "edits": [
+        "@ 4  insert: <onscreencallback:2000,507,0>"
+      ]
+    },
+    {
+      "patch": "StraznicyPolnocy/text/pol/briefings/0508.hlt",
+      "sha256": "2dbd77f1c9493c4becacd34a2d793096925521b16d8302afb81b231ff73b3be4",
+      "why": "Speak a page the original leaves silent.",
+      "edits": [
+        "@ 4  insert: <onscreencallback:2000,508,0>"
+      ]
+    },
+    {
+      "patch": "StraznicyPolnocy/text/pol/briefings/0509.hlt",
+      "sha256": "bdbb78c1cc4c15f31d5d17de9d5007d525eee6f998d98fe52cac9e3a25c47439",
+      "why": "Speak a page the original leaves silent.",
+      "edits": [
+        "@ 4  insert: <onscreencallback:2000,509,0>"
+      ]
+    },
+    {
+      "patch": "StraznicyPolnocy/text/pol/briefings/0510.hlt",
+      "sha256": "e74ab674f72a41a352db1dc595b3aa0169adecfb022ec24ee7cc60384a1d5d6b",
+      "why": "Speak a page the original leaves silent.",
+      "edits": [
+        "@ 4  insert: <onscreencallback:2000,510,0>"
+      ]
+    },
+    {
+      "patch": "StraznicyPolnocy/text/pol/briefings/0511.hlt",
+      "sha256": "ec199f158ba0763d5e1cfe3aabe6de719f22074b99c9e8652e386481d74d2dab",
+      "why": "Speak a page the original leaves silent.",
+      "edits": [
+        "@ 4  insert: <onscreencallback:2000,511,0>"
+      ]
+    },
+    {
+      "patch": "StraznicyPolnocy/text/pol/briefings/0512.hlt",
+      "sha256": "41fde677c7a66ed4f14bafab4b40c8f0d60cf72bc4d37f6e4291744b2864858f",
+      "why": "Speak a page the original leaves silent.",
+      "edits": [
+        "@ 4  insert: <onscreencallback:2000,512,0>"
+      ]
+    },
+    {
+      "patch": "StraznicyPolnocy/text/pol/briefings/0513.hlt",
+      "sha256": "6aab0b62f0591b71fde139d2cbcb60371beafb64dfb3bd61928b009d28887cab",
+      "why": "Speak a page the original leaves silent.",
+      "edits": [
+        "@ 4  insert: <onscreencallback:2000,513,0>"
+      ]
+    },
+    {
+      "patch": "StraznicyPolnocy/text/pol/briefings/0514.hlt",
+      "sha256": "5e4f3b67de36544aa6dadcca7ab92e0144f5cbdc5c88f6f3a8d3f627940595c7",
+      "why": "Speak a page the original leaves silent.",
+      "edits": [
+        "@ 4  insert: <onscreencallback:2000,514,0>"
+      ]
+    },
+    {
+      "patch": "StraznicyPolnocy/text/pol/briefings/0515.hlt",
+      "sha256": "68e27d79d8cf52da6c9eb880aeb4a4ea2e2eafc8ffeb4cd67081fd7e3132f852",
+      "why": "Speak a page the original leaves silent.",
+      "edits": [
+        "@ 4  insert: <onscreencallback:2000,515,0>"
+      ]
+    },
+    {
+      "patch": "StraznicyPolnocy/text/pol/briefings/0516.hlt",
+      "sha256": "e40b8a3d04124262b9942790872efce111c5561ac9051b4da26c02ddaef420c0",
+      "why": "Speak a page the original leaves silent.",
+      "edits": [
+        "@ 4  insert: <onscreencallback:2000,516,0>"
+      ]
+    },
+    {
+      "patch": "StraznicyPolnocy/text/pol/briefings/0517.hlt",
+      "sha256": "505fc4976f562937ee4e3fa11282b0032c3f99e98400713865d411ad7c7ba031",
+      "why": "Speak a page the original leaves silent.",
+      "edits": [
+        "@ 4  insert: <onscreencallback:2000,517,0>"
+      ]
+    },
+    {
+      "patch": "StraznicyPolnocy/text/pol/briefings/0518.hlt",
+      "sha256": "fc48e047721a2d58dbcac6d0bcce071b503e8e173a0185a21b293ff4103fbbdb",
+      "why": "Speak a page the original leaves silent.",
+      "edits": [
+        "@ 4  insert: <onscreencallback:2000,518,0>"
+      ]
+    },
+    {
+      "patch": "StraznicyPolnocy/text/pol/briefings/0519.hlt",
+      "sha256": "cbf238ab09d617bb3249a7108c51352aa0d7fb70f95ae65b8e91e52502fe8dd1",
+      "why": "Speak a page the original leaves silent.",
+      "edits": [
+        "@ 4  insert: <onscreencallback:2000,519,0>"
+      ]
+    },
+    {
+      "patch": "StraznicyPolnocy/text/pol/briefings/0520.hlt",
+      "sha256": "be64f6ac2800f74cff34fa81e3c0f8ca2621e72a45423c7e5b138234156d390a",
+      "why": "Speak a page the original leaves silent.",
+      "edits": [
+        "@ 5  insert: <onscreencallback:2000,520,0>"
+      ]
+    },
+    {
+      "patch": "StraznicyPolnocy/text/pol/briefings/0521.hlt",
+      "sha256": "a38c5d8a3f07b3ccd4db7a3f617aea5bc3c14b0a6c43100748696d4ab9f61d9b",
+      "why": "Speak a page the original leaves silent.",
+      "edits": [
+        "@ 4  insert: <onscreencallback:2000,521,0>"
+      ]
+    },
+    {
+      "patch": "StraznicyPolnocy/text/pol/briefings/0522.hlt",
+      "sha256": "2fbffbe221eec6fcfbd429da93d046378c06977af2cdc4c1097c7b47ad38615b",
+      "why": "Speak a page the original leaves silent.",
+      "edits": [
+        "@ 5  insert: <onscreencallback:2000,522,0>"
+      ]
+    },
+    {
+      "patch": "StraznicyPolnocy/text/pol/briefings/0523.hlt",
+      "sha256": "ed29c8298b60a33b9494cdf1deb4394f47bcd7f6020546eb5c51dfd7fa74a578",
+      "why": "Speak a page the original leaves silent.",
+      "edits": [
+        "@ 4  insert: <onscreencallback:2000,523,0>"
+      ]
+    },
+    {
+      "patch": "StraznicyPolnocy/text/pol/briefings/0524.hlt",
+      "sha256": "396668e3f74496700c3d2294b26555a0d3bc0deb4aa5edf6ba0f5c9c006397dd",
+      "why": "Speak a page the original leaves silent.",
+      "edits": [
+        "@ 5  insert: <onscreencallback:2000,524,0>"
+      ]
+    },
+    {
+      "patch": "StraznicyPolnocy/text/pol/briefings/0525.hlt",
+      "sha256": "d6fe26044807d57c4f8c7e26f5340afb8d884f095c2686b499cdcda19046730a",
+      "why": "Speak a page the original leaves silent.",
+      "edits": [
+        "@ 5  insert: <onscreencallback:2000,525,0>"
+      ]
+    },
+    {
+      "patch": "StraznicyPolnocy/text/pol/briefings/0526.hlt",
+      "sha256": "741d687d99d039572edbe8bbcd4de228929ac0f38d71e1031b5ba7fb8bcd5c4d",
+      "why": "Speak a page the original leaves silent.",
+      "edits": [
+        "@ 5  insert: <onscreencallback:2000,526,0>"
+      ]
+    },
+    {
+      "patch": "StraznicyPolnocy/text/pol/briefings/0527.hlt",
+      "sha256": "1af38186d8986994a9361f0bc08e584a23097997375ee32878de76af9e4610dd",
+      "why": "Speak a page the original leaves silent.",
+      "edits": [
+        "@ 4  insert: <onscreencallback:2000,527,0>"
+      ]
+    },
+    {
+      "patch": "StraznicyPolnocy/text/pol/briefings/0529.hlt",
+      "sha256": "005a11fb5d57d0d3896fac595ca723c31053722a356be7fd553ba489c03b9a8f",
+      "why": "Speak a page the original leaves silent.",
+      "edits": [
+        "@ 4  insert: <onscreencallback:2000,529,0>"
+      ]
+    },
+    {
+      "patch": "StraznicyPolnocy/text/pol/briefings/0530.hlt",
+      "sha256": "1c0860f1d18e774a7bb61eba359263850d77362c43043b0e25999b650b94530a",
+      "why": "Speak a page the original leaves silent.",
+      "edits": [
+        "@ 5  insert: <onscreencallback:2000,530,0>"
+      ]
+    },
+    {
+      "patch": "StraznicyPolnocy/text/pol/briefings/0531.hlt",
+      "sha256": "43033d8406f727494a8b53ff65b457a4264a2a209fc95c53b679553b6249fbfc",
+      "why": "Speak a page the original leaves silent.",
+      "edits": [
+        "@ 4  insert: <onscreencallback:2000,531,0>"
+      ]
+    },
+    {
+      "patch": "StraznicyPolnocy/text/pol/briefings/0533.hlt",
+      "sha256": "4bf0e2abe48ae00d61db7ac5e93cdab48bbb34bea9c0a1e1330886b256f71fe9",
+      "why": "Speak a page the original leaves silent.",
+      "edits": [
+        "@ 4  insert: <onscreencallback:2000,533,0>"
+      ]
+    },
+    {
+      "patch": "StraznicyPolnocy/text/pol/briefings/0534.hlt",
+      "sha256": "2841ad16bed105ad6133cd3a53715a3f97db17d6a4cdb0e037c1c166bb66c176",
+      "why": "Speak a page the original leaves silent.",
+      "edits": [
+        "@ 4  insert: <onscreencallback:2000,534,0>"
+      ]
+    },
+    {
+      "patch": "StraznicyPolnocy/text/pol/briefings/0535.hlt",
+      "sha256": "60ae4200dd4b33d9bacd54fbef6cd16a402df2d6e2a1b15d29a31a6bb50340f3",
+      "why": "Speak a page the original leaves silent.",
+      "edits": [
+        "@ 4  insert: <onscreencallback:2000,535,0>"
+      ]
+    },
+    {
+      "patch": "StraznicyPolnocy/text/pol/briefings/0536.hlt",
+      "sha256": "c7272f65a3a65d969131843ef4be4ed7a1b5dd367d9d7dfbc8ef7c20d34e3c43",
+      "why": "Speak a page the original leaves silent.",
+      "edits": [
+        "@ 4  insert: <onscreencallback:2000,536,0>"
+      ]
+    },
+    {
+      "patch": "StraznicyPolnocy/text/pol/briefings/0537.hlt",
+      "sha256": "4117cb5b008af2855808a1450196f3fabff52219409bd570b2b174f5e6dbb4ff",
+      "why": "Speak a page the original leaves silent.",
+      "edits": [
+        "@ 5  insert: <onscreencallback:2000,537,0>"
+      ]
+    },
+    {
+      "patch": "StraznicyPolnocy/text/pol/briefings/0538.hlt",
+      "sha256": "c9c8f03bfe9499d8883006c490d78f84a399ef369378893b8d53b8a1b6abfdc4",
+      "why": "Speak a page the original leaves silent.",
+      "edits": [
+        "@ 5  insert: <onscreencallback:2000,538,0>"
+      ]
+    },
+    {
+      "patch": "StraznicyPolnocy/text/pol/briefings/0539.hlt",
+      "sha256": "dffc803edb5f5c39a51c2dcfcb3b9d5c8b88da136a2dcbd741986d282e787e3b",
+      "why": "Speak a page the original leaves silent.",
+      "edits": [
+        "@ 5  insert: <onscreencallback:2000,539,0>"
+      ]
+    },
+    {
+      "patch": "StraznicyPolnocy/text/pol/briefings/0540.hlt",
+      "sha256": "9248ebdbe313b80a85a53cdaf77660aa5cdaa6a795f1be47fe0b6aa74c28ceef",
+      "why": "Speak a page the original leaves silent.",
+      "edits": [
+        "@ 4  insert: <onscreencallback:2000,540,0>"
+      ]
+    }
+  ]
+}

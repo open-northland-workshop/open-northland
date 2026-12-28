@@ -1,0 +1,9 @@
+{
+  "steps": [
+    {
+      "take": "maps/maps/community/Nowa_Nadzieja/**",
+      "from": "open-northland-restricted-assets",
+      "to": "Nowa_Nadzieja/"
+    }
+  ]
+}

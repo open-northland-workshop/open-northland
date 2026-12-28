@@ -1,0 +1,14 @@
+{
+  "steps": [
+    {
+      "take": "CnModMaps/W_oku_niepewnosci/**",
+      "from": "cnmod-1.3.2",
+      "to": "W_oku_niepewnosci/"
+    },
+    {
+      "take": "maps/W_oku_niepewnosci/opennorthland.json",
+      "from": "open-northland",
+      "to": "W_oku_niepewnosci/"
+    }
+  ]
+}

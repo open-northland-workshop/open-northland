@@ -1,0 +1,456 @@
+@ 2062  delete
+@ 2064  copy 663
+@ 2072  delete
+@ 2074  copy 663
+@ 2084  word 2: 200
+@ 2091  delete
+@ 2093  copy 663
+@ 2096  word 2: 200
+@ 2103  word 2: 199
+@ 2107  word 2: 200
+@ 2114  word 2: 199
+@ 2118  word 2: 150
+@ 2121  word 2: 140
+@ 2122  word 2: 144
+@ 2126  word 2: 200
+@ 2130  word 2: 140
+@ 2131  word 2: 144
+@ 2131  word 4: 3000
+@ 2149  word 2: 79
+@ 2158  word 2: 79
+@ 2167  word 2: 79
+@ 2176  delete
+@ 2179  copy 794
+@ 2185  copy 791
+@ 2186  copy 792
+@ 2186  copy 793
+@ 2186  word 2: 119
+@ 2193  delete
+@ 2201  copy 824
+@ 2204-2212  delete
+@ 2216  delete
+@ 2225  copy 824
+@ 2225  insert: "\r"
+@ 2225  copy 1
+@ 2225  copy 2212
+@ 2225  copy 812
+@ 2225  copy 830
+@ 2225  copy 815
+@ 2225  copy 832
+@ 2225  copy 817
+@ 2225  copy 818
+@ 2225  copy 819
+@ 2225  copy 820
+@ 2225  copy 821
+@ 2225  copy 822
+@ 2225  copy 823
+@ 2225  copy 824
+@ 2228  word 2: 240
+@ 2229  copy 830
+@ 2229  copy 815
+@ 2229  copy 866
+@ 2229  copy 817
+@ 2229  copy 818
+@ 2229  copy 819
+@ 2229  copy 820
+@ 2229  copy 821
+@ 2229  copy 822
+@ 2229  copy 823
+@ 2229  copy 824
+@ 2229  insert: "\r"
+@ 2229  copy 1
+@ 2229  copy 2236
+@ 2229  copy 812
+@ 2229  copy 830
+@ 2229  copy 815
+@ 2229  copy 866
+@ 2229  copy 817
+@ 2229  copy 818
+@ 2229  copy 819
+@ 2229  copy 820
+@ 2229  copy 821
+@ 2229  copy 822
+@ 2229  copy 823
+@ 2229  copy 824
+@ 2229  insert: "\r"
+@ 2229  copy 1
+@ 2229  copy 2244
+@ 2229  copy 812
+@ 2229  copy 830
+@ 2229  copy 815
+@ 2229  copy 866
+@ 2229  copy 817
+@ 2229  copy 818
+@ 2229  copy 819
+@ 2229  copy 820
+@ 2229  copy 821
+@ 2229  copy 822
+@ 2229  copy 823
+@ 2229  copy 824
+@ 2229  insert: "\r"
+@ 2229  copy 1
+@ 2229  copy 2253
+@ 2229  copy 453
+@ 2232  word 2: 199
+@ 2233-2258  delete
+@ 2266  word 2: 159
+@ 2274  delete
+@ 2276  copy 926
+@ 2283  delete
+@ 2285  copy 926
+@ 2421  word 2: 100
+@ 2425  word 2: 99
+@ 2429  word 2: 400
+@ 2433  word 2: 399
+@ 2437  word 2: 400
+@ 2441  word 2: 399
+@ 2445  word 2: 400
+@ 2449  word 2: 399
+@ 2453  word 2: 400
+@ 2457  word 2: 399
+@ 2461  word 2: 400
+@ 2465  word 2: 399
+@ 2469  word 2: 400
+@ 2473  word 2: 399
+@ 3262  delete
+@ 3264  copy 663
+@ 3272  delete
+@ 3274  copy 663
+@ 3284  word 2: 200
+@ 3291  delete
+@ 3293  copy 663
+@ 3296  word 2: 200
+@ 3303  word 2: 199
+@ 3307  word 2: 200
+@ 3314  word 2: 199
+@ 3318  word 2: 150
+@ 3321  word 2: 140
+@ 3322  word 2: 144
+@ 3326  word 2: 200
+@ 3330  word 2: 140
+@ 3331  word 2: 144
+@ 3331  word 4: 3000
+@ 3349  word 2: 79
+@ 3358  word 2: 79
+@ 3367  word 2: 79
+@ 3376  delete
+@ 3379  copy 794
+@ 3385  copy 791
+@ 3386  copy 792
+@ 3386  copy 793
+@ 3386  word 2: 119
+@ 3393  delete
+@ 3401  copy 824
+@ 3404-3412  delete
+@ 3416  delete
+@ 3425  copy 824
+@ 3425  insert: "\r"
+@ 3425  copy 1
+@ 3425  copy 3412
+@ 3425  copy 812
+@ 3425  copy 830
+@ 3425  copy 815
+@ 3425  copy 832
+@ 3425  copy 817
+@ 3425  copy 818
+@ 3425  copy 819
+@ 3425  copy 820
+@ 3425  copy 821
+@ 3425  copy 822
+@ 3425  copy 823
+@ 3425  copy 824
+@ 3428  word 2: 240
+@ 3429  copy 830
+@ 3429  copy 815
+@ 3429  copy 866
+@ 3429  copy 817
+@ 3429  copy 818
+@ 3429  copy 819
+@ 3429  copy 820
+@ 3429  copy 821
+@ 3429  copy 822
+@ 3429  copy 823
+@ 3429  copy 824
+@ 3429  insert: "\r"
+@ 3429  copy 1
+@ 3429  copy 3436
+@ 3429  copy 812
+@ 3429  copy 830
+@ 3429  copy 815
+@ 3429  copy 866
+@ 3429  copy 817
+@ 3429  copy 818
+@ 3429  copy 819
+@ 3429  copy 820
+@ 3429  copy 821
+@ 3429  copy 822
+@ 3429  copy 823
+@ 3429  copy 824
+@ 3429  insert: "\r"
+@ 3429  copy 1
+@ 3429  copy 3444
+@ 3429  copy 812
+@ 3429  copy 830
+@ 3429  copy 815
+@ 3429  copy 866
+@ 3429  copy 817
+@ 3429  copy 818
+@ 3429  copy 819
+@ 3429  copy 820
+@ 3429  copy 821
+@ 3429  copy 822
+@ 3429  copy 823
+@ 3429  copy 824
+@ 3429  insert: "\r"
+@ 3429  copy 1
+@ 3429  copy 3453
+@ 3429  copy 453
+@ 3432  word 2: 199
+@ 3433-3458  delete
+@ 3466  word 2: 159
+@ 3474  delete
+@ 3476  copy 926
+@ 3483  delete
+@ 3485  copy 926
+@ 3621  word 2: 100
+@ 3625  word 2: 99
+@ 3629  word 2: 400
+@ 3633  word 2: 399
+@ 3637  word 2: 400
+@ 3641  word 2: 399
+@ 3645  word 2: 400
+@ 3649  word 2: 399
+@ 3653  word 2: 400
+@ 3657  word 2: 399
+@ 3661  word 2: 400
+@ 3665  word 2: 399
+@ 3669  word 2: 400
+@ 3673  word 2: 399
+@ 4529  delete
+@ 4531  copy 663
+@ 4539  delete
+@ 4541  copy 663
+@ 4551  word 2: 200
+@ 4558  delete
+@ 4560  copy 663
+@ 4563  word 2: 200
+@ 4570  word 2: 199
+@ 4574  word 2: 200
+@ 4581  word 2: 199
+@ 4585  word 2: 150
+@ 4588  word 2: 140
+@ 4589  word 2: 144
+@ 4593  word 2: 200
+@ 4597  word 2: 140
+@ 4598  word 2: 144
+@ 4598  word 4: 3000
+@ 4616  word 2: 79
+@ 4625  word 2: 79
+@ 4634  word 2: 79
+@ 4643  delete
+@ 4646  copy 794
+@ 4652  copy 791
+@ 4653  copy 792
+@ 4653  copy 793
+@ 4653  word 2: 119
+@ 4660  delete
+@ 4668  copy 824
+@ 4671-4679  delete
+@ 4683  delete
+@ 4692  copy 824
+@ 4692  insert: "\r"
+@ 4692  copy 1
+@ 4692  copy 4679
+@ 4692  copy 812
+@ 4692  copy 830
+@ 4692  copy 815
+@ 4692  copy 832
+@ 4692  copy 817
+@ 4692  copy 818
+@ 4692  copy 819
+@ 4692  copy 820
+@ 4692  copy 821
+@ 4692  copy 822
+@ 4692  copy 823
+@ 4692  copy 824
+@ 4695  word 2: 240
+@ 4696  copy 830
+@ 4696  copy 815
+@ 4696  copy 866
+@ 4696  copy 817
+@ 4696  copy 818
+@ 4696  copy 819
+@ 4696  copy 820
+@ 4696  copy 821
+@ 4696  copy 822
+@ 4696  copy 823
+@ 4696  copy 824
+@ 4696  insert: "\r"
+@ 4696  copy 1
+@ 4696  copy 4703
+@ 4696  copy 812
+@ 4696  copy 830
+@ 4696  copy 815
+@ 4696  copy 866
+@ 4696  copy 817
+@ 4696  copy 818
+@ 4696  copy 819
+@ 4696  copy 820
+@ 4696  copy 821
+@ 4696  copy 822
+@ 4696  copy 823
+@ 4696  copy 824
+@ 4696  insert: "\r"
+@ 4696  copy 1
+@ 4696  copy 4711
+@ 4696  copy 812
+@ 4696  copy 830
+@ 4696  copy 815
+@ 4696  copy 866
+@ 4696  copy 817
+@ 4696  copy 818
+@ 4696  copy 819
+@ 4696  copy 820
+@ 4696  copy 821
+@ 4696  copy 822
+@ 4696  copy 823
+@ 4696  copy 824
+@ 4696  insert: "\r"
+@ 4696  copy 1
+@ 4696  copy 4720
+@ 4696  copy 453
+@ 4699  word 2: 199
+@ 4700-4725  delete
+@ 4733  word 2: 159
+@ 4741  delete
+@ 4743  copy 926
+@ 4750  delete
+@ 4752  copy 926
+@ 4888  word 2: 100
+@ 4892  word 2: 99
+@ 4896  word 2: 400
+@ 4900  word 2: 399
+@ 4904  word 2: 400
+@ 4908  word 2: 399
+@ 4912  word 2: 400
+@ 4916  word 2: 399
+@ 4920  word 2: 400
+@ 4924  word 2: 399
+@ 4928  word 2: 400
+@ 4932  word 2: 399
+@ 4936  word 2: 400
+@ 4940  word 2: 399
+@ 5792  delete
+@ 5794  copy 663
+@ 5802  delete
+@ 5804  copy 663
+@ 5814  word 2: 200
+@ 5821  delete
+@ 5823  copy 663
+@ 5826  word 2: 200
+@ 5833  word 2: 199
+@ 5837  word 2: 200
+@ 5844  word 2: 199
+@ 5848  word 2: 150
+@ 5851  word 2: 140
+@ 5852  word 2: 144
+@ 5856  word 2: 200
+@ 5860  word 2: 140
+@ 5861  word 2: 144
+@ 5861  word 4: 3000
+@ 5879  word 2: 79
+@ 5888  word 2: 79
+@ 5897  word 2: 79
+@ 5906  delete
+@ 5909  copy 794
+@ 5915  copy 791
+@ 5916  copy 792
+@ 5916  copy 793
+@ 5916  word 2: 119
+@ 5923  delete
+@ 5931  copy 824
+@ 5934-5942  delete
+@ 5946  delete
+@ 5955  copy 824
+@ 5955  insert: "\r"
+@ 5955  copy 1
+@ 5955  copy 5942
+@ 5955  copy 812
+@ 5955  copy 830
+@ 5955  copy 815
+@ 5955  copy 832
+@ 5955  copy 817
+@ 5955  copy 818
+@ 5955  copy 819
+@ 5955  copy 820
+@ 5955  copy 821
+@ 5955  copy 822
+@ 5955  copy 823
+@ 5955  copy 824
+@ 5958  word 2: 240
+@ 5959  copy 830
+@ 5959  copy 815
+@ 5959  copy 866
+@ 5959  copy 817
+@ 5959  copy 818
+@ 5959  copy 819
+@ 5959  copy 820
+@ 5959  copy 821
+@ 5959  copy 822
+@ 5959  copy 823
+@ 5959  copy 824
+@ 5959  insert: "\r"
+@ 5959  copy 1
+@ 5959  copy 5966
+@ 5959  copy 812
+@ 5959  copy 830
+@ 5959  copy 815
+@ 5959  copy 866
+@ 5959  copy 817
+@ 5959  copy 818
+@ 5959  copy 819
+@ 5959  copy 820
+@ 5959  copy 821
+@ 5959  copy 822
+@ 5959  copy 823
+@ 5959  copy 824
+@ 5959  insert: "\r"
+@ 5959  copy 1
+@ 5959  copy 5974
+@ 5959  copy 812
+@ 5959  copy 830
+@ 5959  copy 815
+@ 5959  copy 866
+@ 5959  copy 817
+@ 5959  copy 818
+@ 5959  copy 819
+@ 5959  copy 820
+@ 5959  copy 821
+@ 5959  copy 822
+@ 5959  copy 823
+@ 5959  copy 824
+@ 5959  insert: "\r"
+@ 5959  copy 1
+@ 5959  copy 5983
+@ 5959  copy 453
+@ 5962  word 2: 199
+@ 5963-5988  delete
+@ 5996  word 2: 159
+@ 6004  delete
+@ 6006  copy 926
+@ 6013  delete
+@ 6015  copy 926
+@ 6151  word 2: 100
+@ 6155  word 2: 99
+@ 6159  word 2: 400
+@ 6163  word 2: 399
+@ 6167  word 2: 400
+@ 6171  word 2: 399
+@ 6175  word 2: 400
+@ 6179  word 2: 399
+@ 6183  word 2: 400
+@ 6187  word 2: 399
+@ 6191  word 2: 400
+@ 6195  word 2: 399
+@ 6199  word 2: 400
+@ 6203  word 2: 399

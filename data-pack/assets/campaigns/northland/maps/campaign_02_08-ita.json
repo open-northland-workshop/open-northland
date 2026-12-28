@@ -1,0 +1,92 @@
+{
+  "steps": [
+    {
+      "run": "strings-text",
+      "take": "data/maps/campaign_02_08/text/eng/strings.cif",
+      "from": "northland-it",
+      "to": "campaign_02_08/locales/ita/text/ita/"
+    },
+    {
+      "patch": "campaign_02_08/locales/ita/text/ita/strings.ini",
+      "sha256": "bb210cf1e8126f5f5a1023838623fd66f3ee0f35b3c12772f2db8af1551c9f8e",
+      "why": "Write the accents the original spells with an apostrophe, correct its errors and use the names of the game's Italian texts.",
+      "encoding": "cp1252",
+      "edits": [
+        "@ 8  chars 13-18: Tribù",
+        "@ 17  chars 55-56: È"
+      ]
+    },
+    {
+      "take": "data/maps/campaign_02_08/text/eng/**",
+      "from": "northland-en",
+      "to": "campaign_02_08/locales/ita/text/ita/",
+      "except": [
+        "briefings/briefings.txt",
+        "strings.cif"
+      ]
+    },
+    {
+      "take": "data/maps/campaign_02_08/text/eng/briefings/briefings.txt",
+      "from": "northland-it",
+      "to": "campaign_02_08/locales/ita/text/ita/briefings/"
+    },
+    {
+      "patch": "campaign_02_08/locales/ita/text/ita/briefings/briefings.txt",
+      "sha256": "ac1ee6d96890e2b00688c314dd2762e0e8458faa618c4981eb07ced33f0eeb44",
+      "why": "Write the accents the original spells with an apostrophe, and correct its spelling.",
+      "encoding": "cp1252",
+      "edits": [
+        "@ 7  chars 34-35: è",
+        "@ 12  chars 94-95: è",
+        "@ 12  chars 133-134: è",
+        "@ 12  chars 194-195: è",
+        "@ 12  chars 247-248: è",
+        "@ 14  chars 1-4: Ciò",
+        "@ 18  chars 97-99: sé",
+        "@ 18  chars 152-153: è",
+        "@ 21  chars 34-40: realtà",
+        "@ 23  chars 11-17: Perché",
+        "@ 41  chars 47-51: Così",
+        "@ 41  chars 114-115: è",
+        "@ 41  chars 272-283: opportunità",
+        "@ 43  chars 24-25: è",
+        "@ 43  chars 67-68: è",
+        "@ 45  chars 29-32: può",
+        "@ 45  chars 89-92: più",
+        "@ 49  chars 12-13: è",
+        "@ 64  chars 215-224: fertilità",
+        "@ 66  chars 61-68: falsità",
+        "@ 66  chars 105-109: così",
+        "@ 68  chars 10-11: è",
+        "@ 77  chars 69-76: falsità",
+        "@ 79  chars 4-5: è",
+        "@ 79  chars 51-52: è",
+        "@ 81  chars 84-85: è",
+        "@ 81  chars 142-145: più",
+        "@ 83  chars 7-8: è",
+        "@ 92  chars 69-76: falsità",
+        "@ 97  chars 62-65: può",
+        "@ 106  chars 69-76: falsità",
+        "@ 108  chars 42-47: bensì",
+        "@ 108  chars 271-272: è",
+        "@ 110  chars 38-39: è",
+        "@ 118  chars 58-65: falsità",
+        "@ 118  chars 102-106: così",
+        "@ 133  chars 86-87: è",
+        "@ 139  chars 33-39: finché",
+        "@ 145  chars 31-35: così",
+        "@ 145  chars 102-108: poiché",
+        "@ 145  chars 116-117: è",
+        "@ 161  chars 152-153: è",
+        "@ 177  chars 37-38: è",
+        "@ 177  chars 120-127: rimarrà",
+        "@ 185  chars 40-41: è",
+        "@ 185  chars 118-119: è",
+        "@ 185  chars 205-212: rimarrà",
+        "@ 193  chars 40-41: è",
+        "@ 193  chars 117-118: è",
+        "@ 193  chars 204-211: rimarrà"
+      ]
+    }
+  ]
+}

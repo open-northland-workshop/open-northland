@@ -1,0 +1,24 @@
+{
+  "steps": [
+    {
+      "run": "film",
+      "take": "DataX/Fmv/Pol/intro.mpg",
+      "from": "wonder-en",
+      "to": "films/pol/",
+      "with": {
+        "name": "intro",
+        "sound": 79.64
+      }
+    },
+    {
+      "run": "film",
+      "take": "DataX/Fmv/Pol/Seq_0000.mpg",
+      "from": "wonder-en",
+      "to": "films/pol/",
+      "with": {
+        "name": "seq_0000",
+        "sound": 68.802
+      }
+    }
+  ]
+}

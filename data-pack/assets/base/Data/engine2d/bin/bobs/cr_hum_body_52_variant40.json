@@ -1,0 +1,28 @@
+{
+  "steps": [
+    {
+      "take": "data/engine2d/bin/bobs/cr_hum_body_05.bmd",
+      "from": "wonder-pl",
+      "to": "cr_hum_body_52_variant40.bmd"
+    },
+    {
+      "frames": "cr_hum_body_52_variant40.bmd",
+      "take": "data/engine2d/bin/bobs/cr_hum_body_32.bmd",
+      "from": "wonder-pl",
+      "map": [
+        "860-876 = 860-876"
+      ]
+    },
+    {
+      "frames": "cr_hum_body_52_variant40.bmd",
+      "take": "graphics/sprites/byzantine/cr_hum_body_52_variant40.bmd",
+      "from": "open-northland-restricted-assets",
+      "map": [
+        "1764-1931 = 0-167",
+        "1950-1985 = 168-203",
+        "2007-2034 = 204-231",
+        "2063-2158 = 232-327"
+      ]
+    }
+  ]
+}

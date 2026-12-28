@@ -1,0 +1,21 @@
+{
+  "steps": [
+    {
+      "take": "Data/logic/animaltypes.ini",
+      "from": "cnmod-1.3.2"
+    },
+    {
+      "patch": "animaltypes.ini",
+      "sha256": "c19cf42c8f7f8759f8cbb1aaef006dbb0338702ce3291eb26685be3ecbf3920c",
+      "why": "Make both bears tougher, hit alike and leave more meat.",
+      "edits": [
+        "@ 16  word 2: 10",
+        "@ 17  word 2: 20000",
+        "@ 18  word 2: 20000",
+        "@ 34  word 2: 10",
+        "@ 35  word 2: 25000",
+        "@ 36  word 2: 25000"
+      ]
+    }
+  ]
+}

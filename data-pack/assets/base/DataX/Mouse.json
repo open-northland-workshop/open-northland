@@ -1,0 +1,9 @@
+{
+  "steps": [
+    {
+      "take": "DataX/Mouse/**",
+      "from": "wonder-pl",
+      "to": "Mouse/"
+    }
+  ]
+}

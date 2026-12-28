@@ -1,0 +1,187 @@
+{
+  "version": 2,
+  "id": "northland",
+  "campaignId": 2,
+  "order": 2,
+  "title": {
+    "pol": "Wyprawa na Północ",
+    "eng": "Northland",
+    "ger": "Reise nach Nordland",
+    "rus": "Северные земли",
+    "ita": "Northland"
+  },
+  "languages": [
+    "pol",
+    "eng",
+    "ger",
+    "rus",
+    "ita"
+  ],
+  "background": "presentation/map.png",
+  "logo": {
+    "pol": "presentation/logo-pol.png",
+    "eng": "presentation/logo-eng.png",
+    "ger": "presentation/logo-ger.png"
+  },
+  "stages": [
+    {
+      "missionId": 10,
+      "x": 0.4312977099236641,
+      "y": 0.7544802867383512
+    },
+    {
+      "missionId": 20,
+      "x": 0.37786259541984735,
+      "y": 0.7078853046594982,
+      "route": {
+        "file": "presentation/route-02.png",
+        "x": 0.38740458015267176,
+        "y": 0.7204301075268817,
+        "width": 0.03625954198473282,
+        "height": 0.021505376344086023
+      }
+    },
+    {
+      "missionId": 30,
+      "x": 0.4026717557251908,
+      "y": 0.5698924731182796,
+      "route": {
+        "file": "presentation/route-03.png",
+        "x": 0.3816793893129771,
+        "y": 0.5878136200716846,
+        "width": 0.05534351145038168,
+        "height": 0.16845878136200718
+      }
+    },
+    {
+      "missionId": 40,
+      "x": 0.3606870229007634,
+      "y": 0.5519713261648745,
+      "route": {
+        "file": "presentation/route-04.png",
+        "x": 0.37595419847328243,
+        "y": 0.557347670250896,
+        "width": 0.03244274809160305,
+        "height": 0.03225806451612903
+      }
+    },
+    {
+      "missionId": 50,
+      "x": 0.3816793893129771,
+      "y": 0.5125448028673835,
+      "route": {
+        "file": "presentation/route-05.png",
+        "x": 0.37213740458015265,
+        "y": 0.5304659498207885,
+        "width": 0.013358778625954198,
+        "height": 0.012544802867383513
+      }
+    },
+    {
+      "missionId": 60,
+      "x": 0.2958015267175573,
+      "y": 0.3064516129032258,
+      "route": {
+        "file": "presentation/route-06.png",
+        "x": 0.2786259541984733,
+        "y": 0.3225806451612903,
+        "width": 0.09732824427480916,
+        "height": 0.17921146953405018
+      }
+    },
+    {
+      "missionId": 70,
+      "x": 0.3053435114503817,
+      "y": 0.23118279569892472,
+      "route": {
+        "file": "presentation/route-07.png",
+        "x": 0.2824427480916031,
+        "y": 0.23476702508960573,
+        "width": 0.04770992366412214,
+        "height": 0.06272401433691756
+      }
+    },
+    {
+      "missionId": 80,
+      "x": 0.3931297709923664,
+      "y": 0.2060931899641577,
+      "route": {
+        "file": "presentation/route-08.png",
+        "x": 0.3187022900763359,
+        "y": 0.22401433691756273,
+        "width": 0.07251908396946564,
+        "height": 0.02867383512544803
+      }
+    }
+  ],
+  "movies": {
+    "pol": {
+      "intro": {
+        "video": "films/video/intro.webm",
+        "audio": "films/pol/intro.webm",
+        "width": 640,
+        "height": 480
+      },
+      "videos": [
+        {
+          "sequence": 0,
+          "video": "films/video/seq_0000.webm",
+          "audio": "films/pol/seq_0000.webm",
+          "width": 640,
+          "height": 480
+        }
+      ]
+    },
+    "eng": {
+      "intro": {
+        "video": "films/video/intro.webm",
+        "audio": "films/eng/intro.webm",
+        "width": 640,
+        "height": 480
+      },
+      "videos": [
+        {
+          "sequence": 0,
+          "video": "films/video/seq_0000.webm",
+          "audio": "films/eng/seq_0000.webm",
+          "width": 640,
+          "height": 480
+        }
+      ]
+    },
+    "ger": {
+      "intro": {
+        "video": "films/video/intro.webm",
+        "audio": "films/ger/intro.webm",
+        "width": 640,
+        "height": 480
+      },
+      "videos": [
+        {
+          "sequence": 0,
+          "video": "films/video/seq_0000.webm",
+          "audio": "films/ger/seq_0000.webm",
+          "width": 640,
+          "height": 480
+        }
+      ]
+    },
+    "ita": {
+      "intro": {
+        "video": "films/video/intro.webm",
+        "audio": "films/ita/intro.webm",
+        "width": 640,
+        "height": 480
+      },
+      "videos": [
+        {
+          "sequence": 0,
+          "video": "films/video/seq_0000.webm",
+          "audio": "films/ita/seq_0000.webm",
+          "width": 640,
+          "height": 480
+        }
+      ]
+    }
+  }
+}

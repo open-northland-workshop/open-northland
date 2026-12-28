@@ -1,0 +1,22 @@
+{
+  "steps": [
+    {
+      "run": "cultures1-sprites",
+      "take": "data_v/**",
+      "from": "cultures-1",
+      "with": {
+        "name": "c1_viking_1",
+        "frames": [
+          "house_baker_house 0 haus2 -98 -128",
+          "house_barracks_house 0 haus1 -165 -184",
+          "house_farmer01_house 0 haus2 -105 -120",
+          "house_brewery_house 0 haus1 -110 -124",
+          "house_cabinetmaker_house 0 haus1 -109 -133",
+          "house_clayworker_tent 0 haus_Zelt -88 -77",
+          "house_farmer_tent 0 haus_Zelt -67 -70",
+          "house_fisher_tent 0 haus_Zelt -94 -47"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "steps": [
+    {
+      "take": "data/maps/singleplayer_03_01/**",
+      "from": "wonder-pl",
+      "to": "singleplayer_03_01/",
+      "except": [
+        "map.cif",
+        "text/pol/strings.cif"
+      ]
+    },
+    {
+      "run": "map-text",
+      "take": "data/maps/singleplayer_03_01/map.cif",
+      "from": "wonder-pl",
+      "to": "singleplayer_03_01/"
+    },
+    {
+      "run": "strings-text",
+      "take": "data/maps/singleplayer_03_01/text/pol/strings.cif",
+      "from": "wonder-pl",
+      "to": "singleplayer_03_01/text/pol/"
+    },
+    {
+      "take": "maps/singleplayer_03_01/opennorthland.json",
+      "from": "open-northland",
+      "to": "singleplayer_03_01/"
+    }
+  ]
+}

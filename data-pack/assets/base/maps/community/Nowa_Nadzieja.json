@@ -1,0 +1,95 @@
+{
+  "steps": [
+    {
+      "take": "CnModMaps/Nowa_Nadzieja/**",
+      "from": "cnmod-1.3.2",
+      "to": "Nowa_Nadzieja/",
+      "except": [
+        "mission.inc",
+        "player.inc",
+        "staticobjects.inc",
+        "text/eng/briefings/briefings.txt",
+        "text/eng/strings.ini",
+        "text/ger/briefings/briefings.txt",
+        "text/ger/strings.ini",
+        "text/pol/briefings/briefings.txt",
+        "text/pol/strings.ini",
+        "text/rus/briefings/briefings.txt",
+        "text/rus/strings.ini"
+      ]
+    },
+    {
+      "take": [
+        "CnModMaps/Nowa_Nadzieja_vik/mission.inc",
+        "CnModMaps/Nowa_Nadzieja_vik/player.inc",
+        "CnModMaps/Nowa_Nadzieja_vik/staticobjects.inc"
+      ],
+      "from": "cnmod-1.3.2",
+      "to": "Nowa_Nadzieja/"
+    },
+    {
+      "take": "CnModMaps/Nowa_Nadzieja_vik/text/eng/briefings/briefings.txt",
+      "from": "cnmod-1.3.2",
+      "to": "Nowa_Nadzieja/text/eng/briefings/"
+    },
+    {
+      "take": "CnModMaps/Nowa_Nadzieja_vik/text/ger/briefings/briefings.txt",
+      "from": "cnmod-1.3.2",
+      "to": "Nowa_Nadzieja/text/ger/briefings/"
+    },
+    {
+      "take": "CnModMaps/Nowa_Nadzieja_vik/text/pol/briefings/briefings.txt",
+      "from": "cnmod-1.3.2",
+      "to": "Nowa_Nadzieja/text/pol/briefings/"
+    },
+    {
+      "take": "CnModMaps/Nowa_Nadzieja_vik/text/rus/briefings/briefings.txt",
+      "from": "cnmod-1.3.2",
+      "to": "Nowa_Nadzieja/text/rus/briefings/"
+    },
+    {
+      "take": "CnModMaps/FLAGOMANIA_1.0_01/text/eng/briefings/Palettes/font_gray.pcx",
+      "from": "cnmod-1.3.2",
+      "to": "Nowa_Nadzieja/text/eng/briefings/Palettes/"
+    },
+    {
+      "take": "CnModMaps/FLAGOMANIA_1.0_01/text/eng/briefings/Palettes/font_gray.pcx",
+      "from": "cnmod-1.3.2",
+      "to": "Nowa_Nadzieja/text/ger/briefings/Palettes/"
+    },
+    {
+      "take": "CnModMaps/FLAGOMANIA_1.0_01/text/eng/briefings/Palettes/font_gray.pcx",
+      "from": "cnmod-1.3.2",
+      "to": "Nowa_Nadzieja/text/pol/briefings/Palettes/"
+    },
+    {
+      "take": "CnModMaps/FLAGOMANIA_1.0_01/text/eng/briefings/Palettes/font_gray.pcx",
+      "from": "cnmod-1.3.2",
+      "to": "Nowa_Nadzieja/text/rus/briefings/Palettes/"
+    },
+    {
+      "take": "maps/Nowa_Nadzieja/opennorthland.json",
+      "from": "open-northland",
+      "to": "Nowa_Nadzieja/"
+    },
+    {
+      "patch": "Nowa_Nadzieja/misc.inc",
+      "sha256": "d4e6259ffb84f1574d794e368ac8a08d477a9e52625b1ce3a5abd8a337b20fe3",
+      "edits": [
+        "@ 1  insert: [misc_music]",
+        "@ 1  insert: \"\\r\"",
+        "@ 1  insert: \"musictype\\t#DM_MUSIC_TYPE_ADDON_MISSION_FRANKEN1\\r\"",
+        "@ 1  insert: \"\\r\"",
+        "@ 18-22  delete"
+      ]
+    },
+    {
+      "patch": "Nowa_Nadzieja/text/rus/briefings/briefings.txt",
+      "sha256": "fb2e2292570da50f9dc467c66d00680232e30f17cf1bf5fc823316930b78cc68",
+      "encoding": "cp1251",
+      "edits": [
+        "@ 147  char 1 insert: ["
+      ]
+    }
+  ]
+}

@@ -1,0 +1,633 @@
+@ 229  word 7: CR_Hum_Body_30_variant206
+@ 229  word 13: CR_Hum_Body_30_s_variant206
+@ 230  word 7: CR_Hum_Head_30_variant206
+@ 231  word 7: CR_Hum_Head_31_variant206
+@ 232  word 7: CR_Hum_Head_30_variant206
+@ 233  word 7: CR_Hum_Head_31_variant206
+@ 241  word 7: CR_Hum_Body_30_variant206
+@ 241  word 13: CR_Hum_Body_30_s_variant206
+@ 242  word 7: CR_Hum_Head_30_variant206
+@ 243  word 7: CR_Hum_Head_31_variant206
+@ 244  word 7: CR_Hum_Head_30_variant206
+@ 245  word 7: CR_Hum_Head_31_variant206
+@ 254  word 7: CR_Hum_Head_15_variant205
+@ 325  word 7: CR_Hum_Body_50_variant6
+@ 325  word 13: CR_Hum_Body_50_s_variant6
+@ 326  word 7: CR_Hum_Head_50_variant6
+@ 327  word 7: CR_Hum_Head_51_variant6
+@ 328  word 7: CR_Hum_Head_50_variant6
+@ 329  word 7: CR_Hum_Head_51_variant6
+@ 337  word 7: CR_Hum_Body_50_variant6
+@ 337  word 13: CR_Hum_Body_50_s_variant6
+@ 338  word 7: CR_Hum_Head_50_variant6
+@ 339  word 7: CR_Hum_Head_51_variant6
+@ 340  word 7: CR_Hum_Head_50_variant6
+@ 341  word 7: CR_Hum_Head_51_variant6
+@ 349  word 7: CR_Hum_Body_10_variant5
+@ 349  word 13: CR_Hum_Body_10_s_variant5
+@ 350  word 7: CR_Hum_Head_17_variant5
+@ 358  word 7: CR_Hum_Body_52_variant31
+@ 358  word 13: CR_Hum_Body_32_s_variant31
+@ 359  word 7: CR_Hum_Head_53_variant31
+@ 360  word 7: CR_Hum_Head_54_variant31
+@ 361  word 7: CR_Hum_Head_53_variant31
+@ 362  word 7: CR_Hum_Head_54_variant31
+@ 370  word 7: CR_Hum_Body_52_variant31
+@ 370  word 13: CR_Hum_Body_32_s_variant31
+@ 371  word 7: CR_Hum_Head_53_variant31
+@ 372  word 7: CR_Hum_Head_54_variant31
+@ 373  word 7: CR_Hum_Head_53_variant31
+@ 374  word 7: CR_Hum_Head_54_variant31
+@ 380  word 7: CR_Hum_Body_52_variant41
+@ 380  word 13: CR_Hum_Body_32_s_variant41
+@ 381  word 7: CR_Hum_Head_53_variant41
+@ 382  word 7: CR_Hum_Head_54_variant41
+@ 383  word 7: CR_Hum_Head_53_variant41
+@ 384  word 7: CR_Hum_Head_54_variant41
+@ 392  word 7: CR_Hum_Body_52_variant41
+@ 392  word 13: CR_Hum_Body_32_s_variant41
+@ 393  word 7: CR_Hum_Head_53_variant41
+@ 394  word 7: CR_Hum_Head_54_variant41
+@ 395  word 7: CR_Hum_Head_53_variant41
+@ 396  word 7: CR_Hum_Head_54_variant41
+@ 424  word 7: CR_Hum_Body_52_variant33
+@ 424  word 13: CR_Hum_Body_52_s_variant33
+@ 425  word 7: CR_Hum_Head_53_variant33
+@ 426  word 7: CR_Hum_Head_54_variant33
+@ 427  word 7: CR_Hum_Head_53_variant33
+@ 428  word 7: CR_Hum_Head_54_variant33
+@ 436  word 7: CR_Hum_Body_52_variant33
+@ 436  word 13: CR_Hum_Body_52_s_variant33
+@ 437  word 7: CR_Hum_Head_53_variant33
+@ 438  word 7: CR_Hum_Head_54_variant33
+@ 439  word 7: CR_Hum_Head_53_variant33
+@ 440  word 7: CR_Hum_Head_54_variant33
+@ 460  word 7: CR_Hum_Body_52_variant35
+@ 460  word 13: CR_Hum_Body_32_s_variant35
+@ 461  word 7: CR_Hum_Head_53_variant35
+@ 462  word 7: CR_Hum_Head_54_variant35
+@ 463  word 7: CR_Hum_Head_53_variant35
+@ 464  word 7: CR_Hum_Head_54_variant35
+@ 472  word 7: CR_Hum_Body_52_variant35
+@ 472  word 13: CR_Hum_Body_32_s_variant35
+@ 473  word 7: CR_Hum_Head_53_variant35
+@ 474  word 7: CR_Hum_Head_54_variant35
+@ 475  word 7: CR_Hum_Head_53_variant35
+@ 476  word 7: CR_Hum_Head_54_variant35
+@ 484  word 7: CR_Hum_Body_40_variant6
+@ 484  word 13: CR_Hum_Body_40_s_variant6
+@ 485  word 7: CR_Hum_Head_40_variant6
+@ 486  word 7: CR_Hum_Head_41_variant6
+@ 487  word 7: CR_Hum_Head_40_variant6
+@ 488  word 7: CR_Hum_Head_41_variant6
+@ 496  word 7: CR_Hum_Body_40_variant6
+@ 496  word 13: CR_Hum_Body_40_s_variant6
+@ 497  word 7: CR_Hum_Head_40_variant6
+@ 498  word 7: CR_Hum_Head_41_variant6
+@ 499  word 7: CR_Hum_Head_40_variant6
+@ 500  word 7: CR_Hum_Head_41_variant6
+@ 509  word 7: CR_Hum_Head_16_variant5
+@ 542  word 7: CR_Hum_Body_42_variant35
+@ 542  word 13: CR_Hum_Body_42_s_variant35
+@ 543  word 7: CR_Hum_Head_42_variant35
+@ 544  word 7: CR_Hum_Head_43_variant35
+@ 545  word 7: CR_Hum_Head_42_variant35
+@ 546  word 7: CR_Hum_Head_43_variant35
+@ 554  word 7: CR_Hum_Body_42_variant35
+@ 554  word 13: CR_Hum_Body_42_s_variant35
+@ 555  word 7: CR_Hum_Head_42_variant35
+@ 556  word 7: CR_Hum_Head_43_variant35
+@ 557  word 7: CR_Hum_Head_42_variant35
+@ 558  word 7: CR_Hum_Head_43_variant35
+@ 570  word 7: CR_Hum_Body_75_variant706
+@ 570  word 13: CR_Hum_Body_30_s_variant706
+@ 571  word 7: CR_Hum_Head_75_variant706
+@ 572  word 7: CR_Hum_Head_76_variant706
+@ 573  word 7: CR_Hum_Head_75_variant706
+@ 574  word 7: CR_Hum_Head_76_variant706
+@ 582  word 7: CR_Hum_Body_75_variant706
+@ 582  word 13: CR_Hum_Body_30_s_variant706
+@ 583  word 7: CR_Hum_Head_75_variant706
+@ 584  word 7: CR_Hum_Head_76_variant706
+@ 585  word 7: CR_Hum_Head_75_variant706
+@ 586  word 7: CR_Hum_Head_76_variant706
+@ 594  word 7: CR_Hum_Body_77_variant705
+@ 610  word 7: CR_Hum_Body_79_variant735
+@ 617  word 7: CR_Hum_Body_78_variant731
+@ 625  word 7: CR_Hum_Body_78_variant731
+@ 634  word 7: CR_Hum_Body_78_variant731
+@ 642  word 7: CR_Hum_Body_75_variant706
+@ 642  word 13: CR_Hum_Body_30_s_variant706
+@ 643  word 7: CR_Hum_Head_75_variant706
+@ 644  word 7: CR_Hum_Head_76_variant706
+@ 645  word 7: CR_Hum_Head_75_variant706
+@ 646  word 7: CR_Hum_Head_76_variant706
+@ 651  word 7: CR_Hum_Body_77_variant705
+@ 652-655  delete
+@ 672  word 7: CR_Hum_Body_79_variant735
+@ 673-676  delete
+@ 684  word 7: CR_Hum_Body_78_variant731
+@ 685-688  delete
+@ 696  word 7: CR_Hum_Body_78_variant731
+@ 697-700  delete
+@ 709  word 7: CR_Hum_Body_78_variant731
+@ 710-713  delete
+@ 1076  word 7: CR_Hum_Body_52_variant40
+@ 1076  word 13: CR_Hum_Body_05_s_variant40
+@ 1077  word 7: CR_Hum_Head_53_variant40
+@ 1078  word 7: CR_Hum_Head_54_variant40
+@ 1079  word 7: CR_Hum_Head_53_variant40
+@ 1080  word 7: CR_Hum_Head_54_variant40
+@ 1083  copy 6
+@ 1087  word 7: CR_Hum_Body_52_variant40
+@ 1087  word 13: CR_Hum_Body_05_s_variant40
+@ 1088  word 7: CR_Hum_Head_53_variant40
+@ 1089  word 7: CR_Hum_Head_54_variant40
+@ 1090  word 7: CR_Hum_Head_53_variant40
+@ 1091  word 7: CR_Hum_Head_54_variant40
+@ 1141  word 7: CR_Hum_Body_32_variant240
+@ 1141  word 13: CR_Hum_Body_05_s_variant240
+@ 1142  word 7: CR_Hum_Head_33_variant240
+@ 1143  word 7: CR_Hum_Head_34_variant240
+@ 1144  word 7: CR_Hum_Head_33_variant240
+@ 1145  word 7: CR_Hum_Head_34_variant240
+@ 1147  copy 7
+@ 1151  word 7: CR_Hum_Body_32_variant240
+@ 1151  word 13: CR_Hum_Body_05_s_variant240
+@ 1152  word 7: CR_Hum_Head_33_variant240
+@ 1153  word 7: CR_Hum_Head_34_variant240
+@ 1154  word 7: CR_Hum_Head_33_variant240
+@ 1155  word 7: CR_Hum_Head_34_variant240
+@ 1164  word 7: CR_Hum_Body_32_variant233
+@ 1164  word 13: CR_Hum_Body_52_s_variant233
+@ 1165  word 7: CR_Hum_Head_33_variant233
+@ 1166  word 7: CR_Hum_Head_34_variant233
+@ 1167  word 7: CR_Hum_Head_33_variant233
+@ 1168  word 7: CR_Hum_Head_34_variant233
+@ 1176  word 7: CR_Hum_Body_32_variant233
+@ 1176  word 13: CR_Hum_Body_52_s_variant233
+@ 1177  word 7: CR_Hum_Head_33_variant233
+@ 1178  word 7: CR_Hum_Head_34_variant233
+@ 1179  word 7: CR_Hum_Head_33_variant233
+@ 1180  word 7: CR_Hum_Head_34_variant233
+@ 1189  word 7: CR_Hum_Body_32_variant233
+@ 1189  word 13: CR_Hum_Body_52_s_variant233
+@ 1190  word 7: CR_Hum_Head_33_variant233
+@ 1191  word 7: CR_Hum_Head_34_variant233
+@ 1192  word 7: CR_Hum_Head_33_variant233
+@ 1193  word 7: CR_Hum_Head_34_variant233
+@ 1201  word 7: CR_Hum_Body_32_variant233
+@ 1201  word 13: CR_Hum_Body_52_s_variant233
+@ 1202  word 7: CR_Hum_Head_33_variant233
+@ 1203  word 7: CR_Hum_Head_34_variant233
+@ 1204  word 7: CR_Hum_Head_33_variant233
+@ 1205  word 7: CR_Hum_Head_34_variant233
+@ 1218  word 7: CR_Hum_Body_78_variant731
+@ 1218  word 13: CR_Hum_Body_05_s
+@ 1219-1222  delete
+@ 1223  word 2: egypt_soldier
+@ 1224  word 2: test_human_00
+@ 1230  word 7: CR_Hum_Body_78_variant731
+@ 1230  word 13: CR_Hum_Body_05_s
+@ 1231-1234  delete
+@ 1242  word 7: CR_Hum_Body_78_variant731
+@ 1242  word 13: CR_Hum_Body_05_s
+@ 1243-1246  delete
+@ 1247  word 2: egypt_soldier
+@ 1248  word 2: test_human_00
+@ 1254  word 7: CR_Hum_Body_78_variant731
+@ 1254  word 13: CR_Hum_Body_05_s
+@ 1255-1258  delete
+@ 1262  insert: "\r"
+@ 1262  insert: "\r"
+@ 1262  insert: "\r"
+@ 1262  copy 1
+@ 1262  copy 323
+@ 1262  copy 48
+@ 1262  copy 4
+    word 7: CR_Hum_Body_50_variant6
+    word 13: CR_Hum_Body_50_s_variant6
+@ 1262  copy 5
+    word 7: CR_Hum_Head_50_variant27
+@ 1262  copy 15
+    word 7: CR_Hum_Head_51_variant27
+@ 1262  copy 16
+    word 7: CR_Hum_Head_50_variant27
+@ 1262  copy 17
+    word 7: CR_Hum_Head_51_variant27
+@ 1262  copy 6
+@ 1262  copy 7
+@ 1262  copy 20
+@ 1262  insert: "\r"
+@ 1262  copy 82
+@ 1262  copy 323
+@ 1262  copy 48
+@ 1262  copy 4
+    word 7: CR_Hum_Body_50_variant6
+    word 13: CR_Hum_Body_50_s_variant6
+@ 1262  copy 5
+    word 7: CR_Hum_Head_50_variant27
+@ 1262  copy 15
+    word 7: CR_Hum_Head_51_variant27
+@ 1262  copy 16
+    word 7: CR_Hum_Head_50_variant27
+@ 1262  copy 17
+    word 7: CR_Hum_Head_51_variant27
+@ 1262  copy 6
+@ 1262  copy 7
+@ 1262  copy 20
+@ 1262  insert: "\r"
+@ 1262  copy 1
+@ 1262  copy 323
+@ 1262  copy 60
+@ 1262  copy 4
+    word 7: CR_Hum_Body_50_variant6
+    word 13: CR_Hum_Body_50_s_variant6
+@ 1262  copy 5
+    word 7: CR_Hum_Head_50_variant30
+@ 1262  copy 15
+    word 7: CR_Hum_Head_51_variant30
+@ 1262  copy 16
+    word 7: CR_Hum_Head_50_variant30
+@ 1262  copy 17
+    word 7: CR_Hum_Head_51_variant30
+@ 1262  copy 6
+@ 1262  copy 7
+@ 1262  copy 20
+@ 1262  insert: "\r"
+@ 1262  copy 82
+@ 1262  copy 323
+@ 1262  copy 60
+@ 1262  copy 4
+    word 7: CR_Hum_Body_50_variant6
+    word 13: CR_Hum_Body_50_s_variant6
+@ 1262  copy 5
+    word 7: CR_Hum_Head_50_variant30
+@ 1262  copy 15
+    word 7: CR_Hum_Head_51_variant30
+@ 1262  copy 16
+    word 7: CR_Hum_Head_50_variant30
+@ 1262  copy 17
+    word 7: CR_Hum_Head_51_variant30
+@ 1262  copy 6
+@ 1262  copy 7
+@ 1262  copy 20
+@ 1262  insert: "\r"
+@ 1262  copy 1
+@ 1262  copy 482
+@ 1262  copy 184
+@ 1262  copy 4
+    word 7: CR_Hum_Body_42_variant33
+    word 13: CR_Hum_Body_42_s_variant33
+@ 1262  copy 5
+    word 7: CR_Hum_Head_42_variant33
+@ 1262  copy 15
+    word 7: CR_Hum_Head_43_variant33
+@ 1262  copy 16
+    word 7: CR_Hum_Head_42_variant33
+@ 1262  copy 17
+    word 7: CR_Hum_Head_43_variant33
+@ 1262  copy 6
+@ 1262  copy 7
+@ 1262  copy 491
+@ 1262  insert: "\r"
+@ 1262  copy 82
+@ 1262  copy 482
+@ 1262  copy 184
+@ 1262  copy 4
+    word 7: CR_Hum_Body_42_variant33
+    word 13: CR_Hum_Body_42_s_variant33
+@ 1262  copy 5
+    word 7: CR_Hum_Head_42_variant33
+@ 1262  copy 15
+    word 7: CR_Hum_Head_43_variant33
+@ 1262  copy 16
+    word 7: CR_Hum_Head_42_variant33
+@ 1262  copy 17
+    word 7: CR_Hum_Head_43_variant33
+@ 1262  copy 491
+@ 1262  insert: "\r"
+@ 1262  insert: "\r"
+@ 1262  copy 537
+@ 1262  insert: "\r"
+@ 1262  copy 1
+@ 1262  copy 482
+@ 1262  copy 273
+@ 1262  copy 4
+    word 7: CR_Hum_Body_42_variant34
+    word 13: CR_Hum_Body_42_s_variant34
+@ 1262  copy 5
+    word 7: CR_Hum_Head_42_variant34
+@ 1262  copy 15
+    word 7: CR_Hum_Head_43_variant34
+@ 1262  copy 16
+    word 7: CR_Hum_Head_42_variant34
+@ 1262  copy 17
+    word 7: CR_Hum_Head_43_variant34
+@ 1262  copy 6
+@ 1262  copy 7
+@ 1262  copy 491
+@ 1262  insert: "\r"
+@ 1262  copy 82
+@ 1262  copy 482
+@ 1262  copy 273
+@ 1262  copy 4
+    word 7: CR_Hum_Body_42_variant34
+    word 13: CR_Hum_Body_42_s_variant34
+@ 1262  copy 5
+    word 7: CR_Hum_Head_42_variant34
+@ 1262  copy 15
+    word 7: CR_Hum_Head_43_variant34
+@ 1262  copy 16
+    word 7: CR_Hum_Head_42_variant34
+@ 1262  copy 17
+    word 7: CR_Hum_Head_43_variant34
+@ 1262  copy 491
+@ 1262  insert: "\r"
+@ 1262  insert: "\r"
+@ 1262  copy 537
+@ 1262  insert: "\r"
+@ 1262  copy 1
+@ 1262  copy 482
+@ 1262  copy 144
+@ 1262  copy 4
+    word 7: CR_Hum_Body_42_variant40
+    word 13: CR_Hum_Body_42_s_variant40
+@ 1262  copy 5
+    word 7: CR_Hum_Head_42_variant40
+@ 1262  copy 15
+    word 7: CR_Hum_Head_43_variant40
+@ 1262  copy 16
+    word 7: CR_Hum_Head_42_variant40
+@ 1262  copy 17
+    word 7: CR_Hum_Head_43_variant40
+@ 1262  copy 6
+@ 1262  copy 7
+@ 1262  copy 491
+@ 1262  insert: "\r"
+@ 1262  copy 82
+@ 1262  copy 482
+@ 1262  copy 144
+@ 1262  copy 4
+    word 7: CR_Hum_Body_42_variant40
+    word 13: CR_Hum_Body_42_s_variant40
+@ 1262  copy 5
+    word 7: CR_Hum_Head_42_variant40
+@ 1262  copy 15
+    word 7: CR_Hum_Head_43_variant40
+@ 1262  copy 16
+    word 7: CR_Hum_Head_42_variant40
+@ 1262  copy 17
+    word 7: CR_Hum_Head_43_variant40
+@ 1262  copy 491
+@ 1262  insert: "\r"
+@ 1262  insert: "\r"
+@ 1262  copy 537
+@ 1262  insert: "\r"
+@ 1262  copy 1
+@ 1262  copy 482
+@ 1262  copy 134
+@ 1262  copy 4
+    word 7: CR_Hum_Body_42_variant41
+    word 13: CR_Hum_Body_42_s_variant41
+@ 1262  copy 5
+    word 7: CR_Hum_Head_42_variant41
+@ 1262  copy 15
+    word 7: CR_Hum_Head_43_variant41
+@ 1262  copy 16
+    word 7: CR_Hum_Head_42_variant41
+@ 1262  copy 17
+    word 7: CR_Hum_Head_43_variant41
+@ 1262  copy 6
+@ 1262  copy 7
+@ 1262  copy 491
+@ 1262  insert: "\r"
+@ 1262  copy 82
+@ 1262  copy 482
+@ 1262  copy 134
+@ 1262  copy 4
+    word 7: CR_Hum_Body_42_variant41
+    word 13: CR_Hum_Body_42_s_variant41
+@ 1262  copy 5
+    word 7: CR_Hum_Head_42_variant41
+@ 1262  copy 15
+    word 7: CR_Hum_Head_43_variant41
+@ 1262  copy 16
+    word 7: CR_Hum_Head_42_variant41
+@ 1262  copy 17
+    word 7: CR_Hum_Head_43_variant41
+@ 1262  copy 491
+@ 1262  insert: "\r"
+@ 1262  insert: "\r"
+@ 1262  copy 537
+@ 1262  insert: "\r"
+@ 1262  copy 1
+@ 1262  copy 482
+@ 1262  copy 174
+@ 1262  copy 4
+    word 7: CR_Hum_Body_42_variant33
+    word 13: CR_Hum_Body_42_s_variant33
+@ 1262  copy 5
+    word 7: CR_Hum_Head_42_variant33
+@ 1262  copy 15
+    word 7: CR_Hum_Head_43_variant33
+@ 1262  copy 16
+    word 7: CR_Hum_Head_42_variant33
+@ 1262  copy 17
+    word 7: CR_Hum_Head_43_variant33
+@ 1262  copy 6
+@ 1262  copy 7
+@ 1262  copy 491
+@ 1262  insert: "\r"
+@ 1262  copy 82
+@ 1262  copy 482
+@ 1262  copy 174
+@ 1262  copy 4
+    word 7: CR_Hum_Body_42_variant33
+    word 13: CR_Hum_Body_42_s_variant33
+@ 1262  copy 5
+    word 7: CR_Hum_Head_42_variant33
+@ 1262  copy 15
+    word 7: CR_Hum_Head_43_variant33
+@ 1262  copy 16
+    word 7: CR_Hum_Head_42_variant33
+@ 1262  copy 17
+    word 7: CR_Hum_Head_43_variant33
+@ 1262  copy 491
+@ 1262  insert: "\r"
+@ 1262  insert: "\r"
+@ 1262  copy 537
+@ 1262  insert: "\r"
+@ 1262  copy 1
+@ 1262  copy 227
+@ 1262  copy 48
+@ 1262  copy 4
+    word 7: CR_Hum_Body_30_variant206
+    word 13: CR_Hum_Body_30_s_variant206
+@ 1262  copy 5
+    word 7: CR_Hum_Head_30_variant227
+@ 1262  copy 15
+    word 7: CR_Hum_Head_31_variant227
+@ 1262  copy 16
+    word 7: CR_Hum_Head_30_variant227
+@ 1262  copy 17
+    word 7: CR_Hum_Head_31_variant227
+@ 1262  copy 6
+@ 1262  copy 7
+@ 1262  copy 20
+@ 1262  insert: "\r"
+@ 1262  copy 82
+@ 1262  copy 227
+@ 1262  copy 48
+@ 1262  copy 4
+    word 7: CR_Hum_Body_30_variant206
+    word 13: CR_Hum_Body_30_s_variant206
+@ 1262  copy 5
+    word 7: CR_Hum_Head_30_variant227
+@ 1262  copy 15
+    word 7: CR_Hum_Head_31_variant227
+@ 1262  copy 16
+    word 7: CR_Hum_Head_30_variant227
+@ 1262  copy 17
+    word 7: CR_Hum_Head_31_variant227
+@ 1262  copy 6
+@ 1262  copy 7
+@ 1262  copy 20
+@ 1262  insert: "\r"
+@ 1262  copy 1
+@ 1262  copy 227
+@ 1262  copy 60
+@ 1262  copy 4
+    word 7: CR_Hum_Body_30_variant206
+    word 13: CR_Hum_Body_30_s_variant206
+@ 1262  copy 5
+    word 7: CR_Hum_Head_30_variant230
+@ 1262  copy 15
+    word 7: CR_Hum_Head_31_variant230
+@ 1262  copy 16
+    word 7: CR_Hum_Head_30_variant230
+@ 1262  copy 17
+    word 7: CR_Hum_Head_31_variant230
+@ 1262  copy 6
+@ 1262  copy 7
+@ 1262  copy 20
+@ 1262  insert: "\r"
+@ 1262  copy 82
+@ 1262  copy 227
+@ 1262  copy 60
+@ 1262  copy 4
+    word 7: CR_Hum_Body_30_variant206
+    word 13: CR_Hum_Body_30_s_variant206
+@ 1262  copy 5
+    word 7: CR_Hum_Head_30_variant230
+@ 1262  copy 15
+    word 7: CR_Hum_Head_31_variant230
+@ 1262  copy 16
+    word 7: CR_Hum_Head_30_variant230
+@ 1262  copy 17
+    word 7: CR_Hum_Head_31_variant230
+@ 1262  copy 6
+@ 1262  copy 7
+@ 1262  copy 20
+@ 1262  insert: "\r"
+@ 1262  copy 1
+@ 1262  copy 227
+@ 1262  copy 273
+@ 1262  copy 262
+@ 1262  copy 5
+    word 7: CR_Hum_Head_33_variant234
+@ 1262  copy 15
+    word 7: CR_Hum_Head_34_variant234
+@ 1262  copy 16
+    word 7: CR_Hum_Head_33_variant234
+@ 1262  copy 17
+    word 7: CR_Hum_Head_34_variant234
+@ 1262  copy 6
+@ 1262  copy 7
+@ 1262  copy 80
+@ 1262  insert: "\r"
+@ 1262  copy 82
+@ 1262  copy 227
+@ 1262  copy 273
+@ 1262  copy 262
+@ 1262  copy 5
+    word 7: CR_Hum_Head_33_variant234
+@ 1262  copy 15
+    word 7: CR_Hum_Head_34_variant234
+@ 1262  copy 16
+    word 7: CR_Hum_Head_33_variant234
+@ 1262  copy 17
+    word 7: CR_Hum_Head_34_variant234
+@ 1262  copy 80
+@ 1262  insert: "\r"
+@ 1262  insert: "\r"
+@ 1262  insert: "\r"
+@ 1262  copy 1
+@ 1262  copy 227
+@ 1262  copy 154
+@ 1262  copy 4
+    word 7: CR_Hum_Body_32_variant235
+    word 13: CR_Hum_Body_32_s_variant235
+@ 1262  copy 5
+    word 7: CR_Hum_Head_33_variant235
+@ 1262  copy 15
+    word 7: CR_Hum_Head_34_variant235
+@ 1262  copy 16
+    word 7: CR_Hum_Head_33_variant235
+@ 1262  copy 17
+    word 7: CR_Hum_Head_34_variant235
+@ 1262  copy 6
+@ 1262  copy 7
+@ 1262  copy 80
+@ 1262  insert: "\r"
+@ 1262  copy 82
+@ 1262  copy 227
+@ 1262  copy 154
+@ 1262  copy 4
+    word 7: CR_Hum_Body_32_variant235
+    word 13: CR_Hum_Body_32_s_variant235
+@ 1262  copy 5
+    word 7: CR_Hum_Head_33_variant235
+@ 1262  copy 15
+    word 7: CR_Hum_Head_34_variant235
+@ 1262  copy 16
+    word 7: CR_Hum_Head_33_variant235
+@ 1262  copy 17
+    word 7: CR_Hum_Head_34_variant235
+@ 1262  copy 80
+@ 1262  insert: "\r"
+@ 1262  insert: "\r"
+@ 1262  insert: "\r"
+@ 1262  copy 1
+@ 1262  copy 227
+@ 1262  copy 134
+@ 1262  copy 4
+    word 7: CR_Hum_Body_32_variant241
+    word 13: CR_Hum_Body_32_s_variant241
+@ 1262  copy 5
+    word 7: CR_Hum_Head_33_variant241
+@ 1262  copy 15
+    word 7: CR_Hum_Head_34_variant241
+@ 1262  copy 16
+    word 7: CR_Hum_Head_33_variant241
+@ 1262  copy 17
+    word 7: CR_Hum_Head_34_variant241
+@ 1262  copy 6
+@ 1262  copy 7
+@ 1262  copy 80
+@ 1262  insert: "\r"
+@ 1262  copy 82
+@ 1262  copy 227
+@ 1262  copy 134
+@ 1262  copy 4
+    word 7: CR_Hum_Body_32_variant241
+    word 13: CR_Hum_Body_32_s_variant241
+@ 1262  copy 5
+    word 7: CR_Hum_Head_33_variant241
+@ 1262  copy 15
+    word 7: CR_Hum_Head_34_variant241
+@ 1262  copy 16
+    word 7: CR_Hum_Head_33_variant241
+@ 1262  copy 17
+    word 7: CR_Hum_Head_34_variant241
+@ 1262  copy 80

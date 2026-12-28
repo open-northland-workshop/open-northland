@@ -1,0 +1,9 @@
+{
+  "steps": [
+    {
+      "take": "DataX/Libs/t.dat",
+      "from": "wonder-pl",
+      "to": "Libs/"
+    }
+  ]
+}

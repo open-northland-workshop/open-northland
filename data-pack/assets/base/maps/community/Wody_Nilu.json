@@ -1,0 +1,14 @@
+{
+  "steps": [
+    {
+      "take": "CnModMaps/Wody_Nilu/**",
+      "from": "cnmod-1.3.2",
+      "to": "Wody_Nilu/"
+    },
+    {
+      "take": "maps/Wody_Nilu/opennorthland.json",
+      "from": "open-northland",
+      "to": "Wody_Nilu/"
+    }
+  ]
+}

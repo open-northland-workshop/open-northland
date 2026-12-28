@@ -1,0 +1,46 @@
+{
+  "steps": [
+    {
+      "take": "data/maps/multiplayer_007_special_coop/map.dat",
+      "from": "asgard-pl",
+      "to": "multiplayer_007_special_coop/"
+    },
+    {
+      "take": "data/maps/multiplayer_007_special_coop/minimap/minimap.pcx",
+      "from": "asgard-pl",
+      "to": "multiplayer_007_special_coop/minimap/"
+    },
+    {
+      "take": "data/maps/multiplayer_007_special_coop/text/pol/briefings/**",
+      "from": "asgard-pl",
+      "to": "multiplayer_007_special_coop/text/pol/briefings/"
+    },
+    {
+      "run": "map-text",
+      "take": "data/maps/multiplayer_007_special_coop/map.cif",
+      "from": "asgard-pl",
+      "to": "multiplayer_007_special_coop/"
+    },
+    {
+      "run": "strings-text",
+      "take": "data/maps/multiplayer_007_special_coop/text/pol/strings.cif",
+      "from": "asgard-pl",
+      "to": "multiplayer_007_special_coop/text/pol/"
+    },
+    {
+      "take": "maps/multiplayer_007_special_coop/opennorthland.json",
+      "from": "open-northland",
+      "to": "multiplayer_007_special_coop/"
+    },
+    {
+      "patch": "multiplayer_007_special_coop/text/pol/strings.ini",
+      "sha256": "46ec18638d79fae7350be50f8221bff3fc37ca62e7f43a8c06b2d0d8a347e023",
+      "why": "Name the map's mode instead of putting it before the map's name.",
+      "encoding": "cp1250",
+      "edits": [
+        "@ 2  chars 12-18 delete",
+        "@ 11  insert: stringn 90100 \"Współpraca\""
+      ]
+    }
+  ]
+}

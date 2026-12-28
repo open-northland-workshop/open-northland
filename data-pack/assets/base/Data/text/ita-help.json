@@ -1,0 +1,9 @@
+{
+  "steps": [
+    {
+      "take": "translations/Data/text/ita/strings/help/houseshelp.ini",
+      "from": "open-northland-restricted-assets",
+      "to": "ita/strings/help/houseshelp.ini"
+    }
+  ]
+}

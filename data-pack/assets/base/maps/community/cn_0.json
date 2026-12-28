@@ -1,0 +1,14 @@
+{
+  "steps": [
+    {
+      "take": "CnModMaps/cn_0/**",
+      "from": "cnmod-1.3.2",
+      "to": "cn_0/"
+    },
+    {
+      "take": "maps/cn_0/opennorthland.json",
+      "from": "open-northland",
+      "to": "cn_0/"
+    }
+  ]
+}

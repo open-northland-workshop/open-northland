@@ -1,0 +1,85 @@
+{
+  "steps": [
+    {
+      "run": "strings-text",
+      "take": "data/maps/campaign_02_03/text/eng/strings.cif",
+      "from": "northland-it",
+      "to": "campaign_02_03/locales/ita/text/ita/"
+    },
+    {
+      "patch": "campaign_02_03/locales/ita/text/ita/strings.ini",
+      "sha256": "af681c1be5d0d2a5b2b6f7aa233730b98df3c731461c510033bff3a1694175f1",
+      "why": "Write the accents the original spells with an apostrophe, correct its errors and use the names of the game's Italian texts.",
+      "encoding": "cp1252",
+      "edits": [
+        "@ 6  chars 52-57: unità",
+        "@ 9  chars 53-58: unità",
+        "@ 13  chars 16-21: Tribù",
+        "@ 19  chars 13-18: Città",
+        "@ 26  words 7-8: Groenlandia"
+      ]
+    },
+    {
+      "take": "data/maps/campaign_02_03/text/eng/**",
+      "from": "northland-en",
+      "to": "campaign_02_03/locales/ita/text/ita/",
+      "except": [
+        "briefings/briefings.txt",
+        "strings.cif"
+      ]
+    },
+    {
+      "take": "data/maps/campaign_02_03/text/eng/briefings/briefings.txt",
+      "from": "northland-it",
+      "to": "campaign_02_03/locales/ita/text/ita/briefings/"
+    },
+    {
+      "patch": "campaign_02_03/locales/ita/text/ita/briefings/briefings.txt",
+      "sha256": "5b1ff2be53cc764bfde9f9d743fe65f80235505d7695107e1568a19a9eeda8c6",
+      "why": "Write the accents the original spells with an apostrophe, and correct its spelling.",
+      "encoding": "cp1252",
+      "edits": [
+        "@ 7  chars 164-167: più",
+        "@ 7  chars 203-206: più",
+        "@ 11  chars 154-160: perché",
+        "@ 23  chars 163-164: è",
+        "@ 27  chars 69-72: già",
+        "@ 27  chars 141-142: è",
+        "@ 29  chars 64-67: più",
+        "@ 37  chars 18-19: è",
+        "@ 37  chars 78-82: così",
+        "@ 39  chars 62-66: così",
+        "@ 46  chars 1-4: Più",
+        "@ 54  chars 4-5: è",
+        "@ 54  chars 86-88: là",
+        "@ 61  chars 174-182: riuscirò",
+        "@ 61  chars 204-208: però",
+        "@ 74  word 4: esploratori",
+        "@ 74  chars 25-26: è",
+        "@ 74  chars 78-79: è",
+        "@ 94  chars 23-31: tribù è",
+        "@ 100  chars 10-11: è",
+        "@ 102  chars 150-151: è",
+        "@ 103  chars 82-83: è",
+        "@ 107  chars 129-132: più",
+        "@ 116  chars 2-3: È",
+        "@ 116  chars 156-161: unirò",
+        "@ 131  chars 92-98: Perché",
+        "@ 139  chars 37-38: è",
+        "@ 139  chars 120-127: rimarrà",
+        "@ 147  chars 40-41: è",
+        "@ 147  chars 108-109: è",
+        "@ 147  chars 199-206: rimarrà",
+        "@ 155  chars 40-41: è",
+        "@ 155  chars 118-119: è",
+        "@ 155  chars 205-212: rimarrà",
+        "@ 163  chars 40-41: è",
+        "@ 163  chars 117-118: è",
+        "@ 163  chars 204-211: rimarrà",
+        "@ 170  chars 40-41: è",
+        "@ 170  chars 92-93: è",
+        "@ 170  chars 179-186: rimarrà"
+      ]
+    }
+  ]
+}

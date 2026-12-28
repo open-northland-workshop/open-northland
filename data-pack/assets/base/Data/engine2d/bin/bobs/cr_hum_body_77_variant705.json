@@ -1,0 +1,27 @@
+{
+  "steps": [
+    {
+      "take": "data/engine2d/bin/bobs/cr_hum_body_77.bmd",
+      "from": "wonder-pl",
+      "to": "cr_hum_body_77_variant705.bmd"
+    },
+    {
+      "frames": "cr_hum_body_77_variant705.bmd",
+      "take": "sprites/egypt/cr_hum_body_77_variant705.bmd",
+      "from": "open-northland",
+      "map": [
+        "106-165 = 0-59",
+        "812 = 60"
+      ]
+    },
+    {
+      "frames": "cr_hum_body_77_variant705.bmd",
+      "take": "graphics/sprites/egypt/cr_hum_body_77_variant705.bmd",
+      "from": "open-northland-restricted-assets",
+      "map": [
+        "600-811 = 0-211",
+        "813-983 = 212-382"
+      ]
+    }
+  ]
+}

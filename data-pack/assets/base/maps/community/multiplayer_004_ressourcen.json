@@ -1,0 +1,46 @@
+{
+  "steps": [
+    {
+      "take": "data/maps/multiplayer_004_ressourcen/map.dat",
+      "from": "asgard-pl",
+      "to": "multiplayer_004_ressourcen/"
+    },
+    {
+      "take": "data/maps/multiplayer_004_ressourcen/minimap/minimap.pcx",
+      "from": "asgard-pl",
+      "to": "multiplayer_004_ressourcen/minimap/"
+    },
+    {
+      "take": "data/maps/multiplayer_004_ressourcen/text/pol/briefings/**",
+      "from": "asgard-pl",
+      "to": "multiplayer_004_ressourcen/text/pol/briefings/"
+    },
+    {
+      "run": "map-text",
+      "take": "data/maps/multiplayer_004_ressourcen/map.cif",
+      "from": "asgard-pl",
+      "to": "multiplayer_004_ressourcen/"
+    },
+    {
+      "run": "strings-text",
+      "take": "data/maps/multiplayer_004_ressourcen/text/pol/strings.cif",
+      "from": "asgard-pl",
+      "to": "multiplayer_004_ressourcen/text/pol/"
+    },
+    {
+      "take": "maps/multiplayer_004_ressourcen/opennorthland.json",
+      "from": "open-northland",
+      "to": "multiplayer_004_ressourcen/"
+    },
+    {
+      "patch": "multiplayer_004_ressourcen/text/pol/strings.ini",
+      "sha256": "5a05e178c107bb676dcc8b273e478edf4eff9fd762eb3583dec01bf1ec1bc9b8",
+      "why": "Name the map's mode instead of putting it before the map's name.",
+      "encoding": "cp1250",
+      "edits": [
+        "@ 2  chars 12-21 delete",
+        "@ 13  insert: stringn 90100 \"Ekonomia\""
+      ]
+    }
+  ]
+}

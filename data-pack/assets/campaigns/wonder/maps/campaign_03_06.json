@@ -1,0 +1,37 @@
+{
+  "steps": [
+    {
+      "take": "data/maps/campaign_03_06/**",
+      "from": "wonder-pl",
+      "to": "campaign_03_06/locales/pol/",
+      "except": [
+        "map.cif",
+        "map.dat"
+      ]
+    },
+    {
+      "take": [
+        "data/maps/campaign_03_06/map.cif",
+        "data/maps/campaign_03_06/map.dat"
+      ],
+      "from": "wonder-pl",
+      "to": "campaign_03_06/world/"
+    },
+    {
+      "patch": "campaign_03_06/locales/pol/text/pol/briefings/0000.hlt",
+      "sha256": "a56f09a63aa8bd3635e4538344e480460d407a05d623a6069a1dcd6b23647da4",
+      "why": "Speak a page the original leaves silent.",
+      "edits": [
+        "@ 10  insert: <onscreencallback:2000,9000,0>"
+      ]
+    },
+    {
+      "patch": "campaign_03_06/locales/pol/text/pol/briefings/0050.hlt",
+      "sha256": "052a5345623cb3f5949eba28c9b411fb8b990f485bf0eed96a96f7001ff0683f",
+      "why": "Speak a page the original leaves silent.",
+      "edits": [
+        "@ 10  insert: <onscreencallback:2000,9050,0>"
+      ]
+    }
+  ]
+}

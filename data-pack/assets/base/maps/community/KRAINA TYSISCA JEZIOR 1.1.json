@@ -1,0 +1,14 @@
+{
+  "steps": [
+    {
+      "take": "CnModMaps/KRAINA TYSISCA JEZIOR 1.1/**",
+      "from": "cnmod-1.3.2",
+      "to": "KRAINA TYSISCA JEZIOR 1.1/"
+    },
+    {
+      "take": "maps/KRAINA TYSISCA JEZIOR 1.1/opennorthland.json",
+      "from": "open-northland",
+      "to": "KRAINA TYSISCA JEZIOR 1.1/"
+    }
+  ]
+}

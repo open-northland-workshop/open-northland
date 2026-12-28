@@ -1,0 +1,9 @@
+{
+  "steps": [
+    {
+      "take": "translations/maps/community/weinachten_2002/**",
+      "from": "open-northland-restricted-assets",
+      "to": "weinachten_2002/"
+    }
+  ]
+}

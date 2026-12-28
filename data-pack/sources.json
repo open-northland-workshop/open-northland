@@ -1,0 +1,114 @@
+[
+  {
+    "id": "wonder-pl",
+    "title": "Cultures: 8th Wonder of the World (PL)",
+    "identify": {
+      "path": "DataX/Libs/data0001.lib",
+      "sha256": "1d01a28d866a0d35783ba9330810a095925c3f57d89bbf2801c57f15f562784a"
+    }
+  },
+  {
+    "id": "northland-en",
+    "title": "Cultures: Northland (EN)",
+    "identify": {
+      "path": "DataX/Libs/data0001.lib",
+      "sha256": "0bc63076f95e360ca56b5029fe767135abe3d2f7477fdb2b6f70fdd468da18df"
+    }
+  },
+  {
+    "id": "northland-pl",
+    "title": "Cultures: Northland (PL)",
+    "identify": {
+      "path": "DataX/Libs/data0001.lib",
+      "sha256": "b2e1ceeb8675d5271d06b1bc5c6bf3bdcd9be13d1d8db6ec06536cb0ee1154f4"
+    }
+  },
+  {
+    "id": "asgard-pl",
+    "title": "Cultures 2: The Gates of Asgard (PL)",
+    "identify": {
+      "path": "DataX/Libs/data0001.lib",
+      "sha256": "f228f6ba0351a45ea1b2b08ff09e931e28c08f29aa555fef76898492c945d942"
+    }
+  },
+  {
+    "id": "cnmod-1.3.2",
+    "title": "CnMod 1.3.2",
+    "identify": {
+      "path": "DataCnmd/types/weapons.ini",
+      "sha256": "fa8eb08ad2bf45c143c613db5aff020eeb46bd7c444f99e0f98cd2162c5b64ed"
+    }
+  },
+  {
+    "id": "wonder-en",
+    "title": "Cultures: 8th Wonder of the World (EN)",
+    "identify": {
+      "path": "DataX/Libs/data0001.lib",
+      "sha256": "238263d99db1ef55f69b1f2412ed9856887178bdb7a7f7f159725f0526c2626c"
+    }
+  },
+  {
+    "id": "wonder-de",
+    "title": "Cultures: 8th Wonder of the World (DE)",
+    "identify": {
+      "path": "DataX/Libs/data0001.lib",
+      "sha256": "75ec6972d931ae825ed178f690fa87a461d8041e702049aad2b6377c7451c02f"
+    }
+  },
+  {
+    "id": "northland-de",
+    "title": "Cultures: Northland (DE)",
+    "identify": {
+      "path": "DataX/Libs/data0001.lib",
+      "sha256": "51ab925d90e4d29de774293fea92ca273eb659ffbf8c509124057add0714181a"
+    }
+  },
+  {
+    "id": "northland-it",
+    "title": "Cultures: Northland (IT)",
+    "identify": {
+      "path": "DataX/Libs/data0001.lib",
+      "sha256": "7d6a858df98a1c6f27574146e3713e0d79d12a246cac5f3c4f550540905623bf"
+    }
+  },
+  {
+    "id": "asgard-en",
+    "title": "Cultures 2: The Gates of Asgard (EN)",
+    "identify": {
+      "path": "DataX/Libs/data0001.lib",
+      "sha256": "66044ff3a23bc81a14fb572742ee97dfec80618c9ce7acc5500c14726ee84a23"
+    }
+  },
+  {
+    "id": "asgard-de",
+    "title": "Cultures 2: The Gates of Asgard (DE, 1.05)",
+    "identify": {
+      "path": "DataX/Libs/data0001.lib",
+      "sha256": "017c9692e3254d53599a9c01e7bf801a4ed4cf57be64f19d1c1f4db6035d1286"
+    }
+  },
+  {
+    "id": "saga-de",
+    "title": "Cultures: Die Saga (DE)",
+    "identify": {
+      "path": "DataX/Libs/data0001.lib",
+      "sha256": "0c9708154b7ca2f8ef9807490647650f28664cd2a13d4919657b533d281bfad1"
+    }
+  },
+  {
+    "id": "cultures-1",
+    "title": "Cultures 1: Discovery of Vinland",
+    "identify": {
+      "path": "data_l/data_v.lib",
+      "sha256": "efe92f5c2376445a9f0f0ecf2fdae06a28a2d9d9102d523baf2e97d3a0756fdb"
+    }
+  },
+  {
+    "id": "open-northland-restricted-assets",
+    "title": "Open Northland: assets of restricted or unsettled rights (the project's private repository)",
+    "identify": {
+      "path": "open-northland-source.txt",
+      "sha256": "71270eafcbe913368a64e3dbb9f50bb9cf832988fcaa18f3a11462c917034c52"
+    }
+  }
+]

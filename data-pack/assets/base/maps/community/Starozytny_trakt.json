@@ -1,0 +1,14 @@
+{
+  "steps": [
+    {
+      "take": "CnModMaps/Starozytny_trakt/**",
+      "from": "cnmod-1.3.2",
+      "to": "Starozytny_trakt/"
+    },
+    {
+      "take": "maps/Starozytny_trakt/opennorthland.json",
+      "from": "open-northland",
+      "to": "Starozytny_trakt/"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "steps": [
+    {
+      "take": [
+        "Data/text/ger/hypertext/ingamehelp/index.hlt",
+        "Data/text/ger/hypertext/ingamehelp/keys.txt"
+      ],
+      "from": "cnmod-1.3.2",
+      "to": "ingamehelp/"
+    }
+  ]
+}

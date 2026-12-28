@@ -1,0 +1,14 @@
+{
+  "steps": [
+    {
+      "take": "CnModMaps/WIELKA_KOLONIZACJA II_1.1/**",
+      "from": "cnmod-1.3.2",
+      "to": "WIELKA_KOLONIZACJA II_1.1/"
+    },
+    {
+      "take": "maps/WIELKA_KOLONIZACJA II_1.1/opennorthland.json",
+      "from": "open-northland",
+      "to": "WIELKA_KOLONIZACJA II_1.1/"
+    }
+  ]
+}

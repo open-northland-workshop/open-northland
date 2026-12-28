@@ -1,0 +1,8 @@
+{
+  "steps": [
+    {
+      "take": "Data/logic/humanjobexperiencetypes.ini",
+      "from": "cnmod-1.3.2"
+    }
+  ]
+}

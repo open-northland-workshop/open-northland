@@ -1,0 +1,9 @@
+{
+  "steps": [
+    {
+      "take": "Data/gui/lang/eng/bobs/**",
+      "from": "cnmod-1.3.2",
+      "to": "bobs/"
+    }
+  ]
+}

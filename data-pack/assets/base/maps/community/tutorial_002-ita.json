@@ -1,0 +1,13 @@
+{
+  "steps": [
+    {
+      "take": "data/maps/tutorial_002/text/eng/**",
+      "from": "northland-en",
+      "to": "tutorial_002/text/ita/",
+      "except": [
+        "briefings/briefings.txt",
+        "strings.cif"
+      ]
+    }
+  ]
+}

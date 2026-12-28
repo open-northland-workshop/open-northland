@@ -1,0 +1,25 @@
+{
+  "steps": [
+    {
+      "take": "data/maps/multiplayer_007_millitär/map.dat",
+      "from": "asgard-pl",
+      "to": "multiplayer_007_millitar/"
+    },
+    {
+      "take": "data/maps/multiplayer_007_millitär/minimap/minimap.pcx",
+      "from": "asgard-pl",
+      "to": "multiplayer_007_millitar/minimap/"
+    },
+    {
+      "run": "map-text",
+      "take": "data/maps/multiplayer_007_millitär/map.cif",
+      "from": "asgard-pl",
+      "to": "multiplayer_007_millitar/"
+    },
+    {
+      "take": "maps/multiplayer_007_millitar/opennorthland.json",
+      "from": "open-northland",
+      "to": "multiplayer_007_millitar/"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "steps": [
+    {
+      "take": "CnModMaps/TRYBUTY_DWOCH_SWIATOW/**",
+      "from": "cnmod-1.3.2",
+      "to": "TRYBUTY_DWOCH_SWIATOW/"
+    },
+    {
+      "take": "maps/TRYBUTY_DWOCH_SWIATOW/opennorthland.json",
+      "from": "open-northland",
+      "to": "TRYBUTY_DWOCH_SWIATOW/"
+    }
+  ]
+}

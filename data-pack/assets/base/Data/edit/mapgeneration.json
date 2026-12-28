@@ -1,0 +1,9 @@
+{
+  "steps": [
+    {
+      "take": "data/edit/mapgeneration/**",
+      "from": "wonder-pl",
+      "to": "mapgeneration/"
+    }
+  ]
+}

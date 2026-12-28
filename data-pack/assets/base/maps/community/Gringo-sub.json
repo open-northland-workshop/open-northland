@@ -1,0 +1,14 @@
+{
+  "steps": [
+    {
+      "take": "CnModMaps/Gringo-sub/**",
+      "from": "cnmod-1.3.2",
+      "to": "Gringo-sub/"
+    },
+    {
+      "take": "maps/Gringo-sub/opennorthland.json",
+      "from": "open-northland",
+      "to": "Gringo-sub/"
+    }
+  ]
+}

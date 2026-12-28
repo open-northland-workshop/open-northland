@@ -1,0 +1,25 @@
+{
+  "steps": [
+    {
+      "take": "data/maps/singleplayer_03_04/text/pol/briefings/**",
+      "from": "wonder-pl",
+      "to": "singleplayer_03_04/text/rus/briefings/",
+      "except": [
+        "briefings.txt",
+        "fonts/font10.fnt",
+        "fonts/font12.fnt",
+        "fonts/fonthead16bld.fnt"
+      ]
+    },
+    {
+      "take": "data/maps/campaign_02_01/text/eng/briefings/fonts/**",
+      "from": "northland-en",
+      "to": "singleplayer_03_04/text/rus/briefings/fonts/"
+    },
+    {
+      "take": "translations/maps/community/singleplayer_03_04/**",
+      "from": "open-northland-restricted-assets",
+      "to": "singleplayer_03_04/"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "steps": [
+    {
+      "take": [
+        "data/maps/campaign_01_01/text/eng/briefings/fonts/font10.fnt",
+        "data/maps/campaign_01_01/text/eng/briefings/fonts/font12.fnt",
+        "data/maps/campaign_01_01/text/eng/briefings/fonts/font_10.fnt",
+        "data/maps/campaign_01_01/text/eng/briefings/fonts/fonthead16bld.fnt"
+      ],
+      "from": "asgard-en",
+      "to": "multiplayer_004_ressourcen/text/rus/briefings/fonts/"
+    },
+    {
+      "take": [
+        "data/maps/campaign_01_01/text/pol/briefings/palettes/font_dark.pcx",
+        "data/maps/campaign_01_01/text/pol/briefings/palettes/pal_white.bmp"
+      ],
+      "from": "asgard-pl",
+      "to": "multiplayer_004_ressourcen/text/rus/briefings/palettes/"
+    },
+    {
+      "take": "data/maps/multiplayer_02_06_ressourcen/text/pol/briefings/0000.hlt",
+      "from": "wonder-pl",
+      "to": "multiplayer_004_ressourcen/text/rus/briefings/"
+    },
+    {
+      "take": "translations/maps/community/multiplayer_004_ressourcen/**",
+      "from": "open-northland-restricted-assets",
+      "to": "multiplayer_004_ressourcen/"
+    }
+  ]
+}

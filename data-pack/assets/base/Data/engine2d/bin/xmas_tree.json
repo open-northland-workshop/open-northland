@@ -1,0 +1,17 @@
+{
+  "steps": [
+    {
+      "take": [
+        "christmas/ls_xmas_tree.bmd",
+        "christmas/ls_xmas_tree_s.bmd"
+      ],
+      "from": "open-northland",
+      "to": "bobs/"
+    },
+    {
+      "take": "christmas/xmas_tree.pcx",
+      "from": "open-northland",
+      "to": "palettes/landscapes/"
+    }
+  ]
+}

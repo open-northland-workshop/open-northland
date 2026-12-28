@@ -1,0 +1,90 @@
+{
+  "steps": [
+    {
+      "run": "strings-text",
+      "take": "data/maps/campaign_02_01/text/eng/strings.cif",
+      "from": "northland-it",
+      "to": "campaign_02_01/locales/ita/text/ita/"
+    },
+    {
+      "patch": "campaign_02_01/locales/ita/text/ita/strings.ini",
+      "sha256": "c39b95cd80a52fa9c8eaa478aac70dc617fab1342e42646573fe407dcd503ab4",
+      "why": "Write the accents the original spells with an apostrophe, correct its errors and use the names of the game's Italian texts.",
+      "encoding": "cp1252",
+      "edits": [
+        "@ 2  chars 20-26: finché",
+        "@ 11  chars 21-26: unità",
+        "@ 14  chars 87-90: più",
+        "@ 15  chars 16-21: tribù"
+      ]
+    },
+    {
+      "take": "data/maps/campaign_02_01/text/eng/**",
+      "from": "northland-en",
+      "to": "campaign_02_01/locales/ita/text/ita/",
+      "except": [
+        "briefings/briefings.txt",
+        "strings.cif"
+      ]
+    },
+    {
+      "take": "data/maps/campaign_02_01/text/eng/briefings/briefings.txt",
+      "from": "northland-it",
+      "to": "campaign_02_01/locales/ita/text/ita/briefings/"
+    },
+    {
+      "patch": "campaign_02_01/locales/ita/text/ita/briefings/briefings.txt",
+      "sha256": "e77051467ca518d01d6971f930f2b08de8e281b2e21befb7d54c1ece1a9c9a14",
+      "why": "Write the accents the original spells with an apostrophe, and correct its spelling.",
+      "encoding": "cp1252",
+      "edits": [
+        "@ 7  chars 65-70: tribù",
+        "@ 7  chars 195-196: è",
+        "@ 11  chars 32-33: è",
+        "@ 11  chars 63-64: è",
+        "@ 15  chars 60-61: è",
+        "@ 15  chars 81-86: città",
+        "@ 16  chars 129-130: è",
+        "@ 20  chars 42-46: così",
+        "@ 24  chars 42-54: tranquillità",
+        "@ 26  chars 237-239: lì",
+        "@ 45  chars 204-207: già",
+        "@ 45  chars 322-325: già",
+        "@ 52  chars 123-126: più",
+        "@ 63  chars 96-97: è",
+        "@ 63  chars 136-139: già",
+        "@ 63  chars 312-313: è",
+        "@ 67  chars 90-93: più",
+        "@ 73  chars 41-44: più",
+        "@ 73  chars 108-112: così",
+        "@ 94  word 3: esploratori",
+        "@ 106  chars 163-164: è",
+        "@ 109  chars 38-39 delete",
+        "@ 112  chars 40-41: è",
+        "@ 112  chars 81-82: è",
+        "@ 112  chars 152-153: è",
+        "@ 112  chars 329-333: darò",
+        "@ 127  chars 46-49: già",
+        "@ 127  chars 69-70: è",
+        "@ 130  chars 1-5: Così",
+        "@ 137  chars 122-125: più",
+        "@ 137  chars 214-217: più",
+        "@ 145  chars 30-31: è",
+        "@ 153  chars 9-12: già",
+        "@ 154  chars 1-2: È",
+        "@ 170  chars 37-38: è",
+        "@ 170  chars 120-127: rimarrà",
+        "@ 178  chars 40-41: è",
+        "@ 178  chars 108-109: è",
+        "@ 178  chars 199-206: rimarrà",
+        "@ 182  char 40 delete",
+        "@ 186  chars 40-41: è",
+        "@ 186  chars 118-119: è",
+        "@ 186  chars 205-212: rimarrà",
+        "@ 194  chars 40-41: è",
+        "@ 194  chars 92-93: è",
+        "@ 194  chars 179-186: rimarrà"
+      ]
+    }
+  ]
+}

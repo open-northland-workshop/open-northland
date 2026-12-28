@@ -1,0 +1,11 @@
+{
+  "steps": [
+    {
+      "take": [
+        "data/gui/lang/pol/bobs/ls_gui_window.bmd",
+        "data/gui/lang/pol/bobs/ls_gui_window_s.bmd"
+      ],
+      "from": "wonder-pl"
+    }
+  ]
+}

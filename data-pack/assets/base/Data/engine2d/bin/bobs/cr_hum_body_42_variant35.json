@@ -1,0 +1,46 @@
+{
+  "steps": [
+    {
+      "take": "data/engine2d/bin/bobs/cr_hum_body_42.bmd",
+      "from": "wonder-pl",
+      "to": "cr_hum_body_42_variant35.bmd"
+    },
+    {
+      "frames": "cr_hum_body_42_variant35.bmd",
+      "take": "sprites/saracen/cr_hum_body_42_variant35.bmd",
+      "from": "open-northland",
+      "map": [
+        "0-333 = 0-333",
+        "357-631 = 334-608"
+      ]
+    },
+    {
+      "frames": "cr_hum_body_42_variant35.bmd",
+      "take": "graphics/sprites/saracen/cr_hum_body_42_variant35.bmd",
+      "from": "open-northland-restricted-assets",
+      "map": [
+        "334-356 = 0-22"
+      ]
+    },
+    {
+      "take": "data/engine2d/bin/bobs/cr_hum_body_42_s.bmd",
+      "from": "wonder-pl",
+      "to": "cr_hum_body_42_s_variant35.bmd"
+    },
+    {
+      "frames": "cr_hum_body_42_s_variant35.bmd",
+      "take": "data/engine2d/bin/bobs/cr_hum_body_05_s.bmd",
+      "from": "wonder-pl",
+      "map": [
+        "0-149 = 0-149",
+        "160-175 = 160-175",
+        "186-201 = 186-201",
+        "212-227 = 212-227",
+        "238-253 = 238-253",
+        "264-279 = 264-279",
+        "290-320 = 290-320",
+        "357-631 = 357-631"
+      ]
+    }
+  ]
+}

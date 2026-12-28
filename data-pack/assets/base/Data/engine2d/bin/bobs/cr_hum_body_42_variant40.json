@@ -1,0 +1,30 @@
+{
+  "steps": [
+    {
+      "take": "data/engine2d/bin/bobs/cr_hum_body_42.bmd",
+      "from": "wonder-pl",
+      "to": "cr_hum_body_42_variant40.bmd"
+    },
+    {
+      "frames": "cr_hum_body_42_variant40.bmd",
+      "take": "sprites/saracen/cr_hum_body_42_variant40.bmd",
+      "from": "open-northland",
+      "map": [
+        "1950-1965 = 0-15"
+      ]
+    },
+    {
+      "take": "data/engine2d/bin/bobs/cr_hum_body_42_s.bmd",
+      "from": "wonder-pl",
+      "to": "cr_hum_body_42_s_variant40.bmd"
+    },
+    {
+      "frames": "cr_hum_body_42_s_variant40.bmd",
+      "take": "data/engine2d/bin/bobs/cr_hum_body_05_s.bmd",
+      "from": "wonder-pl",
+      "map": [
+        "1950-1965 = 1950-1965"
+      ]
+    }
+  ]
+}

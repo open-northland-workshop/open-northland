@@ -1,0 +1,74 @@
+{
+  "steps": [
+    {
+      "take": "translations/campaigns/saga/maps/campaign_04_01/locales/pol/**",
+      "from": "open-northland-restricted-assets",
+      "to": "maps/campaign_04_01/locales/pol/"
+    },
+    {
+      "take": "translations/campaigns/saga/maps/campaign_04_01_sub1/locales/pol/**",
+      "from": "open-northland-restricted-assets",
+      "to": "maps/campaign_04_01_sub1/locales/pol/"
+    },
+    {
+      "take": "translations/campaigns/saga/maps/campaign_04_01_sub2/locales/pol/**",
+      "from": "open-northland-restricted-assets",
+      "to": "maps/campaign_04_01_sub2/locales/pol/"
+    },
+    {
+      "take": "translations/campaigns/saga/maps/campaign_04_01_sub3/locales/pol/**",
+      "from": "open-northland-restricted-assets",
+      "to": "maps/campaign_04_01_sub3/locales/pol/"
+    },
+    {
+      "take": "translations/campaigns/saga/maps/campaign_04_02/locales/pol/**",
+      "from": "open-northland-restricted-assets",
+      "to": "maps/campaign_04_02/locales/pol/"
+    },
+    {
+      "take": "translations/campaigns/saga/maps/campaign_04_02_sub1/locales/pol/**",
+      "from": "open-northland-restricted-assets",
+      "to": "maps/campaign_04_02_sub1/locales/pol/"
+    },
+    {
+      "take": "translations/campaigns/saga/maps/campaign_04_02_sub2/locales/pol/**",
+      "from": "open-northland-restricted-assets",
+      "to": "maps/campaign_04_02_sub2/locales/pol/"
+    },
+    {
+      "take": "translations/campaigns/saga/maps/campaign_04_03/locales/pol/**",
+      "from": "open-northland-restricted-assets",
+      "to": "maps/campaign_04_03/locales/pol/"
+    },
+    {
+      "take": "translations/campaigns/saga/maps/campaign_04_03_sub1/locales/pol/**",
+      "from": "open-northland-restricted-assets",
+      "to": "maps/campaign_04_03_sub1/locales/pol/"
+    },
+    {
+      "take": "translations/campaigns/saga/maps/campaign_04_04/locales/pol/**",
+      "from": "open-northland-restricted-assets",
+      "to": "maps/campaign_04_04/locales/pol/"
+    },
+    {
+      "take": "translations/campaigns/saga/maps/campaign_04_04_sub1/locales/pol/**",
+      "from": "open-northland-restricted-assets",
+      "to": "maps/campaign_04_04_sub1/locales/pol/"
+    },
+    {
+      "take": "translations/campaigns/saga/maps/campaign_04_04_sub2/locales/pol/**",
+      "from": "open-northland-restricted-assets",
+      "to": "maps/campaign_04_04_sub2/locales/pol/"
+    },
+    {
+      "take": "translations/campaigns/saga/maps/campaign_04_05/locales/pol/**",
+      "from": "open-northland-restricted-assets",
+      "to": "maps/campaign_04_05/locales/pol/"
+    },
+    {
+      "take": "translations/campaigns/saga/maps/campaign_04_05_sub1/locales/pol/**",
+      "from": "open-northland-restricted-assets",
+      "to": "maps/campaign_04_05_sub1/locales/pol/"
+    }
+  ]
+}

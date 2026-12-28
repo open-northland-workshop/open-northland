@@ -1,0 +1,14 @@
+{
+  "steps": [
+    {
+      "take": "CnModMaps/Diamentowa_Dolina/**",
+      "from": "cnmod-1.3.2",
+      "to": "Diamentowa_Dolina/"
+    },
+    {
+      "take": "maps/Diamentowa_Dolina/opennorthland.json",
+      "from": "open-northland",
+      "to": "Diamentowa_Dolina/"
+    }
+  ]
+}

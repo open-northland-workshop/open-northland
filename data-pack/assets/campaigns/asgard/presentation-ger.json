@@ -1,0 +1,17 @@
+{
+  "steps": [
+    {
+      "run": "campaign-pictures",
+      "take": "data/gui/**",
+      "from": "asgard-de",
+      "to": "presentation/",
+      "with": {
+        "library": "data/gui/lang/ger/bobs/ls_menu_logos.bmd",
+        "palette": "data/gui/palettes/campaignmap.pcx",
+        "frames": {
+          "logo-ger": 0
+        }
+      }
+    }
+  ]
+}

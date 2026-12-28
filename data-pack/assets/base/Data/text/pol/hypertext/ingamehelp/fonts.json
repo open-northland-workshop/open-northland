@@ -1,0 +1,9 @@
+{
+  "steps": [
+    {
+      "take": "data/maps/campaign_03_01/text/pol/briefings/fonts/**",
+      "from": "wonder-pl",
+      "to": "fonts/"
+    }
+  ]
+}

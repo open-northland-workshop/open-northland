@@ -1,0 +1,21 @@
+{
+  "steps": [
+    {
+      "run": "stone-gate",
+      "take": "data/engine2d/bin/bobs/**",
+      "from": "wonder-pl",
+      "with": {
+        "library": "data/engine2d/bin/bobs/ls_dungeon",
+        "name": "ls_stone_gate",
+        "wall": {
+          "h": 1,
+          "v": 3
+        },
+        "door": {
+          "closed": 8,
+          "open": 9
+        }
+      }
+    }
+  ]
+}

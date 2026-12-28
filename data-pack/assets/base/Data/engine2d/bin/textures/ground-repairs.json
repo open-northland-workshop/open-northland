@@ -1,0 +1,86 @@
+{
+  "steps": [
+    {
+      "run": "ground-repairs",
+      "take": "Data/engine2d/**",
+      "from": "cnmod-1.3.2",
+      "with": {
+        "root": "Data/engine2d",
+        "join": [
+          "lava 1x1",
+          "swamp 1x1",
+          "desertBrown a",
+          "desertBrown b",
+          "desertBrown c",
+          "desertBrown d",
+          "snow 2x2",
+          "water 2x2",
+          "water shallow",
+          "sand 2x2",
+          "mud 2x2",
+          "meadow green",
+          "meadow dark",
+          "meadow MegaDark",
+          "desertStone 3x3"
+        ],
+        "tone": {
+          "tran_snow": [
+            "text_241",
+            "text_242",
+            "text_243",
+            "text_244"
+          ],
+          "tran_meadow": [
+            "text_224",
+            "text_225",
+            "text_226",
+            "text_227"
+          ],
+          "tran_meadow_dark": [
+            "text_228",
+            "text_229",
+            "text_230",
+            "text_231"
+          ],
+          "tran_meadow_megadark": [
+            "text_237",
+            "text_238",
+            "text_239",
+            "text_240"
+          ],
+          "tran_concrete": [
+            "text_220",
+            "text_221",
+            "text_222",
+            "text_223"
+          ]
+        },
+        "fill": [
+          "tran_snow"
+        ],
+        "water": {
+          "tran_water": [
+            "text_233",
+            "tran_water_bright_a"
+          ]
+        },
+        "clean": [
+          "overlay_house_a",
+          "overlay_road_a",
+          "tran_concrete_a",
+          "tran_desertbrown_a",
+          "tran_ice_a",
+          "tran_meadow_a",
+          "tran_meadow_dark_a",
+          "tran_meadow_megadark_a",
+          "tran_mountain_a",
+          "tran_mud_a",
+          "tran_sand_a",
+          "tran_swamp_a",
+          "tran_water_bright_a",
+          "tran_water_coast_a"
+        ]
+      }
+    }
+  ]
+}

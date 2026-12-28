@@ -1,0 +1,9 @@
+{
+  "steps": [
+    {
+      "take": "EdytorByRemik/random_groups_landscapes_edit_externalRemikaaaa.ini",
+      "from": "cnmod-1.3.2",
+      "to": "landscape-groups.ini"
+    }
+  ]
+}

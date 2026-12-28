@@ -1,0 +1,8 @@
+{
+  "steps": [
+    {
+      "take": "data/engine2d/bin/palettes/landscapes/rockwater.pcx",
+      "from": "wonder-pl"
+    }
+  ]
+}

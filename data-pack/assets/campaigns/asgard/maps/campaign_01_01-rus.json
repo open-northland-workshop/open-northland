@@ -1,0 +1,72 @@
+{
+  "steps": [
+    {
+      "take": [
+        "data/maps/campaign_01_01/text/pol/briefings/0000.hlt",
+        "data/maps/campaign_01_01/text/pol/briefings/0001.hlt",
+        "data/maps/campaign_01_01/text/pol/briefings/0002.hlt",
+        "data/maps/campaign_01_01/text/pol/briefings/0003.hlt",
+        "data/maps/campaign_01_01/text/pol/briefings/0004.hlt",
+        "data/maps/campaign_01_01/text/pol/briefings/0005.hlt",
+        "data/maps/campaign_01_01/text/pol/briefings/0006.hlt",
+        "data/maps/campaign_01_01/text/pol/briefings/0007.hlt",
+        "data/maps/campaign_01_01/text/pol/briefings/0008.hlt",
+        "data/maps/campaign_01_01/text/pol/briefings/0009.hlt",
+        "data/maps/campaign_01_01/text/pol/briefings/0010.hlt",
+        "data/maps/campaign_01_01/text/pol/briefings/0011.hlt",
+        "data/maps/campaign_01_01/text/pol/briefings/0012.hlt",
+        "data/maps/campaign_01_01/text/pol/briefings/0013.hlt",
+        "data/maps/campaign_01_01/text/pol/briefings/0014.hlt",
+        "data/maps/campaign_01_01/text/pol/briefings/0015.hlt",
+        "data/maps/campaign_01_01/text/pol/briefings/0016.hlt",
+        "data/maps/campaign_01_01/text/pol/briefings/0017.hlt",
+        "data/maps/campaign_01_01/text/pol/briefings/0018.hlt",
+        "data/maps/campaign_01_01/text/pol/briefings/0019.hlt",
+        "data/maps/campaign_01_01/text/pol/briefings/0020.hlt",
+        "data/maps/campaign_01_01/text/pol/briefings/0021.hlt",
+        "data/maps/campaign_01_01/text/pol/briefings/0022.hlt",
+        "data/maps/campaign_01_01/text/pol/briefings/0023.hlt",
+        "data/maps/campaign_01_01/text/pol/briefings/0024.hlt",
+        "data/maps/campaign_01_01/text/pol/briefings/0025.hlt",
+        "data/maps/campaign_01_01/text/pol/briefings/0026.hlt",
+        "data/maps/campaign_01_01/text/pol/briefings/0027.hlt",
+        "data/maps/campaign_01_01/text/pol/briefings/0028.hlt",
+        "data/maps/campaign_01_01/text/pol/briefings/0029.hlt",
+        "data/maps/campaign_01_01/text/pol/briefings/0030.hlt",
+        "data/maps/campaign_01_01/text/pol/briefings/0031.hlt",
+        "data/maps/campaign_01_01/text/pol/briefings/0032.hlt",
+        "data/maps/campaign_01_01/text/pol/briefings/0033.hlt"
+      ],
+      "from": "asgard-pl",
+      "to": "campaign_01_01/locales/rus/text/rus/briefings/"
+    },
+    {
+      "take": [
+        "data/maps/campaign_01_01/text/eng/briefings/fonts/font10.fnt",
+        "data/maps/campaign_01_01/text/eng/briefings/fonts/font12.fnt",
+        "data/maps/campaign_01_01/text/eng/briefings/fonts/font_10.fnt",
+        "data/maps/campaign_01_01/text/eng/briefings/fonts/fonthead16bld.fnt"
+      ],
+      "from": "asgard-en",
+      "to": "campaign_01_01/locales/rus/text/rus/briefings/fonts/"
+    },
+    {
+      "take": [
+        "data/maps/campaign_01_01/text/pol/briefings/graphics/01_01.pcx",
+        "data/maps/campaign_01_01/text/pol/briefings/graphics/01_02.pcx",
+        "data/maps/campaign_01_01/text/pol/briefings/graphics/hero_dead_f.pcx",
+        "data/maps/campaign_01_01/text/pol/briefings/graphics/people_dead_f.pcx"
+      ],
+      "from": "asgard-pl",
+      "to": "campaign_01_01/locales/rus/text/rus/briefings/graphics/"
+    },
+    {
+      "take": [
+        "data/maps/campaign_01_01/text/pol/briefings/palettes/font_dark.pcx",
+        "data/maps/campaign_01_01/text/pol/briefings/palettes/pal_white.bmp"
+      ],
+      "from": "asgard-pl",
+      "to": "campaign_01_01/locales/rus/text/rus/briefings/palettes/"
+    }
+  ]
+}

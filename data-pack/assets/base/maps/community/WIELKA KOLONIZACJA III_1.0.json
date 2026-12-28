@@ -1,0 +1,14 @@
+{
+  "steps": [
+    {
+      "take": "maps/WIELKA KOLONIZACJA III_1.0/opennorthland.json",
+      "from": "open-northland",
+      "to": "WIELKA KOLONIZACJA III_1.0/"
+    },
+    {
+      "take": "maps/maps/community/WIELKA KOLONIZACJA III_1.0/**",
+      "from": "open-northland-restricted-assets",
+      "to": "WIELKA KOLONIZACJA III_1.0/"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "steps": [
+    {
+      "take": "data/maps/multiplayer_204_special_cap-the-flag/text/pol/**",
+      "from": "wonder-pl",
+      "to": "multiplayer_204_special_cap-the-flag/text/rus/",
+      "except": [
+        "briefings/fonts/font10.fnt",
+        "briefings/fonts/font12.fnt",
+        "briefings/fonts/fonthead16bld.fnt",
+        "strings.cif",
+        "briefings/briefings.txt"
+      ]
+    },
+    {
+      "take": "data/maps/campaign_02_01/text/eng/briefings/fonts/**",
+      "from": "northland-en",
+      "to": "multiplayer_204_special_cap-the-flag/text/rus/briefings/fonts/"
+    },
+    {
+      "take": "translations/maps/community/multiplayer_204_special_cap-the-flag/**",
+      "from": "open-northland-restricted-assets",
+      "to": "multiplayer_204_special_cap-the-flag/"
+    }
+  ]
+}

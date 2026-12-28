@@ -1,0 +1,27 @@
+{
+  "steps": [
+    {
+      "run": "campaign-pictures",
+      "take": "data/gui/**",
+      "from": "saga-de",
+      "to": "presentation/",
+      "with": {
+        "library": "data/gui/lang/ger/bobs/ls_menu_logos.bmd",
+        "palette": "data/gui/palettes/campaignmap.pcx",
+        "frames": {
+          "map": 11,
+          "logo-ger": 0
+        },
+        "routes": {
+          "mode": "cumulative",
+          "frames": [
+            20,
+            21,
+            22,
+            23
+          ]
+        }
+      }
+    }
+  ]
+}

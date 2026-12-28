@@ -1,0 +1,3848 @@
+@ 6490  copy 1
+@ 6490  copy 107
+    word 3: moss
+@ 6490  insert: "\t\tEditGroups \"moss 2x2\" \"moss all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_moss_00
+@ 6490  copy 6
+@ 6490  copy 7
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 114
+    word 3: moss
+@ 6490  insert: "\t\tEditGroups \"moss 2x2\" \"moss all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_moss_00
+@ 6490  copy 20
+@ 6490  copy 21
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 121
+    word 3: moss
+@ 6490  insert: "\t\tEditGroups \"moss 2x2\" \"moss all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_moss_00
+@ 6490  copy 27
+@ 6490  copy 28
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 128
+    word 3: moss
+@ 6490  insert: "\t\tEditGroups \"moss 2x2\" \"moss all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_moss_00
+@ 6490  copy 48
+@ 6490  copy 49
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 135
+    word 3: moss
+@ 6490  insert: "\t\tEditGroups \"moss 2x2\" \"moss all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_moss_00
+@ 6490  copy 139
+@ 6490  copy 140
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 142
+    word 3: moss
+@ 6490  insert: "\t\tEditGroups \"moss 2x2\" \"moss all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_moss_00
+@ 6490  copy 146
+@ 6490  copy 147
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 149
+    word 3: moss
+@ 6490  insert: "\t\tEditGroups \"moss 2x2\" \"moss all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_moss_00
+@ 6490  copy 153
+@ 6490  copy 154
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 156
+    word 3: moss
+@ 6490  insert: "\t\tEditGroups \"moss 2x2\" \"moss all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_moss_00
+@ 6490  copy 160
+@ 6490  copy 161
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 163
+    word 3: moss
+@ 6490  insert: "\t\tEditGroups \"moss 2x2\" \"moss all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_moss_00
+@ 6490  copy 167
+@ 6490  copy 168
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 170
+    word 3: moss
+@ 6490  insert: "\t\tEditGroups \"moss 2x2\" \"moss all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_moss_00
+@ 6490  copy 174
+@ 6490  copy 175
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 177
+    word 3: moss
+@ 6490  insert: "\t\tEditGroups \"moss 2x2\" \"moss all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_moss_00
+@ 6490  copy 181
+@ 6490  copy 182
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 184
+    word 3: moss
+@ 6490  insert: "\t\tEditGroups \"moss 2x2\" \"moss all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_moss_00
+@ 6490  copy 188
+@ 6490  copy 189
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 191
+    word 3: moss
+@ 6490  insert: "\t\tEditGroups \"moss 2x2\" \"moss all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_moss_10
+@ 6490  copy 6
+@ 6490  copy 7
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 198
+    word 3: moss
+@ 6490  insert: "\t\tEditGroups \"moss 2x2\" \"moss all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_moss_10
+@ 6490  copy 20
+@ 6490  copy 21
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 205
+    word 3: moss
+@ 6490  insert: "\t\tEditGroups \"moss 2x2\" \"moss all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_moss_10
+@ 6490  copy 27
+@ 6490  copy 28
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 212
+    word 3: moss
+@ 6490  insert: "\t\tEditGroups \"moss 2x2\" \"moss all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_moss_10
+@ 6490  copy 48
+@ 6490  copy 49
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 219
+    word 3: moss
+@ 6490  insert: "\t\tEditGroups \"moss 2x2\" \"moss all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_moss_10
+@ 6490  copy 139
+@ 6490  copy 140
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 226
+    word 3: moss
+@ 6490  insert: "\t\tEditGroups \"moss 2x2\" \"moss all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_moss_10
+@ 6490  copy 146
+@ 6490  copy 147
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 233
+    word 3: moss
+@ 6490  insert: "\t\tEditGroups \"moss 2x2\" \"moss all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_moss_10
+@ 6490  copy 153
+@ 6490  copy 154
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 240
+    word 3: moss
+@ 6490  insert: "\t\tEditGroups \"moss 2x2\" \"moss all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_moss_10
+@ 6490  copy 160
+@ 6490  copy 161
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 247
+    word 3: moss
+@ 6490  insert: "\t\tEditGroups \"moss 2x2\" \"moss all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_moss_10
+@ 6490  copy 167
+@ 6490  copy 168
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 254
+    word 3: moss
+@ 6490  insert: "\t\tEditGroups \"moss 2x2\" \"moss all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_moss_10
+@ 6490  copy 174
+@ 6490  copy 175
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 261
+    word 3: moss
+@ 6490  insert: "\t\tEditGroups \"moss 2x2\" \"moss all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_moss_10
+@ 6490  copy 181
+@ 6490  copy 182
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 268
+    word 3: moss
+@ 6490  insert: "\t\tEditGroups \"moss 2x2\" \"moss all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_moss_10
+@ 6490  copy 188
+@ 6490  copy 189
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 359
+    word 3: moss
+@ 6490  insert: "\t\tEditGroups \"moss 2x2\" \"moss all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_moss_01
+@ 6490  copy 6
+@ 6490  copy 7
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 366
+    word 3: moss
+@ 6490  insert: "\t\tEditGroups \"moss 2x2\" \"moss all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_moss_01
+@ 6490  copy 20
+@ 6490  copy 21
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 373
+    word 3: moss
+@ 6490  insert: "\t\tEditGroups \"moss 2x2\" \"moss all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_moss_01
+@ 6490  copy 27
+@ 6490  copy 28
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 380
+    word 3: moss
+@ 6490  insert: "\t\tEditGroups \"moss 2x2\" \"moss all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_moss_01
+@ 6490  copy 48
+@ 6490  copy 49
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 387
+    word 3: moss
+@ 6490  insert: "\t\tEditGroups \"moss 2x2\" \"moss all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_moss_01
+@ 6490  copy 139
+@ 6490  copy 140
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 394
+    word 3: moss
+@ 6490  insert: "\t\tEditGroups \"moss 2x2\" \"moss all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_moss_01
+@ 6490  copy 146
+@ 6490  copy 147
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 401
+    word 3: moss
+@ 6490  insert: "\t\tEditGroups \"moss 2x2\" \"moss all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_moss_01
+@ 6490  copy 153
+@ 6490  copy 154
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 408
+    word 3: moss
+@ 6490  insert: "\t\tEditGroups \"moss 2x2\" \"moss all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_moss_01
+@ 6490  copy 160
+@ 6490  copy 161
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 415
+    word 3: moss
+@ 6490  insert: "\t\tEditGroups \"moss 2x2\" \"moss all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_moss_01
+@ 6490  copy 167
+@ 6490  copy 168
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 422
+    word 3: moss
+@ 6490  insert: "\t\tEditGroups \"moss 2x2\" \"moss all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_moss_01
+@ 6490  copy 174
+@ 6490  copy 175
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 429
+    word 3: moss
+@ 6490  insert: "\t\tEditGroups \"moss 2x2\" \"moss all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_moss_01
+@ 6490  copy 181
+@ 6490  copy 182
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 436
+    word 3: moss
+@ 6490  insert: "\t\tEditGroups \"moss 2x2\" \"moss all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_moss_01
+@ 6490  copy 188
+@ 6490  copy 189
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 443
+    word 3: moss
+@ 6490  insert: "\t\tEditGroups \"moss 2x2\" \"moss all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_moss_11
+@ 6490  copy 6
+@ 6490  copy 7
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 450
+    word 3: moss
+@ 6490  insert: "\t\tEditGroups \"moss 2x2\" \"moss all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_moss_11
+@ 6490  copy 20
+@ 6490  copy 21
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 457
+    word 3: moss
+@ 6490  insert: "\t\tEditGroups \"moss 2x2\" \"moss all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_moss_11
+@ 6490  copy 27
+@ 6490  copy 28
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 464
+    word 3: moss
+@ 6490  insert: "\t\tEditGroups \"moss 2x2\" \"moss all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_moss_11
+@ 6490  copy 48
+@ 6490  copy 49
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 471
+    word 3: moss
+@ 6490  insert: "\t\tEditGroups \"moss 2x2\" \"moss all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_moss_11
+@ 6490  copy 139
+@ 6490  copy 140
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 478
+    word 3: moss
+@ 6490  insert: "\t\tEditGroups \"moss 2x2\" \"moss all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_moss_11
+@ 6490  copy 146
+@ 6490  copy 147
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 485
+    word 3: moss
+@ 6490  insert: "\t\tEditGroups \"moss 2x2\" \"moss all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_moss_11
+@ 6490  copy 153
+@ 6490  copy 154
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 492
+    word 3: moss
+@ 6490  insert: "\t\tEditGroups \"moss 2x2\" \"moss all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_moss_11
+@ 6490  copy 160
+@ 6490  copy 161
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 499
+    word 3: moss
+@ 6490  insert: "\t\tEditGroups \"moss 2x2\" \"moss all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_moss_11
+@ 6490  copy 167
+@ 6490  copy 168
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 506
+    word 3: moss
+@ 6490  insert: "\t\tEditGroups \"moss 2x2\" \"moss all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_moss_11
+@ 6490  copy 174
+@ 6490  copy 175
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 513
+    word 3: moss
+@ 6490  insert: "\t\tEditGroups \"moss 2x2\" \"moss all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_moss_11
+@ 6490  copy 181
+@ 6490  copy 182
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 520
+    word 3: moss
+@ 6490  insert: "\t\tEditGroups \"moss 2x2\" \"moss all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_moss_11
+@ 6490  copy 188
+@ 6490  copy 189
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 107
+    word 3: redEarth
+@ 6490  insert: "\t\tEditGroups \"redEarth 2x2\" \"redEarth all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_red_earth_00
+@ 6490  copy 6
+@ 6490  copy 7
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 114
+    word 3: redEarth
+@ 6490  insert: "\t\tEditGroups \"redEarth 2x2\" \"redEarth all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_red_earth_00
+@ 6490  copy 20
+@ 6490  copy 21
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 121
+    word 3: redEarth
+@ 6490  insert: "\t\tEditGroups \"redEarth 2x2\" \"redEarth all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_red_earth_00
+@ 6490  copy 27
+@ 6490  copy 28
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 128
+    word 3: redEarth
+@ 6490  insert: "\t\tEditGroups \"redEarth 2x2\" \"redEarth all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_red_earth_00
+@ 6490  copy 48
+@ 6490  copy 49
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 135
+    word 3: redEarth
+@ 6490  insert: "\t\tEditGroups \"redEarth 2x2\" \"redEarth all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_red_earth_00
+@ 6490  copy 139
+@ 6490  copy 140
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 142
+    word 3: redEarth
+@ 6490  insert: "\t\tEditGroups \"redEarth 2x2\" \"redEarth all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_red_earth_00
+@ 6490  copy 146
+@ 6490  copy 147
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 149
+    word 3: redEarth
+@ 6490  insert: "\t\tEditGroups \"redEarth 2x2\" \"redEarth all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_red_earth_00
+@ 6490  copy 153
+@ 6490  copy 154
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 156
+    word 3: redEarth
+@ 6490  insert: "\t\tEditGroups \"redEarth 2x2\" \"redEarth all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_red_earth_00
+@ 6490  copy 160
+@ 6490  copy 161
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 163
+    word 3: redEarth
+@ 6490  insert: "\t\tEditGroups \"redEarth 2x2\" \"redEarth all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_red_earth_00
+@ 6490  copy 167
+@ 6490  copy 168
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 170
+    word 3: redEarth
+@ 6490  insert: "\t\tEditGroups \"redEarth 2x2\" \"redEarth all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_red_earth_00
+@ 6490  copy 174
+@ 6490  copy 175
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 177
+    word 3: redEarth
+@ 6490  insert: "\t\tEditGroups \"redEarth 2x2\" \"redEarth all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_red_earth_00
+@ 6490  copy 181
+@ 6490  copy 182
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 184
+    word 3: redEarth
+@ 6490  insert: "\t\tEditGroups \"redEarth 2x2\" \"redEarth all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_red_earth_00
+@ 6490  copy 188
+@ 6490  copy 189
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 191
+    word 3: redEarth
+@ 6490  insert: "\t\tEditGroups \"redEarth 2x2\" \"redEarth all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_red_earth_10
+@ 6490  copy 6
+@ 6490  copy 7
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 198
+    word 3: redEarth
+@ 6490  insert: "\t\tEditGroups \"redEarth 2x2\" \"redEarth all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_red_earth_10
+@ 6490  copy 20
+@ 6490  copy 21
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 205
+    word 3: redEarth
+@ 6490  insert: "\t\tEditGroups \"redEarth 2x2\" \"redEarth all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_red_earth_10
+@ 6490  copy 27
+@ 6490  copy 28
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 212
+    word 3: redEarth
+@ 6490  insert: "\t\tEditGroups \"redEarth 2x2\" \"redEarth all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_red_earth_10
+@ 6490  copy 48
+@ 6490  copy 49
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 219
+    word 3: redEarth
+@ 6490  insert: "\t\tEditGroups \"redEarth 2x2\" \"redEarth all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_red_earth_10
+@ 6490  copy 139
+@ 6490  copy 140
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 226
+    word 3: redEarth
+@ 6490  insert: "\t\tEditGroups \"redEarth 2x2\" \"redEarth all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_red_earth_10
+@ 6490  copy 146
+@ 6490  copy 147
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 233
+    word 3: redEarth
+@ 6490  insert: "\t\tEditGroups \"redEarth 2x2\" \"redEarth all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_red_earth_10
+@ 6490  copy 153
+@ 6490  copy 154
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 240
+    word 3: redEarth
+@ 6490  insert: "\t\tEditGroups \"redEarth 2x2\" \"redEarth all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_red_earth_10
+@ 6490  copy 160
+@ 6490  copy 161
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 247
+    word 3: redEarth
+@ 6490  insert: "\t\tEditGroups \"redEarth 2x2\" \"redEarth all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_red_earth_10
+@ 6490  copy 167
+@ 6490  copy 168
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 254
+    word 3: redEarth
+@ 6490  insert: "\t\tEditGroups \"redEarth 2x2\" \"redEarth all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_red_earth_10
+@ 6490  copy 174
+@ 6490  copy 175
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 261
+    word 3: redEarth
+@ 6490  insert: "\t\tEditGroups \"redEarth 2x2\" \"redEarth all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_red_earth_10
+@ 6490  copy 181
+@ 6490  copy 182
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 268
+    word 3: redEarth
+@ 6490  insert: "\t\tEditGroups \"redEarth 2x2\" \"redEarth all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_red_earth_10
+@ 6490  copy 188
+@ 6490  copy 189
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 359
+    word 3: redEarth
+@ 6490  insert: "\t\tEditGroups \"redEarth 2x2\" \"redEarth all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_red_earth_01
+@ 6490  copy 6
+@ 6490  copy 7
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 366
+    word 3: redEarth
+@ 6490  insert: "\t\tEditGroups \"redEarth 2x2\" \"redEarth all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_red_earth_01
+@ 6490  copy 20
+@ 6490  copy 21
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 373
+    word 3: redEarth
+@ 6490  insert: "\t\tEditGroups \"redEarth 2x2\" \"redEarth all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_red_earth_01
+@ 6490  copy 27
+@ 6490  copy 28
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 380
+    word 3: redEarth
+@ 6490  insert: "\t\tEditGroups \"redEarth 2x2\" \"redEarth all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_red_earth_01
+@ 6490  copy 48
+@ 6490  copy 49
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 387
+    word 3: redEarth
+@ 6490  insert: "\t\tEditGroups \"redEarth 2x2\" \"redEarth all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_red_earth_01
+@ 6490  copy 139
+@ 6490  copy 140
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 394
+    word 3: redEarth
+@ 6490  insert: "\t\tEditGroups \"redEarth 2x2\" \"redEarth all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_red_earth_01
+@ 6490  copy 146
+@ 6490  copy 147
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 401
+    word 3: redEarth
+@ 6490  insert: "\t\tEditGroups \"redEarth 2x2\" \"redEarth all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_red_earth_01
+@ 6490  copy 153
+@ 6490  copy 154
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 408
+    word 3: redEarth
+@ 6490  insert: "\t\tEditGroups \"redEarth 2x2\" \"redEarth all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_red_earth_01
+@ 6490  copy 160
+@ 6490  copy 161
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 415
+    word 3: redEarth
+@ 6490  insert: "\t\tEditGroups \"redEarth 2x2\" \"redEarth all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_red_earth_01
+@ 6490  copy 167
+@ 6490  copy 168
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 422
+    word 3: redEarth
+@ 6490  insert: "\t\tEditGroups \"redEarth 2x2\" \"redEarth all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_red_earth_01
+@ 6490  copy 174
+@ 6490  copy 175
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 429
+    word 3: redEarth
+@ 6490  insert: "\t\tEditGroups \"redEarth 2x2\" \"redEarth all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_red_earth_01
+@ 6490  copy 181
+@ 6490  copy 182
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 436
+    word 3: redEarth
+@ 6490  insert: "\t\tEditGroups \"redEarth 2x2\" \"redEarth all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_red_earth_01
+@ 6490  copy 188
+@ 6490  copy 189
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 443
+    word 3: redEarth
+@ 6490  insert: "\t\tEditGroups \"redEarth 2x2\" \"redEarth all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_red_earth_11
+@ 6490  copy 6
+@ 6490  copy 7
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 450
+    word 3: redEarth
+@ 6490  insert: "\t\tEditGroups \"redEarth 2x2\" \"redEarth all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_red_earth_11
+@ 6490  copy 20
+@ 6490  copy 21
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 457
+    word 3: redEarth
+@ 6490  insert: "\t\tEditGroups \"redEarth 2x2\" \"redEarth all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_red_earth_11
+@ 6490  copy 27
+@ 6490  copy 28
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 464
+    word 3: redEarth
+@ 6490  insert: "\t\tEditGroups \"redEarth 2x2\" \"redEarth all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_red_earth_11
+@ 6490  copy 48
+@ 6490  copy 49
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 471
+    word 3: redEarth
+@ 6490  insert: "\t\tEditGroups \"redEarth 2x2\" \"redEarth all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_red_earth_11
+@ 6490  copy 139
+@ 6490  copy 140
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 478
+    word 3: redEarth
+@ 6490  insert: "\t\tEditGroups \"redEarth 2x2\" \"redEarth all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_red_earth_11
+@ 6490  copy 146
+@ 6490  copy 147
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 485
+    word 3: redEarth
+@ 6490  insert: "\t\tEditGroups \"redEarth 2x2\" \"redEarth all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_red_earth_11
+@ 6490  copy 153
+@ 6490  copy 154
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 492
+    word 3: redEarth
+@ 6490  insert: "\t\tEditGroups \"redEarth 2x2\" \"redEarth all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_red_earth_11
+@ 6490  copy 160
+@ 6490  copy 161
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 499
+    word 3: redEarth
+@ 6490  insert: "\t\tEditGroups \"redEarth 2x2\" \"redEarth all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_red_earth_11
+@ 6490  copy 167
+@ 6490  copy 168
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 506
+    word 3: redEarth
+@ 6490  insert: "\t\tEditGroups \"redEarth 2x2\" \"redEarth all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_red_earth_11
+@ 6490  copy 174
+@ 6490  copy 175
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 513
+    word 3: redEarth
+@ 6490  insert: "\t\tEditGroups \"redEarth 2x2\" \"redEarth all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_red_earth_11
+@ 6490  copy 181
+@ 6490  copy 182
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 520
+    word 3: redEarth
+@ 6490  insert: "\t\tEditGroups \"redEarth 2x2\" \"redEarth all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_red_earth_11
+@ 6490  copy 188
+@ 6490  copy 189
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 107
+    word 3: pebbles
+@ 6490  insert: "\t\tEditGroups \"pebbles 2x2\" \"pebbles all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_pebbles_00
+@ 6490  copy 6
+@ 6490  copy 7
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 114
+    word 3: pebbles
+@ 6490  insert: "\t\tEditGroups \"pebbles 2x2\" \"pebbles all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_pebbles_00
+@ 6490  copy 20
+@ 6490  copy 21
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 121
+    word 3: pebbles
+@ 6490  insert: "\t\tEditGroups \"pebbles 2x2\" \"pebbles all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_pebbles_00
+@ 6490  copy 27
+@ 6490  copy 28
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 128
+    word 3: pebbles
+@ 6490  insert: "\t\tEditGroups \"pebbles 2x2\" \"pebbles all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_pebbles_00
+@ 6490  copy 48
+@ 6490  copy 49
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 135
+    word 3: pebbles
+@ 6490  insert: "\t\tEditGroups \"pebbles 2x2\" \"pebbles all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_pebbles_00
+@ 6490  copy 139
+@ 6490  copy 140
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 142
+    word 3: pebbles
+@ 6490  insert: "\t\tEditGroups \"pebbles 2x2\" \"pebbles all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_pebbles_00
+@ 6490  copy 146
+@ 6490  copy 147
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 149
+    word 3: pebbles
+@ 6490  insert: "\t\tEditGroups \"pebbles 2x2\" \"pebbles all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_pebbles_00
+@ 6490  copy 153
+@ 6490  copy 154
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 156
+    word 3: pebbles
+@ 6490  insert: "\t\tEditGroups \"pebbles 2x2\" \"pebbles all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_pebbles_00
+@ 6490  copy 160
+@ 6490  copy 161
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 163
+    word 3: pebbles
+@ 6490  insert: "\t\tEditGroups \"pebbles 2x2\" \"pebbles all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_pebbles_00
+@ 6490  copy 167
+@ 6490  copy 168
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 170
+    word 3: pebbles
+@ 6490  insert: "\t\tEditGroups \"pebbles 2x2\" \"pebbles all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_pebbles_00
+@ 6490  copy 174
+@ 6490  copy 175
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 177
+    word 3: pebbles
+@ 6490  insert: "\t\tEditGroups \"pebbles 2x2\" \"pebbles all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_pebbles_00
+@ 6490  copy 181
+@ 6490  copy 182
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 184
+    word 3: pebbles
+@ 6490  insert: "\t\tEditGroups \"pebbles 2x2\" \"pebbles all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_pebbles_00
+@ 6490  copy 188
+@ 6490  copy 189
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 191
+    word 3: pebbles
+@ 6490  insert: "\t\tEditGroups \"pebbles 2x2\" \"pebbles all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_pebbles_10
+@ 6490  copy 6
+@ 6490  copy 7
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 198
+    word 3: pebbles
+@ 6490  insert: "\t\tEditGroups \"pebbles 2x2\" \"pebbles all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_pebbles_10
+@ 6490  copy 20
+@ 6490  copy 21
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 205
+    word 3: pebbles
+@ 6490  insert: "\t\tEditGroups \"pebbles 2x2\" \"pebbles all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_pebbles_10
+@ 6490  copy 27
+@ 6490  copy 28
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 212
+    word 3: pebbles
+@ 6490  insert: "\t\tEditGroups \"pebbles 2x2\" \"pebbles all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_pebbles_10
+@ 6490  copy 48
+@ 6490  copy 49
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 219
+    word 3: pebbles
+@ 6490  insert: "\t\tEditGroups \"pebbles 2x2\" \"pebbles all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_pebbles_10
+@ 6490  copy 139
+@ 6490  copy 140
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 226
+    word 3: pebbles
+@ 6490  insert: "\t\tEditGroups \"pebbles 2x2\" \"pebbles all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_pebbles_10
+@ 6490  copy 146
+@ 6490  copy 147
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 233
+    word 3: pebbles
+@ 6490  insert: "\t\tEditGroups \"pebbles 2x2\" \"pebbles all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_pebbles_10
+@ 6490  copy 153
+@ 6490  copy 154
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 240
+    word 3: pebbles
+@ 6490  insert: "\t\tEditGroups \"pebbles 2x2\" \"pebbles all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_pebbles_10
+@ 6490  copy 160
+@ 6490  copy 161
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 247
+    word 3: pebbles
+@ 6490  insert: "\t\tEditGroups \"pebbles 2x2\" \"pebbles all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_pebbles_10
+@ 6490  copy 167
+@ 6490  copy 168
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 254
+    word 3: pebbles
+@ 6490  insert: "\t\tEditGroups \"pebbles 2x2\" \"pebbles all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_pebbles_10
+@ 6490  copy 174
+@ 6490  copy 175
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 261
+    word 3: pebbles
+@ 6490  insert: "\t\tEditGroups \"pebbles 2x2\" \"pebbles all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_pebbles_10
+@ 6490  copy 181
+@ 6490  copy 182
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 268
+    word 3: pebbles
+@ 6490  insert: "\t\tEditGroups \"pebbles 2x2\" \"pebbles all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_pebbles_10
+@ 6490  copy 188
+@ 6490  copy 189
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 359
+    word 3: pebbles
+@ 6490  insert: "\t\tEditGroups \"pebbles 2x2\" \"pebbles all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_pebbles_01
+@ 6490  copy 6
+@ 6490  copy 7
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 366
+    word 3: pebbles
+@ 6490  insert: "\t\tEditGroups \"pebbles 2x2\" \"pebbles all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_pebbles_01
+@ 6490  copy 20
+@ 6490  copy 21
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 373
+    word 3: pebbles
+@ 6490  insert: "\t\tEditGroups \"pebbles 2x2\" \"pebbles all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_pebbles_01
+@ 6490  copy 27
+@ 6490  copy 28
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 380
+    word 3: pebbles
+@ 6490  insert: "\t\tEditGroups \"pebbles 2x2\" \"pebbles all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_pebbles_01
+@ 6490  copy 48
+@ 6490  copy 49
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 387
+    word 3: pebbles
+@ 6490  insert: "\t\tEditGroups \"pebbles 2x2\" \"pebbles all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_pebbles_01
+@ 6490  copy 139
+@ 6490  copy 140
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 394
+    word 3: pebbles
+@ 6490  insert: "\t\tEditGroups \"pebbles 2x2\" \"pebbles all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_pebbles_01
+@ 6490  copy 146
+@ 6490  copy 147
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 401
+    word 3: pebbles
+@ 6490  insert: "\t\tEditGroups \"pebbles 2x2\" \"pebbles all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_pebbles_01
+@ 6490  copy 153
+@ 6490  copy 154
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 408
+    word 3: pebbles
+@ 6490  insert: "\t\tEditGroups \"pebbles 2x2\" \"pebbles all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_pebbles_01
+@ 6490  copy 160
+@ 6490  copy 161
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 415
+    word 3: pebbles
+@ 6490  insert: "\t\tEditGroups \"pebbles 2x2\" \"pebbles all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_pebbles_01
+@ 6490  copy 167
+@ 6490  copy 168
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 422
+    word 3: pebbles
+@ 6490  insert: "\t\tEditGroups \"pebbles 2x2\" \"pebbles all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_pebbles_01
+@ 6490  copy 174
+@ 6490  copy 175
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 429
+    word 3: pebbles
+@ 6490  insert: "\t\tEditGroups \"pebbles 2x2\" \"pebbles all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_pebbles_01
+@ 6490  copy 181
+@ 6490  copy 182
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 436
+    word 3: pebbles
+@ 6490  insert: "\t\tEditGroups \"pebbles 2x2\" \"pebbles all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_pebbles_01
+@ 6490  copy 188
+@ 6490  copy 189
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 443
+    word 3: pebbles
+@ 6490  insert: "\t\tEditGroups \"pebbles 2x2\" \"pebbles all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_pebbles_11
+@ 6490  copy 6
+@ 6490  copy 7
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 450
+    word 3: pebbles
+@ 6490  insert: "\t\tEditGroups \"pebbles 2x2\" \"pebbles all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_pebbles_11
+@ 6490  copy 20
+@ 6490  copy 21
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 457
+    word 3: pebbles
+@ 6490  insert: "\t\tEditGroups \"pebbles 2x2\" \"pebbles all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_pebbles_11
+@ 6490  copy 27
+@ 6490  copy 28
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 464
+    word 3: pebbles
+@ 6490  insert: "\t\tEditGroups \"pebbles 2x2\" \"pebbles all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_pebbles_11
+@ 6490  copy 48
+@ 6490  copy 49
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 471
+    word 3: pebbles
+@ 6490  insert: "\t\tEditGroups \"pebbles 2x2\" \"pebbles all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_pebbles_11
+@ 6490  copy 139
+@ 6490  copy 140
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 478
+    word 3: pebbles
+@ 6490  insert: "\t\tEditGroups \"pebbles 2x2\" \"pebbles all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_pebbles_11
+@ 6490  copy 146
+@ 6490  copy 147
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 485
+    word 3: pebbles
+@ 6490  insert: "\t\tEditGroups \"pebbles 2x2\" \"pebbles all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_pebbles_11
+@ 6490  copy 153
+@ 6490  copy 154
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 492
+    word 3: pebbles
+@ 6490  insert: "\t\tEditGroups \"pebbles 2x2\" \"pebbles all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_pebbles_11
+@ 6490  copy 160
+@ 6490  copy 161
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 499
+    word 3: pebbles
+@ 6490  insert: "\t\tEditGroups \"pebbles 2x2\" \"pebbles all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_pebbles_11
+@ 6490  copy 167
+@ 6490  copy 168
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 506
+    word 3: pebbles
+@ 6490  insert: "\t\tEditGroups \"pebbles 2x2\" \"pebbles all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_pebbles_11
+@ 6490  copy 174
+@ 6490  copy 175
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 513
+    word 3: pebbles
+@ 6490  insert: "\t\tEditGroups \"pebbles 2x2\" \"pebbles all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_pebbles_11
+@ 6490  copy 181
+@ 6490  copy 182
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 520
+    word 3: pebbles
+@ 6490  insert: "\t\tEditGroups \"pebbles 2x2\" \"pebbles all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_pebbles_11
+@ 6490  copy 188
+@ 6490  copy 189
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 107
+    word 3: crackedClay
+@ 6490  insert: "\t\tEditGroups \"crackedClay 2x2\" \"crackedClay all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_cracked_clay_00
+@ 6490  copy 6
+@ 6490  copy 7
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 114
+    word 3: crackedClay
+@ 6490  insert: "\t\tEditGroups \"crackedClay 2x2\" \"crackedClay all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_cracked_clay_00
+@ 6490  copy 20
+@ 6490  copy 21
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 121
+    word 3: crackedClay
+@ 6490  insert: "\t\tEditGroups \"crackedClay 2x2\" \"crackedClay all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_cracked_clay_00
+@ 6490  copy 27
+@ 6490  copy 28
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 128
+    word 3: crackedClay
+@ 6490  insert: "\t\tEditGroups \"crackedClay 2x2\" \"crackedClay all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_cracked_clay_00
+@ 6490  copy 48
+@ 6490  copy 49
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 135
+    word 3: crackedClay
+@ 6490  insert: "\t\tEditGroups \"crackedClay 2x2\" \"crackedClay all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_cracked_clay_00
+@ 6490  copy 139
+@ 6490  copy 140
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 142
+    word 3: crackedClay
+@ 6490  insert: "\t\tEditGroups \"crackedClay 2x2\" \"crackedClay all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_cracked_clay_00
+@ 6490  copy 146
+@ 6490  copy 147
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 149
+    word 3: crackedClay
+@ 6490  insert: "\t\tEditGroups \"crackedClay 2x2\" \"crackedClay all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_cracked_clay_00
+@ 6490  copy 153
+@ 6490  copy 154
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 156
+    word 3: crackedClay
+@ 6490  insert: "\t\tEditGroups \"crackedClay 2x2\" \"crackedClay all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_cracked_clay_00
+@ 6490  copy 160
+@ 6490  copy 161
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 163
+    word 3: crackedClay
+@ 6490  insert: "\t\tEditGroups \"crackedClay 2x2\" \"crackedClay all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_cracked_clay_00
+@ 6490  copy 167
+@ 6490  copy 168
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 170
+    word 3: crackedClay
+@ 6490  insert: "\t\tEditGroups \"crackedClay 2x2\" \"crackedClay all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_cracked_clay_00
+@ 6490  copy 174
+@ 6490  copy 175
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 177
+    word 3: crackedClay
+@ 6490  insert: "\t\tEditGroups \"crackedClay 2x2\" \"crackedClay all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_cracked_clay_00
+@ 6490  copy 181
+@ 6490  copy 182
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 184
+    word 3: crackedClay
+@ 6490  insert: "\t\tEditGroups \"crackedClay 2x2\" \"crackedClay all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_cracked_clay_00
+@ 6490  copy 188
+@ 6490  copy 189
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 191
+    word 3: crackedClay
+@ 6490  insert: "\t\tEditGroups \"crackedClay 2x2\" \"crackedClay all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_cracked_clay_10
+@ 6490  copy 6
+@ 6490  copy 7
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 198
+    word 3: crackedClay
+@ 6490  insert: "\t\tEditGroups \"crackedClay 2x2\" \"crackedClay all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_cracked_clay_10
+@ 6490  copy 20
+@ 6490  copy 21
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 205
+    word 3: crackedClay
+@ 6490  insert: "\t\tEditGroups \"crackedClay 2x2\" \"crackedClay all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_cracked_clay_10
+@ 6490  copy 27
+@ 6490  copy 28
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 212
+    word 3: crackedClay
+@ 6490  insert: "\t\tEditGroups \"crackedClay 2x2\" \"crackedClay all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_cracked_clay_10
+@ 6490  copy 48
+@ 6490  copy 49
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 219
+    word 3: crackedClay
+@ 6490  insert: "\t\tEditGroups \"crackedClay 2x2\" \"crackedClay all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_cracked_clay_10
+@ 6490  copy 139
+@ 6490  copy 140
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 226
+    word 3: crackedClay
+@ 6490  insert: "\t\tEditGroups \"crackedClay 2x2\" \"crackedClay all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_cracked_clay_10
+@ 6490  copy 146
+@ 6490  copy 147
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 233
+    word 3: crackedClay
+@ 6490  insert: "\t\tEditGroups \"crackedClay 2x2\" \"crackedClay all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_cracked_clay_10
+@ 6490  copy 153
+@ 6490  copy 154
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 240
+    word 3: crackedClay
+@ 6490  insert: "\t\tEditGroups \"crackedClay 2x2\" \"crackedClay all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_cracked_clay_10
+@ 6490  copy 160
+@ 6490  copy 161
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 247
+    word 3: crackedClay
+@ 6490  insert: "\t\tEditGroups \"crackedClay 2x2\" \"crackedClay all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_cracked_clay_10
+@ 6490  copy 167
+@ 6490  copy 168
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 254
+    word 3: crackedClay
+@ 6490  insert: "\t\tEditGroups \"crackedClay 2x2\" \"crackedClay all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_cracked_clay_10
+@ 6490  copy 174
+@ 6490  copy 175
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 261
+    word 3: crackedClay
+@ 6490  insert: "\t\tEditGroups \"crackedClay 2x2\" \"crackedClay all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_cracked_clay_10
+@ 6490  copy 181
+@ 6490  copy 182
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 268
+    word 3: crackedClay
+@ 6490  insert: "\t\tEditGroups \"crackedClay 2x2\" \"crackedClay all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_cracked_clay_10
+@ 6490  copy 188
+@ 6490  copy 189
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 359
+    word 3: crackedClay
+@ 6490  insert: "\t\tEditGroups \"crackedClay 2x2\" \"crackedClay all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_cracked_clay_01
+@ 6490  copy 6
+@ 6490  copy 7
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 366
+    word 3: crackedClay
+@ 6490  insert: "\t\tEditGroups \"crackedClay 2x2\" \"crackedClay all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_cracked_clay_01
+@ 6490  copy 20
+@ 6490  copy 21
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 373
+    word 3: crackedClay
+@ 6490  insert: "\t\tEditGroups \"crackedClay 2x2\" \"crackedClay all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_cracked_clay_01
+@ 6490  copy 27
+@ 6490  copy 28
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 380
+    word 3: crackedClay
+@ 6490  insert: "\t\tEditGroups \"crackedClay 2x2\" \"crackedClay all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_cracked_clay_01
+@ 6490  copy 48
+@ 6490  copy 49
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 387
+    word 3: crackedClay
+@ 6490  insert: "\t\tEditGroups \"crackedClay 2x2\" \"crackedClay all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_cracked_clay_01
+@ 6490  copy 139
+@ 6490  copy 140
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 394
+    word 3: crackedClay
+@ 6490  insert: "\t\tEditGroups \"crackedClay 2x2\" \"crackedClay all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_cracked_clay_01
+@ 6490  copy 146
+@ 6490  copy 147
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 401
+    word 3: crackedClay
+@ 6490  insert: "\t\tEditGroups \"crackedClay 2x2\" \"crackedClay all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_cracked_clay_01
+@ 6490  copy 153
+@ 6490  copy 154
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 408
+    word 3: crackedClay
+@ 6490  insert: "\t\tEditGroups \"crackedClay 2x2\" \"crackedClay all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_cracked_clay_01
+@ 6490  copy 160
+@ 6490  copy 161
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 415
+    word 3: crackedClay
+@ 6490  insert: "\t\tEditGroups \"crackedClay 2x2\" \"crackedClay all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_cracked_clay_01
+@ 6490  copy 167
+@ 6490  copy 168
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 422
+    word 3: crackedClay
+@ 6490  insert: "\t\tEditGroups \"crackedClay 2x2\" \"crackedClay all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_cracked_clay_01
+@ 6490  copy 174
+@ 6490  copy 175
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 429
+    word 3: crackedClay
+@ 6490  insert: "\t\tEditGroups \"crackedClay 2x2\" \"crackedClay all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_cracked_clay_01
+@ 6490  copy 181
+@ 6490  copy 182
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 436
+    word 3: crackedClay
+@ 6490  insert: "\t\tEditGroups \"crackedClay 2x2\" \"crackedClay all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_cracked_clay_01
+@ 6490  copy 188
+@ 6490  copy 189
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 443
+    word 3: crackedClay
+@ 6490  insert: "\t\tEditGroups \"crackedClay 2x2\" \"crackedClay all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_cracked_clay_11
+@ 6490  copy 6
+@ 6490  copy 7
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 450
+    word 3: crackedClay
+@ 6490  insert: "\t\tEditGroups \"crackedClay 2x2\" \"crackedClay all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_cracked_clay_11
+@ 6490  copy 20
+@ 6490  copy 21
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 457
+    word 3: crackedClay
+@ 6490  insert: "\t\tEditGroups \"crackedClay 2x2\" \"crackedClay all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_cracked_clay_11
+@ 6490  copy 27
+@ 6490  copy 28
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 464
+    word 3: crackedClay
+@ 6490  insert: "\t\tEditGroups \"crackedClay 2x2\" \"crackedClay all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_cracked_clay_11
+@ 6490  copy 48
+@ 6490  copy 49
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 471
+    word 3: crackedClay
+@ 6490  insert: "\t\tEditGroups \"crackedClay 2x2\" \"crackedClay all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_cracked_clay_11
+@ 6490  copy 139
+@ 6490  copy 140
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 478
+    word 3: crackedClay
+@ 6490  insert: "\t\tEditGroups \"crackedClay 2x2\" \"crackedClay all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_cracked_clay_11
+@ 6490  copy 146
+@ 6490  copy 147
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 485
+    word 3: crackedClay
+@ 6490  insert: "\t\tEditGroups \"crackedClay 2x2\" \"crackedClay all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_cracked_clay_11
+@ 6490  copy 153
+@ 6490  copy 154
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 492
+    word 3: crackedClay
+@ 6490  insert: "\t\tEditGroups \"crackedClay 2x2\" \"crackedClay all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_cracked_clay_11
+@ 6490  copy 160
+@ 6490  copy 161
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 499
+    word 3: crackedClay
+@ 6490  insert: "\t\tEditGroups \"crackedClay 2x2\" \"crackedClay all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_cracked_clay_11
+@ 6490  copy 167
+@ 6490  copy 168
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 506
+    word 3: crackedClay
+@ 6490  insert: "\t\tEditGroups \"crackedClay 2x2\" \"crackedClay all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_cracked_clay_11
+@ 6490  copy 174
+@ 6490  copy 175
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 513
+    word 3: crackedClay
+@ 6490  insert: "\t\tEditGroups \"crackedClay 2x2\" \"crackedClay all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_cracked_clay_11
+@ 6490  copy 181
+@ 6490  copy 182
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 520
+    word 3: crackedClay
+@ 6490  insert: "\t\tEditGroups \"crackedClay 2x2\" \"crackedClay all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_cracked_clay_11
+@ 6490  copy 188
+@ 6490  copy 189
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 107
+    word 3: ash
+@ 6490  insert: "\t\tEditGroups \"ash 2x2\" \"ash all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_ash_00
+@ 6490  copy 6
+@ 6490  copy 7
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 114
+    word 3: ash
+@ 6490  insert: "\t\tEditGroups \"ash 2x2\" \"ash all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_ash_00
+@ 6490  copy 20
+@ 6490  copy 21
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 121
+    word 3: ash
+@ 6490  insert: "\t\tEditGroups \"ash 2x2\" \"ash all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_ash_00
+@ 6490  copy 27
+@ 6490  copy 28
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 128
+    word 3: ash
+@ 6490  insert: "\t\tEditGroups \"ash 2x2\" \"ash all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_ash_00
+@ 6490  copy 48
+@ 6490  copy 49
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 135
+    word 3: ash
+@ 6490  insert: "\t\tEditGroups \"ash 2x2\" \"ash all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_ash_00
+@ 6490  copy 139
+@ 6490  copy 140
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 142
+    word 3: ash
+@ 6490  insert: "\t\tEditGroups \"ash 2x2\" \"ash all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_ash_00
+@ 6490  copy 146
+@ 6490  copy 147
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 149
+    word 3: ash
+@ 6490  insert: "\t\tEditGroups \"ash 2x2\" \"ash all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_ash_00
+@ 6490  copy 153
+@ 6490  copy 154
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 156
+    word 3: ash
+@ 6490  insert: "\t\tEditGroups \"ash 2x2\" \"ash all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_ash_00
+@ 6490  copy 160
+@ 6490  copy 161
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 163
+    word 3: ash
+@ 6490  insert: "\t\tEditGroups \"ash 2x2\" \"ash all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_ash_00
+@ 6490  copy 167
+@ 6490  copy 168
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 170
+    word 3: ash
+@ 6490  insert: "\t\tEditGroups \"ash 2x2\" \"ash all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_ash_00
+@ 6490  copy 174
+@ 6490  copy 175
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 177
+    word 3: ash
+@ 6490  insert: "\t\tEditGroups \"ash 2x2\" \"ash all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_ash_00
+@ 6490  copy 181
+@ 6490  copy 182
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 184
+    word 3: ash
+@ 6490  insert: "\t\tEditGroups \"ash 2x2\" \"ash all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_ash_00
+@ 6490  copy 188
+@ 6490  copy 189
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 191
+    word 3: ash
+@ 6490  insert: "\t\tEditGroups \"ash 2x2\" \"ash all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_ash_10
+@ 6490  copy 6
+@ 6490  copy 7
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 198
+    word 3: ash
+@ 6490  insert: "\t\tEditGroups \"ash 2x2\" \"ash all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_ash_10
+@ 6490  copy 20
+@ 6490  copy 21
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 205
+    word 3: ash
+@ 6490  insert: "\t\tEditGroups \"ash 2x2\" \"ash all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_ash_10
+@ 6490  copy 27
+@ 6490  copy 28
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 212
+    word 3: ash
+@ 6490  insert: "\t\tEditGroups \"ash 2x2\" \"ash all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_ash_10
+@ 6490  copy 48
+@ 6490  copy 49
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 219
+    word 3: ash
+@ 6490  insert: "\t\tEditGroups \"ash 2x2\" \"ash all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_ash_10
+@ 6490  copy 139
+@ 6490  copy 140
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 226
+    word 3: ash
+@ 6490  insert: "\t\tEditGroups \"ash 2x2\" \"ash all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_ash_10
+@ 6490  copy 146
+@ 6490  copy 147
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 233
+    word 3: ash
+@ 6490  insert: "\t\tEditGroups \"ash 2x2\" \"ash all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_ash_10
+@ 6490  copy 153
+@ 6490  copy 154
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 240
+    word 3: ash
+@ 6490  insert: "\t\tEditGroups \"ash 2x2\" \"ash all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_ash_10
+@ 6490  copy 160
+@ 6490  copy 161
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 247
+    word 3: ash
+@ 6490  insert: "\t\tEditGroups \"ash 2x2\" \"ash all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_ash_10
+@ 6490  copy 167
+@ 6490  copy 168
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 254
+    word 3: ash
+@ 6490  insert: "\t\tEditGroups \"ash 2x2\" \"ash all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_ash_10
+@ 6490  copy 174
+@ 6490  copy 175
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 261
+    word 3: ash
+@ 6490  insert: "\t\tEditGroups \"ash 2x2\" \"ash all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_ash_10
+@ 6490  copy 181
+@ 6490  copy 182
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 268
+    word 3: ash
+@ 6490  insert: "\t\tEditGroups \"ash 2x2\" \"ash all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_ash_10
+@ 6490  copy 188
+@ 6490  copy 189
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 359
+    word 3: ash
+@ 6490  insert: "\t\tEditGroups \"ash 2x2\" \"ash all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_ash_01
+@ 6490  copy 6
+@ 6490  copy 7
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 366
+    word 3: ash
+@ 6490  insert: "\t\tEditGroups \"ash 2x2\" \"ash all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_ash_01
+@ 6490  copy 20
+@ 6490  copy 21
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 373
+    word 3: ash
+@ 6490  insert: "\t\tEditGroups \"ash 2x2\" \"ash all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_ash_01
+@ 6490  copy 27
+@ 6490  copy 28
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 380
+    word 3: ash
+@ 6490  insert: "\t\tEditGroups \"ash 2x2\" \"ash all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_ash_01
+@ 6490  copy 48
+@ 6490  copy 49
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 387
+    word 3: ash
+@ 6490  insert: "\t\tEditGroups \"ash 2x2\" \"ash all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_ash_01
+@ 6490  copy 139
+@ 6490  copy 140
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 394
+    word 3: ash
+@ 6490  insert: "\t\tEditGroups \"ash 2x2\" \"ash all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_ash_01
+@ 6490  copy 146
+@ 6490  copy 147
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 401
+    word 3: ash
+@ 6490  insert: "\t\tEditGroups \"ash 2x2\" \"ash all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_ash_01
+@ 6490  copy 153
+@ 6490  copy 154
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 408
+    word 3: ash
+@ 6490  insert: "\t\tEditGroups \"ash 2x2\" \"ash all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_ash_01
+@ 6490  copy 160
+@ 6490  copy 161
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 415
+    word 3: ash
+@ 6490  insert: "\t\tEditGroups \"ash 2x2\" \"ash all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_ash_01
+@ 6490  copy 167
+@ 6490  copy 168
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 422
+    word 3: ash
+@ 6490  insert: "\t\tEditGroups \"ash 2x2\" \"ash all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_ash_01
+@ 6490  copy 174
+@ 6490  copy 175
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 429
+    word 3: ash
+@ 6490  insert: "\t\tEditGroups \"ash 2x2\" \"ash all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_ash_01
+@ 6490  copy 181
+@ 6490  copy 182
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 436
+    word 3: ash
+@ 6490  insert: "\t\tEditGroups \"ash 2x2\" \"ash all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_ash_01
+@ 6490  copy 188
+@ 6490  copy 189
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 443
+    word 3: ash
+@ 6490  insert: "\t\tEditGroups \"ash 2x2\" \"ash all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_ash_11
+@ 6490  copy 6
+@ 6490  copy 7
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 450
+    word 3: ash
+@ 6490  insert: "\t\tEditGroups \"ash 2x2\" \"ash all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_ash_11
+@ 6490  copy 20
+@ 6490  copy 21
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 457
+    word 3: ash
+@ 6490  insert: "\t\tEditGroups \"ash 2x2\" \"ash all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_ash_11
+@ 6490  copy 27
+@ 6490  copy 28
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 464
+    word 3: ash
+@ 6490  insert: "\t\tEditGroups \"ash 2x2\" \"ash all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_ash_11
+@ 6490  copy 48
+@ 6490  copy 49
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 471
+    word 3: ash
+@ 6490  insert: "\t\tEditGroups \"ash 2x2\" \"ash all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_ash_11
+@ 6490  copy 139
+@ 6490  copy 140
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 478
+    word 3: ash
+@ 6490  insert: "\t\tEditGroups \"ash 2x2\" \"ash all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_ash_11
+@ 6490  copy 146
+@ 6490  copy 147
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 485
+    word 3: ash
+@ 6490  insert: "\t\tEditGroups \"ash 2x2\" \"ash all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_ash_11
+@ 6490  copy 153
+@ 6490  copy 154
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 492
+    word 3: ash
+@ 6490  insert: "\t\tEditGroups \"ash 2x2\" \"ash all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_ash_11
+@ 6490  copy 160
+@ 6490  copy 161
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 499
+    word 3: ash
+@ 6490  insert: "\t\tEditGroups \"ash 2x2\" \"ash all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_ash_11
+@ 6490  copy 167
+@ 6490  copy 168
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 506
+    word 3: ash
+@ 6490  insert: "\t\tEditGroups \"ash 2x2\" \"ash all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_ash_11
+@ 6490  copy 174
+@ 6490  copy 175
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 513
+    word 3: ash
+@ 6490  insert: "\t\tEditGroups \"ash 2x2\" \"ash all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_ash_11
+@ 6490  copy 181
+@ 6490  copy 182
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 520
+    word 3: ash
+@ 6490  insert: "\t\tEditGroups \"ash 2x2\" \"ash all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_ash_11
+@ 6490  copy 188
+@ 6490  copy 189
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 107
+    word 3: heath
+@ 6490  insert: "\t\tEditGroups \"heath 2x2\" \"heath all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_heath_00
+@ 6490  copy 6
+@ 6490  copy 7
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 114
+    word 3: heath
+@ 6490  insert: "\t\tEditGroups \"heath 2x2\" \"heath all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_heath_00
+@ 6490  copy 20
+@ 6490  copy 21
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 121
+    word 3: heath
+@ 6490  insert: "\t\tEditGroups \"heath 2x2\" \"heath all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_heath_00
+@ 6490  copy 27
+@ 6490  copy 28
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 128
+    word 3: heath
+@ 6490  insert: "\t\tEditGroups \"heath 2x2\" \"heath all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_heath_00
+@ 6490  copy 48
+@ 6490  copy 49
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 135
+    word 3: heath
+@ 6490  insert: "\t\tEditGroups \"heath 2x2\" \"heath all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_heath_00
+@ 6490  copy 139
+@ 6490  copy 140
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 142
+    word 3: heath
+@ 6490  insert: "\t\tEditGroups \"heath 2x2\" \"heath all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_heath_00
+@ 6490  copy 146
+@ 6490  copy 147
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 149
+    word 3: heath
+@ 6490  insert: "\t\tEditGroups \"heath 2x2\" \"heath all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_heath_00
+@ 6490  copy 153
+@ 6490  copy 154
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 156
+    word 3: heath
+@ 6490  insert: "\t\tEditGroups \"heath 2x2\" \"heath all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_heath_00
+@ 6490  copy 160
+@ 6490  copy 161
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 163
+    word 3: heath
+@ 6490  insert: "\t\tEditGroups \"heath 2x2\" \"heath all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_heath_00
+@ 6490  copy 167
+@ 6490  copy 168
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 170
+    word 3: heath
+@ 6490  insert: "\t\tEditGroups \"heath 2x2\" \"heath all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_heath_00
+@ 6490  copy 174
+@ 6490  copy 175
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 177
+    word 3: heath
+@ 6490  insert: "\t\tEditGroups \"heath 2x2\" \"heath all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_heath_00
+@ 6490  copy 181
+@ 6490  copy 182
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 184
+    word 3: heath
+@ 6490  insert: "\t\tEditGroups \"heath 2x2\" \"heath all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_heath_00
+@ 6490  copy 188
+@ 6490  copy 189
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 191
+    word 3: heath
+@ 6490  insert: "\t\tEditGroups \"heath 2x2\" \"heath all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_heath_10
+@ 6490  copy 6
+@ 6490  copy 7
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 198
+    word 3: heath
+@ 6490  insert: "\t\tEditGroups \"heath 2x2\" \"heath all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_heath_10
+@ 6490  copy 20
+@ 6490  copy 21
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 205
+    word 3: heath
+@ 6490  insert: "\t\tEditGroups \"heath 2x2\" \"heath all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_heath_10
+@ 6490  copy 27
+@ 6490  copy 28
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 212
+    word 3: heath
+@ 6490  insert: "\t\tEditGroups \"heath 2x2\" \"heath all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_heath_10
+@ 6490  copy 48
+@ 6490  copy 49
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 219
+    word 3: heath
+@ 6490  insert: "\t\tEditGroups \"heath 2x2\" \"heath all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_heath_10
+@ 6490  copy 139
+@ 6490  copy 140
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 226
+    word 3: heath
+@ 6490  insert: "\t\tEditGroups \"heath 2x2\" \"heath all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_heath_10
+@ 6490  copy 146
+@ 6490  copy 147
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 233
+    word 3: heath
+@ 6490  insert: "\t\tEditGroups \"heath 2x2\" \"heath all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_heath_10
+@ 6490  copy 153
+@ 6490  copy 154
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 240
+    word 3: heath
+@ 6490  insert: "\t\tEditGroups \"heath 2x2\" \"heath all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_heath_10
+@ 6490  copy 160
+@ 6490  copy 161
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 247
+    word 3: heath
+@ 6490  insert: "\t\tEditGroups \"heath 2x2\" \"heath all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_heath_10
+@ 6490  copy 167
+@ 6490  copy 168
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 254
+    word 3: heath
+@ 6490  insert: "\t\tEditGroups \"heath 2x2\" \"heath all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_heath_10
+@ 6490  copy 174
+@ 6490  copy 175
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 261
+    word 3: heath
+@ 6490  insert: "\t\tEditGroups \"heath 2x2\" \"heath all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_heath_10
+@ 6490  copy 181
+@ 6490  copy 182
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 268
+    word 3: heath
+@ 6490  insert: "\t\tEditGroups \"heath 2x2\" \"heath all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_heath_10
+@ 6490  copy 188
+@ 6490  copy 189
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 359
+    word 3: heath
+@ 6490  insert: "\t\tEditGroups \"heath 2x2\" \"heath all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_heath_01
+@ 6490  copy 6
+@ 6490  copy 7
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 366
+    word 3: heath
+@ 6490  insert: "\t\tEditGroups \"heath 2x2\" \"heath all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_heath_01
+@ 6490  copy 20
+@ 6490  copy 21
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 373
+    word 3: heath
+@ 6490  insert: "\t\tEditGroups \"heath 2x2\" \"heath all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_heath_01
+@ 6490  copy 27
+@ 6490  copy 28
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 380
+    word 3: heath
+@ 6490  insert: "\t\tEditGroups \"heath 2x2\" \"heath all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_heath_01
+@ 6490  copy 48
+@ 6490  copy 49
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 387
+    word 3: heath
+@ 6490  insert: "\t\tEditGroups \"heath 2x2\" \"heath all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_heath_01
+@ 6490  copy 139
+@ 6490  copy 140
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 394
+    word 3: heath
+@ 6490  insert: "\t\tEditGroups \"heath 2x2\" \"heath all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_heath_01
+@ 6490  copy 146
+@ 6490  copy 147
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 401
+    word 3: heath
+@ 6490  insert: "\t\tEditGroups \"heath 2x2\" \"heath all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_heath_01
+@ 6490  copy 153
+@ 6490  copy 154
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 408
+    word 3: heath
+@ 6490  insert: "\t\tEditGroups \"heath 2x2\" \"heath all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_heath_01
+@ 6490  copy 160
+@ 6490  copy 161
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 415
+    word 3: heath
+@ 6490  insert: "\t\tEditGroups \"heath 2x2\" \"heath all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_heath_01
+@ 6490  copy 167
+@ 6490  copy 168
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 422
+    word 3: heath
+@ 6490  insert: "\t\tEditGroups \"heath 2x2\" \"heath all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_heath_01
+@ 6490  copy 174
+@ 6490  copy 175
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 429
+    word 3: heath
+@ 6490  insert: "\t\tEditGroups \"heath 2x2\" \"heath all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_heath_01
+@ 6490  copy 181
+@ 6490  copy 182
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 436
+    word 3: heath
+@ 6490  insert: "\t\tEditGroups \"heath 2x2\" \"heath all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_heath_01
+@ 6490  copy 188
+@ 6490  copy 189
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 443
+    word 3: heath
+@ 6490  insert: "\t\tEditGroups \"heath 2x2\" \"heath all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_heath_11
+@ 6490  copy 6
+@ 6490  copy 7
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 450
+    word 3: heath
+@ 6490  insert: "\t\tEditGroups \"heath 2x2\" \"heath all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_heath_11
+@ 6490  copy 20
+@ 6490  copy 21
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 457
+    word 3: heath
+@ 6490  insert: "\t\tEditGroups \"heath 2x2\" \"heath all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_heath_11
+@ 6490  copy 27
+@ 6490  copy 28
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 464
+    word 3: heath
+@ 6490  insert: "\t\tEditGroups \"heath 2x2\" \"heath all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_heath_11
+@ 6490  copy 48
+@ 6490  copy 49
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 471
+    word 3: heath
+@ 6490  insert: "\t\tEditGroups \"heath 2x2\" \"heath all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_heath_11
+@ 6490  copy 139
+@ 6490  copy 140
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 478
+    word 3: heath
+@ 6490  insert: "\t\tEditGroups \"heath 2x2\" \"heath all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_heath_11
+@ 6490  copy 146
+@ 6490  copy 147
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 485
+    word 3: heath
+@ 6490  insert: "\t\tEditGroups \"heath 2x2\" \"heath all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_heath_11
+@ 6490  copy 153
+@ 6490  copy 154
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 492
+    word 3: heath
+@ 6490  insert: "\t\tEditGroups \"heath 2x2\" \"heath all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_heath_11
+@ 6490  copy 160
+@ 6490  copy 161
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 499
+    word 3: heath
+@ 6490  insert: "\t\tEditGroups \"heath 2x2\" \"heath all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_heath_11
+@ 6490  copy 167
+@ 6490  copy 168
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 506
+    word 3: heath
+@ 6490  insert: "\t\tEditGroups \"heath 2x2\" \"heath all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_heath_11
+@ 6490  copy 174
+@ 6490  copy 175
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 513
+    word 3: heath
+@ 6490  insert: "\t\tEditGroups \"heath 2x2\" \"heath all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_heath_11
+@ 6490  copy 181
+@ 6490  copy 182
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 520
+    word 3: heath
+@ 6490  insert: "\t\tEditGroups \"heath 2x2\" \"heath all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_heath_11
+@ 6490  copy 188
+@ 6490  copy 189
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 107
+    word 3: tundra
+@ 6490  insert: "\t\tEditGroups \"tundra 2x2\" \"tundra all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_tundra_00
+@ 6490  copy 6
+@ 6490  copy 7
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 114
+    word 3: tundra
+@ 6490  insert: "\t\tEditGroups \"tundra 2x2\" \"tundra all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_tundra_00
+@ 6490  copy 20
+@ 6490  copy 21
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 121
+    word 3: tundra
+@ 6490  insert: "\t\tEditGroups \"tundra 2x2\" \"tundra all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_tundra_00
+@ 6490  copy 27
+@ 6490  copy 28
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 128
+    word 3: tundra
+@ 6490  insert: "\t\tEditGroups \"tundra 2x2\" \"tundra all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_tundra_00
+@ 6490  copy 48
+@ 6490  copy 49
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 135
+    word 3: tundra
+@ 6490  insert: "\t\tEditGroups \"tundra 2x2\" \"tundra all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_tundra_00
+@ 6490  copy 139
+@ 6490  copy 140
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 142
+    word 3: tundra
+@ 6490  insert: "\t\tEditGroups \"tundra 2x2\" \"tundra all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_tundra_00
+@ 6490  copy 146
+@ 6490  copy 147
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 149
+    word 3: tundra
+@ 6490  insert: "\t\tEditGroups \"tundra 2x2\" \"tundra all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_tundra_00
+@ 6490  copy 153
+@ 6490  copy 154
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 156
+    word 3: tundra
+@ 6490  insert: "\t\tEditGroups \"tundra 2x2\" \"tundra all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_tundra_00
+@ 6490  copy 160
+@ 6490  copy 161
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 163
+    word 3: tundra
+@ 6490  insert: "\t\tEditGroups \"tundra 2x2\" \"tundra all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_tundra_00
+@ 6490  copy 167
+@ 6490  copy 168
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 170
+    word 3: tundra
+@ 6490  insert: "\t\tEditGroups \"tundra 2x2\" \"tundra all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_tundra_00
+@ 6490  copy 174
+@ 6490  copy 175
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 177
+    word 3: tundra
+@ 6490  insert: "\t\tEditGroups \"tundra 2x2\" \"tundra all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_tundra_00
+@ 6490  copy 181
+@ 6490  copy 182
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 184
+    word 3: tundra
+@ 6490  insert: "\t\tEditGroups \"tundra 2x2\" \"tundra all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_tundra_00
+@ 6490  copy 188
+@ 6490  copy 189
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 191
+    word 3: tundra
+@ 6490  insert: "\t\tEditGroups \"tundra 2x2\" \"tundra all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_tundra_10
+@ 6490  copy 6
+@ 6490  copy 7
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 198
+    word 3: tundra
+@ 6490  insert: "\t\tEditGroups \"tundra 2x2\" \"tundra all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_tundra_10
+@ 6490  copy 20
+@ 6490  copy 21
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 205
+    word 3: tundra
+@ 6490  insert: "\t\tEditGroups \"tundra 2x2\" \"tundra all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_tundra_10
+@ 6490  copy 27
+@ 6490  copy 28
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 212
+    word 3: tundra
+@ 6490  insert: "\t\tEditGroups \"tundra 2x2\" \"tundra all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_tundra_10
+@ 6490  copy 48
+@ 6490  copy 49
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 219
+    word 3: tundra
+@ 6490  insert: "\t\tEditGroups \"tundra 2x2\" \"tundra all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_tundra_10
+@ 6490  copy 139
+@ 6490  copy 140
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 226
+    word 3: tundra
+@ 6490  insert: "\t\tEditGroups \"tundra 2x2\" \"tundra all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_tundra_10
+@ 6490  copy 146
+@ 6490  copy 147
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 233
+    word 3: tundra
+@ 6490  insert: "\t\tEditGroups \"tundra 2x2\" \"tundra all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_tundra_10
+@ 6490  copy 153
+@ 6490  copy 154
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 240
+    word 3: tundra
+@ 6490  insert: "\t\tEditGroups \"tundra 2x2\" \"tundra all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_tundra_10
+@ 6490  copy 160
+@ 6490  copy 161
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 247
+    word 3: tundra
+@ 6490  insert: "\t\tEditGroups \"tundra 2x2\" \"tundra all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_tundra_10
+@ 6490  copy 167
+@ 6490  copy 168
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 254
+    word 3: tundra
+@ 6490  insert: "\t\tEditGroups \"tundra 2x2\" \"tundra all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_tundra_10
+@ 6490  copy 174
+@ 6490  copy 175
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 261
+    word 3: tundra
+@ 6490  insert: "\t\tEditGroups \"tundra 2x2\" \"tundra all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_tundra_10
+@ 6490  copy 181
+@ 6490  copy 182
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 268
+    word 3: tundra
+@ 6490  insert: "\t\tEditGroups \"tundra 2x2\" \"tundra all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_tundra_10
+@ 6490  copy 188
+@ 6490  copy 189
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 359
+    word 3: tundra
+@ 6490  insert: "\t\tEditGroups \"tundra 2x2\" \"tundra all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_tundra_01
+@ 6490  copy 6
+@ 6490  copy 7
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 366
+    word 3: tundra
+@ 6490  insert: "\t\tEditGroups \"tundra 2x2\" \"tundra all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_tundra_01
+@ 6490  copy 20
+@ 6490  copy 21
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 373
+    word 3: tundra
+@ 6490  insert: "\t\tEditGroups \"tundra 2x2\" \"tundra all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_tundra_01
+@ 6490  copy 27
+@ 6490  copy 28
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 380
+    word 3: tundra
+@ 6490  insert: "\t\tEditGroups \"tundra 2x2\" \"tundra all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_tundra_01
+@ 6490  copy 48
+@ 6490  copy 49
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 387
+    word 3: tundra
+@ 6490  insert: "\t\tEditGroups \"tundra 2x2\" \"tundra all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_tundra_01
+@ 6490  copy 139
+@ 6490  copy 140
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 394
+    word 3: tundra
+@ 6490  insert: "\t\tEditGroups \"tundra 2x2\" \"tundra all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_tundra_01
+@ 6490  copy 146
+@ 6490  copy 147
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 401
+    word 3: tundra
+@ 6490  insert: "\t\tEditGroups \"tundra 2x2\" \"tundra all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_tundra_01
+@ 6490  copy 153
+@ 6490  copy 154
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 408
+    word 3: tundra
+@ 6490  insert: "\t\tEditGroups \"tundra 2x2\" \"tundra all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_tundra_01
+@ 6490  copy 160
+@ 6490  copy 161
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 415
+    word 3: tundra
+@ 6490  insert: "\t\tEditGroups \"tundra 2x2\" \"tundra all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_tundra_01
+@ 6490  copy 167
+@ 6490  copy 168
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 422
+    word 3: tundra
+@ 6490  insert: "\t\tEditGroups \"tundra 2x2\" \"tundra all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_tundra_01
+@ 6490  copy 174
+@ 6490  copy 175
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 429
+    word 3: tundra
+@ 6490  insert: "\t\tEditGroups \"tundra 2x2\" \"tundra all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_tundra_01
+@ 6490  copy 181
+@ 6490  copy 182
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 436
+    word 3: tundra
+@ 6490  insert: "\t\tEditGroups \"tundra 2x2\" \"tundra all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_tundra_01
+@ 6490  copy 188
+@ 6490  copy 189
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 443
+    word 3: tundra
+@ 6490  insert: "\t\tEditGroups \"tundra 2x2\" \"tundra all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_tundra_11
+@ 6490  copy 6
+@ 6490  copy 7
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 450
+    word 3: tundra
+@ 6490  insert: "\t\tEditGroups \"tundra 2x2\" \"tundra all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_tundra_11
+@ 6490  copy 20
+@ 6490  copy 21
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 457
+    word 3: tundra
+@ 6490  insert: "\t\tEditGroups \"tundra 2x2\" \"tundra all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_tundra_11
+@ 6490  copy 27
+@ 6490  copy 28
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 464
+    word 3: tundra
+@ 6490  insert: "\t\tEditGroups \"tundra 2x2\" \"tundra all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_tundra_11
+@ 6490  copy 48
+@ 6490  copy 49
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 471
+    word 3: tundra
+@ 6490  insert: "\t\tEditGroups \"tundra 2x2\" \"tundra all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_tundra_11
+@ 6490  copy 139
+@ 6490  copy 140
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 478
+    word 3: tundra
+@ 6490  insert: "\t\tEditGroups \"tundra 2x2\" \"tundra all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_tundra_11
+@ 6490  copy 146
+@ 6490  copy 147
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 485
+    word 3: tundra
+@ 6490  insert: "\t\tEditGroups \"tundra 2x2\" \"tundra all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_tundra_11
+@ 6490  copy 153
+@ 6490  copy 154
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 492
+    word 3: tundra
+@ 6490  insert: "\t\tEditGroups \"tundra 2x2\" \"tundra all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_tundra_11
+@ 6490  copy 160
+@ 6490  copy 161
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 499
+    word 3: tundra
+@ 6490  insert: "\t\tEditGroups \"tundra 2x2\" \"tundra all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_tundra_11
+@ 6490  copy 167
+@ 6490  copy 168
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 506
+    word 3: tundra
+@ 6490  insert: "\t\tEditGroups \"tundra 2x2\" \"tundra all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_tundra_11
+@ 6490  copy 174
+@ 6490  copy 175
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 513
+    word 3: tundra
+@ 6490  insert: "\t\tEditGroups \"tundra 2x2\" \"tundra all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_tundra_11
+@ 6490  copy 181
+@ 6490  copy 182
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 520
+    word 3: tundra
+@ 6490  insert: "\t\tEditGroups \"tundra 2x2\" \"tundra all\""
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_tundra_11
+@ 6490  copy 188
+@ 6490  copy 189
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 107
+    word 3: dirtySnow
+@ 6490  insert: "\t\tEditGroups \"dirtySnow 2x2\" \"dirtySnow all\""
+@ 6490  copy 4645
+@ 6490  copy 5
+    word 6: text_dirty_snow_00
+@ 6490  copy 6
+@ 6490  copy 7
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 114
+    word 3: dirtySnow
+@ 6490  insert: "\t\tEditGroups \"dirtySnow 2x2\" \"dirtySnow all\""
+@ 6490  copy 4645
+@ 6490  copy 5
+    word 6: text_dirty_snow_00
+@ 6490  copy 20
+@ 6490  copy 21
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 121
+    word 3: dirtySnow
+@ 6490  insert: "\t\tEditGroups \"dirtySnow 2x2\" \"dirtySnow all\""
+@ 6490  copy 4645
+@ 6490  copy 5
+    word 6: text_dirty_snow_00
+@ 6490  copy 27
+@ 6490  copy 28
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 128
+    word 3: dirtySnow
+@ 6490  insert: "\t\tEditGroups \"dirtySnow 2x2\" \"dirtySnow all\""
+@ 6490  copy 4645
+@ 6490  copy 5
+    word 6: text_dirty_snow_00
+@ 6490  copy 48
+@ 6490  copy 49
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 135
+    word 3: dirtySnow
+@ 6490  insert: "\t\tEditGroups \"dirtySnow 2x2\" \"dirtySnow all\""
+@ 6490  copy 4645
+@ 6490  copy 5
+    word 6: text_dirty_snow_00
+@ 6490  copy 139
+@ 6490  copy 140
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 142
+    word 3: dirtySnow
+@ 6490  insert: "\t\tEditGroups \"dirtySnow 2x2\" \"dirtySnow all\""
+@ 6490  copy 4645
+@ 6490  copy 5
+    word 6: text_dirty_snow_00
+@ 6490  copy 146
+@ 6490  copy 147
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 149
+    word 3: dirtySnow
+@ 6490  insert: "\t\tEditGroups \"dirtySnow 2x2\" \"dirtySnow all\""
+@ 6490  copy 4645
+@ 6490  copy 5
+    word 6: text_dirty_snow_00
+@ 6490  copy 153
+@ 6490  copy 154
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 156
+    word 3: dirtySnow
+@ 6490  insert: "\t\tEditGroups \"dirtySnow 2x2\" \"dirtySnow all\""
+@ 6490  copy 4645
+@ 6490  copy 5
+    word 6: text_dirty_snow_00
+@ 6490  copy 160
+@ 6490  copy 161
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 163
+    word 3: dirtySnow
+@ 6490  insert: "\t\tEditGroups \"dirtySnow 2x2\" \"dirtySnow all\""
+@ 6490  copy 4645
+@ 6490  copy 5
+    word 6: text_dirty_snow_00
+@ 6490  copy 167
+@ 6490  copy 168
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 170
+    word 3: dirtySnow
+@ 6490  insert: "\t\tEditGroups \"dirtySnow 2x2\" \"dirtySnow all\""
+@ 6490  copy 4645
+@ 6490  copy 5
+    word 6: text_dirty_snow_00
+@ 6490  copy 174
+@ 6490  copy 175
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 177
+    word 3: dirtySnow
+@ 6490  insert: "\t\tEditGroups \"dirtySnow 2x2\" \"dirtySnow all\""
+@ 6490  copy 4645
+@ 6490  copy 5
+    word 6: text_dirty_snow_00
+@ 6490  copy 181
+@ 6490  copy 182
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 184
+    word 3: dirtySnow
+@ 6490  insert: "\t\tEditGroups \"dirtySnow 2x2\" \"dirtySnow all\""
+@ 6490  copy 4645
+@ 6490  copy 5
+    word 6: text_dirty_snow_00
+@ 6490  copy 188
+@ 6490  copy 189
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 191
+    word 3: dirtySnow
+@ 6490  insert: "\t\tEditGroups \"dirtySnow 2x2\" \"dirtySnow all\""
+@ 6490  copy 4645
+@ 6490  copy 5
+    word 6: text_dirty_snow_10
+@ 6490  copy 6
+@ 6490  copy 7
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 198
+    word 3: dirtySnow
+@ 6490  insert: "\t\tEditGroups \"dirtySnow 2x2\" \"dirtySnow all\""
+@ 6490  copy 4645
+@ 6490  copy 5
+    word 6: text_dirty_snow_10
+@ 6490  copy 20
+@ 6490  copy 21
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 205
+    word 3: dirtySnow
+@ 6490  insert: "\t\tEditGroups \"dirtySnow 2x2\" \"dirtySnow all\""
+@ 6490  copy 4645
+@ 6490  copy 5
+    word 6: text_dirty_snow_10
+@ 6490  copy 27
+@ 6490  copy 28
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 212
+    word 3: dirtySnow
+@ 6490  insert: "\t\tEditGroups \"dirtySnow 2x2\" \"dirtySnow all\""
+@ 6490  copy 4645
+@ 6490  copy 5
+    word 6: text_dirty_snow_10
+@ 6490  copy 48
+@ 6490  copy 49
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 219
+    word 3: dirtySnow
+@ 6490  insert: "\t\tEditGroups \"dirtySnow 2x2\" \"dirtySnow all\""
+@ 6490  copy 4645
+@ 6490  copy 5
+    word 6: text_dirty_snow_10
+@ 6490  copy 139
+@ 6490  copy 140
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 226
+    word 3: dirtySnow
+@ 6490  insert: "\t\tEditGroups \"dirtySnow 2x2\" \"dirtySnow all\""
+@ 6490  copy 4645
+@ 6490  copy 5
+    word 6: text_dirty_snow_10
+@ 6490  copy 146
+@ 6490  copy 147
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 233
+    word 3: dirtySnow
+@ 6490  insert: "\t\tEditGroups \"dirtySnow 2x2\" \"dirtySnow all\""
+@ 6490  copy 4645
+@ 6490  copy 5
+    word 6: text_dirty_snow_10
+@ 6490  copy 153
+@ 6490  copy 154
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 240
+    word 3: dirtySnow
+@ 6490  insert: "\t\tEditGroups \"dirtySnow 2x2\" \"dirtySnow all\""
+@ 6490  copy 4645
+@ 6490  copy 5
+    word 6: text_dirty_snow_10
+@ 6490  copy 160
+@ 6490  copy 161
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 247
+    word 3: dirtySnow
+@ 6490  insert: "\t\tEditGroups \"dirtySnow 2x2\" \"dirtySnow all\""
+@ 6490  copy 4645
+@ 6490  copy 5
+    word 6: text_dirty_snow_10
+@ 6490  copy 167
+@ 6490  copy 168
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 254
+    word 3: dirtySnow
+@ 6490  insert: "\t\tEditGroups \"dirtySnow 2x2\" \"dirtySnow all\""
+@ 6490  copy 4645
+@ 6490  copy 5
+    word 6: text_dirty_snow_10
+@ 6490  copy 174
+@ 6490  copy 175
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 261
+    word 3: dirtySnow
+@ 6490  insert: "\t\tEditGroups \"dirtySnow 2x2\" \"dirtySnow all\""
+@ 6490  copy 4645
+@ 6490  copy 5
+    word 6: text_dirty_snow_10
+@ 6490  copy 181
+@ 6490  copy 182
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 268
+    word 3: dirtySnow
+@ 6490  insert: "\t\tEditGroups \"dirtySnow 2x2\" \"dirtySnow all\""
+@ 6490  copy 4645
+@ 6490  copy 5
+    word 6: text_dirty_snow_10
+@ 6490  copy 188
+@ 6490  copy 189
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 359
+    word 3: dirtySnow
+@ 6490  insert: "\t\tEditGroups \"dirtySnow 2x2\" \"dirtySnow all\""
+@ 6490  copy 4645
+@ 6490  copy 5
+    word 6: text_dirty_snow_01
+@ 6490  copy 6
+@ 6490  copy 7
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 366
+    word 3: dirtySnow
+@ 6490  insert: "\t\tEditGroups \"dirtySnow 2x2\" \"dirtySnow all\""
+@ 6490  copy 4645
+@ 6490  copy 5
+    word 6: text_dirty_snow_01
+@ 6490  copy 20
+@ 6490  copy 21
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 373
+    word 3: dirtySnow
+@ 6490  insert: "\t\tEditGroups \"dirtySnow 2x2\" \"dirtySnow all\""
+@ 6490  copy 4645
+@ 6490  copy 5
+    word 6: text_dirty_snow_01
+@ 6490  copy 27
+@ 6490  copy 28
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 380
+    word 3: dirtySnow
+@ 6490  insert: "\t\tEditGroups \"dirtySnow 2x2\" \"dirtySnow all\""
+@ 6490  copy 4645
+@ 6490  copy 5
+    word 6: text_dirty_snow_01
+@ 6490  copy 48
+@ 6490  copy 49
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 387
+    word 3: dirtySnow
+@ 6490  insert: "\t\tEditGroups \"dirtySnow 2x2\" \"dirtySnow all\""
+@ 6490  copy 4645
+@ 6490  copy 5
+    word 6: text_dirty_snow_01
+@ 6490  copy 139
+@ 6490  copy 140
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 394
+    word 3: dirtySnow
+@ 6490  insert: "\t\tEditGroups \"dirtySnow 2x2\" \"dirtySnow all\""
+@ 6490  copy 4645
+@ 6490  copy 5
+    word 6: text_dirty_snow_01
+@ 6490  copy 146
+@ 6490  copy 147
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 401
+    word 3: dirtySnow
+@ 6490  insert: "\t\tEditGroups \"dirtySnow 2x2\" \"dirtySnow all\""
+@ 6490  copy 4645
+@ 6490  copy 5
+    word 6: text_dirty_snow_01
+@ 6490  copy 153
+@ 6490  copy 154
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 408
+    word 3: dirtySnow
+@ 6490  insert: "\t\tEditGroups \"dirtySnow 2x2\" \"dirtySnow all\""
+@ 6490  copy 4645
+@ 6490  copy 5
+    word 6: text_dirty_snow_01
+@ 6490  copy 160
+@ 6490  copy 161
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 415
+    word 3: dirtySnow
+@ 6490  insert: "\t\tEditGroups \"dirtySnow 2x2\" \"dirtySnow all\""
+@ 6490  copy 4645
+@ 6490  copy 5
+    word 6: text_dirty_snow_01
+@ 6490  copy 167
+@ 6490  copy 168
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 422
+    word 3: dirtySnow
+@ 6490  insert: "\t\tEditGroups \"dirtySnow 2x2\" \"dirtySnow all\""
+@ 6490  copy 4645
+@ 6490  copy 5
+    word 6: text_dirty_snow_01
+@ 6490  copy 174
+@ 6490  copy 175
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 429
+    word 3: dirtySnow
+@ 6490  insert: "\t\tEditGroups \"dirtySnow 2x2\" \"dirtySnow all\""
+@ 6490  copy 4645
+@ 6490  copy 5
+    word 6: text_dirty_snow_01
+@ 6490  copy 181
+@ 6490  copy 182
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 436
+    word 3: dirtySnow
+@ 6490  insert: "\t\tEditGroups \"dirtySnow 2x2\" \"dirtySnow all\""
+@ 6490  copy 4645
+@ 6490  copy 5
+    word 6: text_dirty_snow_01
+@ 6490  copy 188
+@ 6490  copy 189
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 443
+    word 3: dirtySnow
+@ 6490  insert: "\t\tEditGroups \"dirtySnow 2x2\" \"dirtySnow all\""
+@ 6490  copy 4645
+@ 6490  copy 5
+    word 6: text_dirty_snow_11
+@ 6490  copy 6
+@ 6490  copy 7
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 450
+    word 3: dirtySnow
+@ 6490  insert: "\t\tEditGroups \"dirtySnow 2x2\" \"dirtySnow all\""
+@ 6490  copy 4645
+@ 6490  copy 5
+    word 6: text_dirty_snow_11
+@ 6490  copy 20
+@ 6490  copy 21
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 457
+    word 3: dirtySnow
+@ 6490  insert: "\t\tEditGroups \"dirtySnow 2x2\" \"dirtySnow all\""
+@ 6490  copy 4645
+@ 6490  copy 5
+    word 6: text_dirty_snow_11
+@ 6490  copy 27
+@ 6490  copy 28
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 464
+    word 3: dirtySnow
+@ 6490  insert: "\t\tEditGroups \"dirtySnow 2x2\" \"dirtySnow all\""
+@ 6490  copy 4645
+@ 6490  copy 5
+    word 6: text_dirty_snow_11
+@ 6490  copy 48
+@ 6490  copy 49
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 471
+    word 3: dirtySnow
+@ 6490  insert: "\t\tEditGroups \"dirtySnow 2x2\" \"dirtySnow all\""
+@ 6490  copy 4645
+@ 6490  copy 5
+    word 6: text_dirty_snow_11
+@ 6490  copy 139
+@ 6490  copy 140
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 478
+    word 3: dirtySnow
+@ 6490  insert: "\t\tEditGroups \"dirtySnow 2x2\" \"dirtySnow all\""
+@ 6490  copy 4645
+@ 6490  copy 5
+    word 6: text_dirty_snow_11
+@ 6490  copy 146
+@ 6490  copy 147
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 485
+    word 3: dirtySnow
+@ 6490  insert: "\t\tEditGroups \"dirtySnow 2x2\" \"dirtySnow all\""
+@ 6490  copy 4645
+@ 6490  copy 5
+    word 6: text_dirty_snow_11
+@ 6490  copy 153
+@ 6490  copy 154
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 492
+    word 3: dirtySnow
+@ 6490  insert: "\t\tEditGroups \"dirtySnow 2x2\" \"dirtySnow all\""
+@ 6490  copy 4645
+@ 6490  copy 5
+    word 6: text_dirty_snow_11
+@ 6490  copy 160
+@ 6490  copy 161
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 499
+    word 3: dirtySnow
+@ 6490  insert: "\t\tEditGroups \"dirtySnow 2x2\" \"dirtySnow all\""
+@ 6490  copy 4645
+@ 6490  copy 5
+    word 6: text_dirty_snow_11
+@ 6490  copy 167
+@ 6490  copy 168
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 506
+    word 3: dirtySnow
+@ 6490  insert: "\t\tEditGroups \"dirtySnow 2x2\" \"dirtySnow all\""
+@ 6490  copy 4645
+@ 6490  copy 5
+    word 6: text_dirty_snow_11
+@ 6490  copy 174
+@ 6490  copy 175
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 513
+    word 3: dirtySnow
+@ 6490  insert: "\t\tEditGroups \"dirtySnow 2x2\" \"dirtySnow all\""
+@ 6490  copy 4645
+@ 6490  copy 5
+    word 6: text_dirty_snow_11
+@ 6490  copy 181
+@ 6490  copy 182
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 520
+    word 3: dirtySnow
+@ 6490  insert: "\t\tEditGroups \"dirtySnow 2x2\" \"dirtySnow all\""
+@ 6490  copy 4645
+@ 6490  copy 5
+    word 6: text_dirty_snow_11
+@ 6490  copy 188
+@ 6490  copy 189
+@ 6490  insert: "\t\tGfxSeamless 1"
+@ 6490  copy 1
+@ 6490  copy 16
+    char 25 insert: " earth"
+@ 6490  copy 18
+@ 6490  copy 5
+    word 6: text_road_earth
+@ 6490  copy 6
+@ 6490  copy 7

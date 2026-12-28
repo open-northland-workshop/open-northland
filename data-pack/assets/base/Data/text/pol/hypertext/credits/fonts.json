@@ -1,0 +1,9 @@
+{
+  "steps": [
+    {
+      "take": "data/gui/fonts/font10.fnt",
+      "from": "wonder-pl",
+      "to": "fonts/"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "steps": [
+    {
+      "run": "cultures1-sprites",
+      "take": "data_v/**",
+      "from": "cultures-1",
+      "with": {
+        "name": "c1_viking_2",
+        "frames": [
+          "house_furcutter_house 0 haus2 -121 -115",
+          "house_gold_mine_house 0 haus1 -96 -114",
+          "house_goldsmithery_house 0 haus4 -105 -107",
+          "house_headquarter 0 haus1 -90 -208",
+          "house_headquarter 1 haus1 -144 -209",
+          "house_headquarter 2 haus1 -97 -133",
+          "house_herb_house_house 0 haus3 -89 -74",
+          "house_home_house_big 0 haus1 -119 -143"
+        ]
+      }
+    }
+  ]
+}

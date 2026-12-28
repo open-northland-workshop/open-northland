@@ -1,0 +1,12 @@
+{
+  "steps": [
+    {
+      "take": [
+        "graphics/grounds/overlay_road_earth.pcx",
+        "graphics/grounds/overlay_road_earth_a.pcx",
+        "graphics/grounds/text_road_earth.pcx"
+      ],
+      "from": "open-northland-restricted-assets"
+    }
+  ]
+}

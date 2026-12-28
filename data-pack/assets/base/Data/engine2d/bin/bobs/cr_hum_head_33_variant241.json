@@ -1,0 +1,19 @@
+{
+  "steps": [
+    {
+      "take": "Data/engine2d/bin/bobs/cr_hum_head_33.bmd",
+      "from": "cnmod-1.3.2",
+      "to": "cr_hum_head_33_variant241.bmd"
+    },
+    {
+      "frames": "cr_hum_head_33_variant241.bmd",
+      "take": "sprites/frank/cr_hum_head_33_variant241.bmd",
+      "from": "open-northland",
+      "map": [
+        "1441-1475 = 0-34",
+        "1495-1515 = 35-55",
+        "1668-1763 = 56-151"
+      ]
+    }
+  ]
+}

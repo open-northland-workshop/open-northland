@@ -1,0 +1,8 @@
+{
+  "steps": [
+    {
+      "take": "Data/engine2d/bin/textures/tran_snow_a.pcx",
+      "from": "cnmod-1.3.2"
+    }
+  ]
+}

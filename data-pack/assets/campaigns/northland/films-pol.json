@@ -1,0 +1,24 @@
+{
+  "steps": [
+    {
+      "run": "film",
+      "take": "DataX/Fmv/Pol/intro.mpg",
+      "from": "northland-pl",
+      "to": "films/pol/",
+      "with": {
+        "name": "intro",
+        "sound": 32
+      }
+    },
+    {
+      "run": "film",
+      "take": "DataX/Fmv/Pol/Seq_0000.mpg",
+      "from": "northland-pl",
+      "to": "films/pol/",
+      "with": {
+        "name": "seq_0000",
+        "sound": 32
+      }
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "steps": [
+    {
+      "take": "Data/engine2d/bin/palettes/gold.pcx",
+      "from": "cnmod-1.3.2"
+    }
+  ]
+}

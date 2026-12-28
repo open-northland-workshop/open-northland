@@ -1,0 +1,291 @@
+@ 14  word 3: 255
+@ 15  insert: damagevalue 8 300
+@ 40  word 3: 255
+@ 41  insert: damagevalue 8 300
+@ 68  word 3: 1530
+@ 69  insert: damagevalue 8 1800
+@ 100  word 3: 2420
+@ 101  insert: damagevalue 8 2850
+@ 133  word 3: 1020
+@ 134  insert: damagevalue 8 1200
+@ 159  word 3: 2420
+@ 160  insert: damagevalue 8 2850
+@ 182  word 2: 2
+@ 186  word 3: 385
+@ 187  word 3: 185
+@ 188  word 3: 245
+@ 189  insert: damagevalue 8 400
+@ 191  word 3: 37
+@ 192  word 3: 80
+@ 220  word 2: 5
+@ 221  word 2: 26
+@ 225  word 3: 355
+@ 226  word 3: 475
+@ 227  insert: damagevalue 8 560
+@ 227  word 3: 315
+@ 228  word 3: 315
+@ 230  word 3: 200
+@ 267  word 3: 475
+@ 268  insert: damagevalue 8 560
+@ 303  word 3: 2420
+@ 304  insert: damagevalue 8 2850
+@ 330  word 3: 2420
+@ 331  insert: damagevalue 8 2850
+@ 364  word 3: 255
+@ 365  insert: damagevalue 8 300
+@ 393  word 3: 1530
+@ 394  insert: damagevalue 8 1800
+@ 420  word 3: 2420
+@ 421  insert: damagevalue 8 2850
+@ 449  word 3: 6375
+@ 450  insert: damagevalue 8 7500
+@ 490  word 3: 255
+@ 491  insert: damagevalue 8 300
+@ 526  word 3: 385
+@ 527  word 3: 185
+@ 528  word 3: 245
+@ 529  insert: damagevalue 8 525
+@ 529  word 3: 100
+@ 530  word 3: 100
+@ 531  word 3: 37
+@ 571  word 3: 890
+@ 572  insert: damagevalue 8 1050
+@ 597  word 3: 2420
+@ 598  insert: damagevalue 8 2850
+@ 634  word 3: 6375
+@ 635  insert: damagevalue 8 7500
+@ 676  word 3: 6375
+@ 677  insert: damagevalue 8 7500
+@ 718  word 3: 6375
+@ 719  insert: damagevalue 8 7500
+@ 765  word 3: 255
+@ 766  insert: damagevalue 8 300
+@ 791  word 3: 255
+@ 792  insert: damagevalue 8 300
+@ 817  word 3: 255
+@ 818  insert: damagevalue 8 300
+@ 843  word 3: 1530
+@ 844  insert: damagevalue 8 1800
+@ 875  word 3: 2420
+@ 876  insert: damagevalue 8 2850
+@ 907  word 3: 2420
+@ 908  insert: damagevalue 8 2850
+@ 939  word 3: 1020
+@ 940  insert: damagevalue 8 1200
+@ 965  word 3: 2420
+@ 966  insert: damagevalue 8 2850
+@ 991  word 3: 2420
+@ 992  insert: damagevalue 8 2850
+@ 1017  word 3: 890
+@ 1018  insert: damagevalue 8 1050
+@ 1043  word 3: 2420
+@ 1044  insert: damagevalue 8 2850
+@ 1069  word 3: 1530
+@ 1070  insert: damagevalue 8 1800
+@ 1095  word 3: 2420
+@ 1096  insert: damagevalue 8 2850
+@ 1117  word 2: 2
+@ 1121  word 3: 385
+@ 1122  word 3: 185
+@ 1123  word 3: 245
+@ 1124  insert: damagevalue 8 400
+@ 1126  word 3: 37
+@ 1127  word 3: 80
+@ 1155  word 2: 5
+@ 1156  word 2: 26
+@ 1160  word 3: 355
+@ 1161  word 3: 475
+@ 1162  insert: damagevalue 8 560
+@ 1162  word 3: 315
+@ 1163  word 3: 315
+@ 1165  word 3: 200
+@ 1200  insert: damagevalue 8 60
+@ 1238  word 3: 255
+@ 1239  insert: damagevalue 8 300
+@ 1274  word 3: 385
+@ 1275  word 3: 185
+@ 1276  word 3: 245
+@ 1277  insert: damagevalue 8 525
+@ 1277  word 3: 100
+@ 1278  word 3: 100
+@ 1279  word 3: 37
+@ 1321  word 3: 255
+@ 1322  insert: damagevalue 8 300
+@ 1347  word 3: 255
+@ 1348  insert: damagevalue 8 300
+@ 1373  word 3: 255
+@ 1374  insert: damagevalue 8 300
+@ 1405  word 3: 320
+@ 1406  insert: damagevalue 8 375
+@ 1437  word 3: 2420
+@ 1438  insert: damagevalue 8 2850
+@ 1469  word 3: 2420
+@ 1470  insert: damagevalue 8 2850
+@ 1501  word 3: 1020
+@ 1502  insert: damagevalue 8 1200
+@ 1527  word 3: 2420
+@ 1528  insert: damagevalue 8 2850
+@ 1553  word 3: 2420
+@ 1554  insert: damagevalue 8 2850
+@ 1579  word 3: 890
+@ 1580  insert: damagevalue 8 1050
+@ 1605  word 3: 2420
+@ 1606  insert: damagevalue 8 2850
+@ 1631  word 3: 1530
+@ 1632  insert: damagevalue 8 1800
+@ 1657  word 3: 2420
+@ 1658  insert: damagevalue 8 2850
+@ 1679  word 2: 2
+@ 1683  word 3: 385
+@ 1684  word 3: 185
+@ 1685  word 3: 245
+@ 1686  insert: damagevalue 8 400
+@ 1688  word 3: 37
+@ 1689  word 3: 80
+@ 1717  word 2: 5
+@ 1718  word 2: 26
+@ 1722  word 3: 355
+@ 1723  word 3: 475
+@ 1724  insert: damagevalue 8 560
+@ 1724  word 3: 315
+@ 1725  word 3: 315
+@ 1727  word 3: 200
+@ 1761  word 3: 475
+@ 1762  insert: damagevalue 8 560
+@ 1800  word 3: 255
+@ 1801  insert: damagevalue 8 300
+@ 1836  word 3: 385
+@ 1837  word 3: 185
+@ 1838  word 3: 245
+@ 1839  insert: damagevalue 8 525
+@ 1839  word 3: 100
+@ 1840  word 3: 100
+@ 1841  word 3: 37
+@ 1882  word 3: 255
+@ 1883  insert: damagevalue 8 300
+@ 1908  word 3: 255
+@ 1909  insert: damagevalue 8 300
+@ 1934  word 3: 255
+@ 1935  insert: damagevalue 8 300
+@ 1960  word 3: 1530
+@ 1961  insert: damagevalue 8 1800
+@ 1992  word 3: 2420
+@ 1993  insert: damagevalue 8 2850
+@ 2024  word 3: 2420
+@ 2025  insert: damagevalue 8 2850
+@ 2056  word 3: 1020
+@ 2057  insert: damagevalue 8 1200
+@ 2082  word 3: 2420
+@ 2083  insert: damagevalue 8 2850
+@ 2108  word 3: 2420
+@ 2109  insert: damagevalue 8 2850
+@ 2134  word 3: 890
+@ 2135  insert: damagevalue 8 1050
+@ 2160  word 3: 2420
+@ 2161  insert: damagevalue 8 2850
+@ 2186  word 3: 1530
+@ 2187  insert: damagevalue 8 1800
+@ 2212  word 3: 2420
+@ 2213  insert: damagevalue 8 2850
+@ 2234  word 2: 2
+@ 2238  word 3: 385
+@ 2239  word 3: 185
+@ 2240  word 3: 245
+@ 2241  insert: damagevalue 8 400
+@ 2241  word 3: 100
+@ 2242  word 3: 100
+@ 2243  word 3: 37
+@ 2244  word 3: 80
+@ 2272  word 2: 5
+@ 2273  word 2: 26
+@ 2277  word 3: 355
+@ 2278  word 3: 475
+@ 2279  insert: damagevalue 8 560
+@ 2279  word 3: 315
+@ 2280  word 3: 315
+@ 2282  word 3: 200
+@ 2316  word 3: 475
+@ 2317  insert: damagevalue 8 560
+@ 2355  word 3: 255
+@ 2356  insert: damagevalue 8 300
+@ 2391  word 3: 385
+@ 2392  word 3: 185
+@ 2393  word 3: 245
+@ 2394  insert: damagevalue 8 525
+@ 2394  word 3: 100
+@ 2395  word 3: 100
+@ 2396  word 3: 37
+@ 2435  word 3: 255
+@ 2436  insert: damagevalue 8 300
+@ 2461  word 3: 255
+@ 2462  insert: damagevalue 8 300
+@ 2487  word 3: 255
+@ 2488  insert: damagevalue 8 300
+@ 2519  word 3: 1530
+@ 2520  insert: damagevalue 8 1800
+@ 2551  word 3: 2420
+@ 2552  insert: damagevalue 8 2850
+@ 2583  word 3: 2420
+@ 2584  insert: damagevalue 8 2850
+@ 2615  word 3: 1020
+@ 2616  insert: damagevalue 8 1200
+@ 2641  word 3: 2420
+@ 2642  insert: damagevalue 8 2850
+@ 2667  word 3: 2420
+@ 2668  insert: damagevalue 8 2850
+@ 2693  word 3: 890
+@ 2694  insert: damagevalue 8 1050
+@ 2719  word 3: 2420
+@ 2720  insert: damagevalue 8 2850
+@ 2745  word 3: 1530
+@ 2746  insert: damagevalue 8 1800
+@ 2771  word 3: 2420
+@ 2772  insert: damagevalue 8 2850
+@ 2793  word 2: 2
+@ 2797  word 3: 385
+@ 2798  word 3: 185
+@ 2799  word 3: 245
+@ 2800  insert: damagevalue 8 400
+@ 2802  word 3: 37
+@ 2803  word 3: 80
+@ 2831  word 2: 5
+@ 2832  word 2: 26
+@ 2836  word 3: 355
+@ 2837  word 3: 475
+@ 2838  insert: damagevalue 8 560
+@ 2838  word 3: 315
+@ 2839  word 3: 315
+@ 2841  word 3: 200
+@ 2875  word 3: 475
+@ 2876  insert: damagevalue 8 560
+@ 2914  word 3: 6375
+@ 2915  insert: damagevalue 8 7500
+@ 2955  word 3: 255
+@ 2956  insert: damagevalue 8 300
+@ 2991  word 3: 385
+@ 2992  word 3: 185
+@ 2993  word 3: 245
+@ 2994  insert: damagevalue 8 525
+@ 2994  word 3: 100
+@ 2995  word 3: 100
+@ 2996  word 3: 37
+@ 3028  word 3: 1020
+@ 3029  insert: damagevalue 8 1200
+@ 3054  char 18 delete
+@ 3055  insert: damagevalue 8 100
+@ 3073  word 3: 1020
+@ 3074  insert: damagevalue 8 1200
+@ 3107  word 3: 510
+@ 3108  insert: damagevalue 8 600
+@ 3133  word 3: 510
+@ 3134  insert: damagevalue 8 600
+@ 3160  word 3: 510
+@ 3161  insert: damagevalue 8 600
+@ 3189  word 3: 220
+@ 3190  insert: damagevalue 8 260
+@ 3208  word 3: 830
+@ 3209  insert: damagevalue 8 975
+@ 3234  word 3: 510
+@ 3235  insert: damagevalue 8 600
+@ 3260  word 3: 510
+@ 3261  insert: damagevalue 8 600

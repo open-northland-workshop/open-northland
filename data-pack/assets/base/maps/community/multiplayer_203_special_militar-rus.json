@@ -1,0 +1,27 @@
+{
+  "steps": [
+    {
+      "take": "data/maps/campaign_02_01/text/eng/briefings/fonts/**",
+      "from": "northland-en",
+      "to": "multiplayer_203_special_militar/text/rus/briefings/fonts/"
+    },
+    {
+      "take": "data/maps/campaign_02_01/text/eng/briefings/palettes/**",
+      "from": "northland-en",
+      "to": "multiplayer_203_special_militar/text/rus/briefings/palettes/"
+    },
+    {
+      "take": [
+        "CnModMaps/BLEKINY_NURT/text/eng/briefings/0000.hlt",
+        "CnModMaps/BLEKINY_NURT/text/eng/briefings/0001.hlt"
+      ],
+      "from": "cnmod-1.3.2",
+      "to": "multiplayer_203_special_militar/text/rus/briefings/"
+    },
+    {
+      "take": "translations/maps/community/multiplayer_203_special_militar/**",
+      "from": "open-northland-restricted-assets",
+      "to": "multiplayer_203_special_militar/"
+    }
+  ]
+}

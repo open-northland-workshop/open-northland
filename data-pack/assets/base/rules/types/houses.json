@@ -1,0 +1,25 @@
+{
+  "steps": [
+    {
+      "take": "DataCnmd/types/houses.ini",
+      "from": "cnmod-1.3.2"
+    },
+    {
+      "patch": "houses.ini",
+      "sha256": "edd6f0ce2c83011d31a802c2fe531bd863c4fe4eb5e480d852f35341e279c229",
+      "why": "Give the temple a carrier and a holy oil store.",
+      "edits": [
+        "@ 710  copy 287",
+        "@ 710  insert: logicstock 15 5 1"
+      ]
+    },
+    {
+      "patch": "houses.ini",
+      "sha256": "293b9a96d69679beade166bdaf5b2aca65bb54ee6d70c00cca1175001eb5e4d4",
+      "why": "Brew potions with crockery where they took coins.",
+      "edits": [
+        "@ 691  word 2: 28"
+      ]
+    }
+  ]
+}

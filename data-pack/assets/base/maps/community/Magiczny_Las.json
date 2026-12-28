@@ -1,0 +1,14 @@
+{
+  "steps": [
+    {
+      "take": "CnModMaps/Magiczny_Las/**",
+      "from": "cnmod-1.3.2",
+      "to": "Magiczny_Las/"
+    },
+    {
+      "take": "maps/Magiczny_Las/opennorthland.json",
+      "from": "open-northland",
+      "to": "Magiczny_Las/"
+    }
+  ]
+}

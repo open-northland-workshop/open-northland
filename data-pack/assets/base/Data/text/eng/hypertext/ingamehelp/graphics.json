@@ -1,0 +1,9 @@
+{
+  "steps": [
+    {
+      "take": "data/text/pol/hypertext/ingamehelp/graphics/gfx_test.bmp",
+      "from": "wonder-pl",
+      "to": "graphics/"
+    }
+  ]
+}

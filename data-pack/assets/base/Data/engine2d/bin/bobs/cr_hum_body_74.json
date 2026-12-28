@@ -1,0 +1,11 @@
+{
+  "steps": [
+    {
+      "take": [
+        "data/engine2d/bin/bobs/cr_hum_body_74.bmd",
+        "data/engine2d/bin/bobs/cr_hum_body_74_s.bmd"
+      ],
+      "from": "northland-en"
+    }
+  ]
+}

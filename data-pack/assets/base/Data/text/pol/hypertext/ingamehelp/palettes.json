@@ -1,0 +1,9 @@
+{
+  "steps": [
+    {
+      "take": "data/text/pol/hypertext/ingamehelp/palettes/**",
+      "from": "wonder-pl",
+      "to": "palettes/"
+    }
+  ]
+}

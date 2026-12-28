@@ -1,0 +1,11 @@
+{
+  "steps": [
+    {
+      "take": [
+        "Data/engine2d/bin/bobs/nowe/f_druid.bmd",
+        "Data/engine2d/bin/bobs/nowe/f_druid_s.bmd"
+      ],
+      "from": "cnmod-1.3.2"
+    }
+  ]
+}

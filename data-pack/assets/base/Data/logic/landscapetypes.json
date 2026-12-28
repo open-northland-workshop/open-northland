@@ -1,0 +1,56 @@
+{
+  "steps": [
+    {
+      "take": "Data/logic/landscapetypes.ini",
+      "from": "cnmod-1.3.2"
+    },
+    {
+      "patch": "landscapetypes.ini",
+      "sha256": "2dfebd17bfe8c925c2ea450666ba3ac53a19a1b9f12258db78bde6607eb5b5d8",
+      "why": "Add the stone wall kit and take the wall building off the construction list.",
+      "edits": [
+        "@ 705  copy 2",
+        "@ 705  insert: type 88",
+        "@ 705  insert: name \"stone wall\"",
+        "@ 705  copy 11",
+        "@ 705  copy 665",
+        "@ 705  insert: maximumValency 150",
+        "@ 705  copy 667",
+        "@ 705  copy 22",
+        "    words 2-3: 9 88",
+        "@ 705  copy 22",
+        "    words 2-3: 10 88",
+        "    char 18: -",
+        "@ 705  insert: debugcolor 120 120 120",
+        "@ 705  copy 2",
+        "@ 705  insert: type 89",
+        "@ 705  copy 673",
+        "    char 7 insert: \"stone \"",
+        "@ 705  copy 11",
+        "@ 705  copy 665",
+        "@ 705  copy 6",
+        "@ 705  copy 667",
+        "@ 705  copy 22",
+        "    words 2-3: 9 89",
+        "@ 705  copy 22",
+        "    words 2-3: 10 89",
+        "    char 18: -",
+        "@ 705  insert: debugcolor 120 120 120",
+        "@ 705  copy 2",
+        "@ 705  insert: type 90",
+        "@ 705  copy 683",
+        "    char 7 insert: \"stone \"",
+        "@ 705  copy 11",
+        "@ 705  copy 665",
+        "@ 705  copy 6",
+        "@ 705  copy 667",
+        "@ 705  copy 22",
+        "    words 2-3: 9 90",
+        "@ 705  copy 22",
+        "    words 2-3: 10 90",
+        "    char 18: -",
+        "@ 705  insert: debugcolor 120 120 120"
+      ]
+    }
+  ]
+}

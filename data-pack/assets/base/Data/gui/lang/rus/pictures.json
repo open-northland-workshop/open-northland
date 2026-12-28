@@ -1,0 +1,9 @@
+{
+  "steps": [
+    {
+      "take": "data/gui/lang/pol/pictures/**",
+      "from": "wonder-pl",
+      "to": "pictures/"
+    }
+  ]
+}

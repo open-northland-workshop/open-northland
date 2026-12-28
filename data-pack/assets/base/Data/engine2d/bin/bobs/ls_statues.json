@@ -1,0 +1,11 @@
+{
+  "steps": [
+    {
+      "take": [
+        "data/engine2d/bin/bobs/ls_statues.bmd",
+        "data/engine2d/bin/bobs/ls_statues_s.bmd"
+      ],
+      "from": "wonder-pl"
+    }
+  ]
+}

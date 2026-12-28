@@ -1,0 +1,68 @@
+{
+  "steps": [
+    {
+      "take": [
+        "data/maps/campaign_01_01/text/pol/briefings/fonts/font10.fnt",
+        "data/maps/campaign_01_01/text/pol/briefings/fonts/font_10.fnt",
+        "data/maps/campaign_01_01/text/pol/briefings/fonts/fonthead16bld.fnt"
+      ],
+      "from": "asgard-pl",
+      "to": "multiplayer_002_militar/text/pol/briefings/fonts/"
+    },
+    {
+      "take": "data/maps/campaign_01_01/text/pol/briefings/palettes/**",
+      "from": "asgard-pl",
+      "to": "multiplayer_002_militar/text/pol/briefings/palettes/"
+    },
+    {
+      "take": "data/maps/multiplayer_002_militär/map.dat",
+      "from": "asgard-pl",
+      "to": "multiplayer_002_militar/"
+    },
+    {
+      "take": "data/maps/multiplayer_002_militär/minimap/minimap.pcx",
+      "from": "asgard-pl",
+      "to": "multiplayer_002_militar/minimap/"
+    },
+    {
+      "take": [
+        "data/maps/multiplayer_002_militär/text/pol/briefings/0000.hlt",
+        "data/maps/multiplayer_002_militär/text/pol/briefings/briefings.txt"
+      ],
+      "from": "asgard-pl",
+      "to": "multiplayer_002_militar/text/pol/briefings/"
+    },
+    {
+      "take": "data/gui/fonts/font12.fnt",
+      "from": "asgard-pl",
+      "to": "multiplayer_002_militar/text/pol/briefings/fonts/"
+    },
+    {
+      "run": "map-text",
+      "take": "data/maps/multiplayer_002_militär/map.cif",
+      "from": "asgard-pl",
+      "to": "multiplayer_002_militar/"
+    },
+    {
+      "run": "strings-text",
+      "take": "data/maps/multiplayer_002_militär/text/pol/strings.cif",
+      "from": "asgard-pl",
+      "to": "multiplayer_002_militar/text/pol/"
+    },
+    {
+      "take": "maps/multiplayer_002_militar/opennorthland.json",
+      "from": "open-northland",
+      "to": "multiplayer_002_militar/"
+    },
+    {
+      "patch": "multiplayer_002_militar/text/pol/strings.ini",
+      "sha256": "2aa8efd72726fc8fc326ae7bc21b973f497bbf46c245c8a67f888607886af5cd",
+      "why": "Name the map's mode instead of putting it before the map's name.",
+      "encoding": "cp1250",
+      "edits": [
+        "@ 2  chars 12-18 delete",
+        "@ 13  insert: stringn 90100 \"Walka\""
+      ]
+    }
+  ]
+}

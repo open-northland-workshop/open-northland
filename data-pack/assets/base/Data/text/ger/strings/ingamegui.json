@@ -1,0 +1,9 @@
+{
+  "steps": [
+    {
+      "take": "Data/text/ger/strings/ingamegui/**",
+      "from": "cnmod-1.3.2",
+      "to": "ingamegui/"
+    }
+  ]
+}

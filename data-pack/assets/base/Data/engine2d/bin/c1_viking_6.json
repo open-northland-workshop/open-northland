@@ -1,0 +1,21 @@
+{
+  "steps": [
+    {
+      "run": "cultures1-sprites",
+      "take": "data_v/**",
+      "from": "cultures-1",
+      "with": {
+        "name": "c1_viking_6",
+        "frames": [
+          "house_fountain_tent 0 haus2 -76 -104",
+          "house_rune_temple_house 0 haus_temple -114 -192",
+          "house_toolsmith_house 0 haus2 -97 -120",
+          "house_tower_house 0 haus2 -88 -194",
+          "missioncd 58 data_v/gg_system/palette.pcx -75 -102",
+          "house_web_mill_house 0 haus1 -106 -110",
+          "house_woodcutter_tent 0 haus_Zelt -83 -74"
+        ]
+      }
+    }
+  ]
+}

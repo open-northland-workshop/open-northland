@@ -1,0 +1,26 @@
+{
+  "steps": [
+    {
+      "take": "data/maps/weinachten_2002/text/**",
+      "from": "northland-pl",
+      "to": "weinachten_2002/text/",
+      "except": [
+        "pol/strings.cif"
+      ]
+    },
+    {
+      "run": "strings-text",
+      "take": "data/maps/weinachten_2002/text/pol/strings.cif",
+      "from": "northland-pl",
+      "to": "weinachten_2002/text/pol/"
+    },
+    {
+      "patch": "weinachten_2002/text/pol/strings.ini",
+      "sha256": "b184c11a576bd24df344e4bab8a0bc1548a0379c4baeaebdd19ec0b8ac6e959b",
+      "encoding": "cp1250",
+      "edits": [
+        "@ 28  chars 13-14 delete"
+      ]
+    }
+  ]
+}

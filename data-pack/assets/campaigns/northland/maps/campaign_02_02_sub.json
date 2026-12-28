@@ -1,0 +1,219 @@
+{
+  "steps": [
+    {
+      "take": "data/maps/campaign_02_02-sub/text/eng/strings.cif",
+      "from": "northland-en",
+      "to": "campaign_02_02_sub/locales/eng/text/eng/"
+    },
+    {
+      "take": [
+        "data/maps/campaign_02_02-sub/text/eng/briefings/0000.hlt",
+        "data/maps/campaign_02_02-sub/text/eng/briefings/0001.hlt",
+        "data/maps/campaign_02_02-sub/text/eng/briefings/0002.hlt",
+        "data/maps/campaign_02_02-sub/text/eng/briefings/0003.hlt",
+        "data/maps/campaign_02_02-sub/text/eng/briefings/0004.hlt",
+        "data/maps/campaign_02_02-sub/text/eng/briefings/0005.hlt",
+        "data/maps/campaign_02_02-sub/text/eng/briefings/0006.hlt",
+        "data/maps/campaign_02_02-sub/text/eng/briefings/0007.hlt",
+        "data/maps/campaign_02_02-sub/text/eng/briefings/0008.hlt",
+        "data/maps/campaign_02_02-sub/text/eng/briefings/0009.hlt",
+        "data/maps/campaign_02_02-sub/text/eng/briefings/0010.hlt",
+        "data/maps/campaign_02_02-sub/text/eng/briefings/0011.hlt",
+        "data/maps/campaign_02_02-sub/text/eng/briefings/0012.hlt",
+        "data/maps/campaign_02_02-sub/text/eng/briefings/0013.hlt",
+        "data/maps/campaign_02_02-sub/text/eng/briefings/0014.hlt",
+        "data/maps/campaign_02_02-sub/text/eng/briefings/0015.hlt",
+        "data/maps/campaign_02_02-sub/text/eng/briefings/0016.hlt",
+        "data/maps/campaign_02_02-sub/text/eng/briefings/0017.hlt",
+        "data/maps/campaign_02_02-sub/text/eng/briefings/0018.hlt",
+        "data/maps/campaign_02_02-sub/text/eng/briefings/0019.hlt",
+        "data/maps/campaign_02_02-sub/text/eng/briefings/0050.hlt",
+        "data/maps/campaign_02_02-sub/text/eng/briefings/briefings.txt"
+      ],
+      "from": "northland-en",
+      "to": "campaign_02_02_sub/locales/eng/text/eng/briefings/"
+    },
+    {
+      "take": [
+        "data/maps/campaign_02_02-sub/text/eng/briefings/graphics/2-2-00.pcx",
+        "data/maps/campaign_02_02-sub/text/eng/briefings/graphics/2-2-01.pcx",
+        "data/maps/campaign_02_02-sub/text/eng/briefings/graphics/2-2-02.pcx",
+        "data/maps/campaign_02_02-sub/text/eng/briefings/graphics/2-2-03.pcx",
+        "data/maps/campaign_02_02-sub/text/eng/briefings/graphics/2-2-04.pcx"
+      ],
+      "from": "northland-en",
+      "to": "campaign_02_02_sub/locales/eng/text/eng/briefings/graphics/"
+    },
+    {
+      "take": [
+        "data/maps/campaign_02_02-sub/text/eng/briefings/0000.hlt",
+        "data/maps/campaign_02_02-sub/text/eng/briefings/0001.hlt",
+        "data/maps/campaign_02_02-sub/text/eng/briefings/0002.hlt",
+        "data/maps/campaign_02_02-sub/text/eng/briefings/0003.hlt",
+        "data/maps/campaign_02_02-sub/text/eng/briefings/0004.hlt",
+        "data/maps/campaign_02_02-sub/text/eng/briefings/0005.hlt",
+        "data/maps/campaign_02_02-sub/text/eng/briefings/0006.hlt",
+        "data/maps/campaign_02_02-sub/text/eng/briefings/0007.hlt",
+        "data/maps/campaign_02_02-sub/text/eng/briefings/0008.hlt",
+        "data/maps/campaign_02_02-sub/text/eng/briefings/0009.hlt",
+        "data/maps/campaign_02_02-sub/text/eng/briefings/0010.hlt",
+        "data/maps/campaign_02_02-sub/text/eng/briefings/0011.hlt",
+        "data/maps/campaign_02_02-sub/text/eng/briefings/0012.hlt",
+        "data/maps/campaign_02_02-sub/text/eng/briefings/0013.hlt",
+        "data/maps/campaign_02_02-sub/text/eng/briefings/0014.hlt",
+        "data/maps/campaign_02_02-sub/text/eng/briefings/0015.hlt",
+        "data/maps/campaign_02_02-sub/text/eng/briefings/0016.hlt",
+        "data/maps/campaign_02_02-sub/text/eng/briefings/0017.hlt",
+        "data/maps/campaign_02_02-sub/text/eng/briefings/0018.hlt",
+        "data/maps/campaign_02_02-sub/text/eng/briefings/0019.hlt",
+        "data/maps/campaign_02_02-sub/text/eng/briefings/0050.hlt"
+      ],
+      "from": "northland-en",
+      "to": "campaign_02_02_sub/locales/ita/text/ita/briefings/"
+    },
+    {
+      "take": [
+        "data/maps/campaign_02_02-sub/text/eng/briefings/graphics/2-2-00.pcx",
+        "data/maps/campaign_02_02-sub/text/eng/briefings/graphics/2-2-01.pcx",
+        "data/maps/campaign_02_02-sub/text/eng/briefings/graphics/2-2-02.pcx",
+        "data/maps/campaign_02_02-sub/text/eng/briefings/graphics/2-2-03.pcx",
+        "data/maps/campaign_02_02-sub/text/eng/briefings/graphics/2-2-04.pcx"
+      ],
+      "from": "northland-en",
+      "to": "campaign_02_02_sub/locales/ita/text/ita/briefings/graphics/"
+    },
+    {
+      "take": [
+        "data/maps/campaign_02_02-sub/text/eng/briefings/0000.hlt",
+        "data/maps/campaign_02_02-sub/text/eng/briefings/0001.hlt",
+        "data/maps/campaign_02_02-sub/text/eng/briefings/0002.hlt",
+        "data/maps/campaign_02_02-sub/text/eng/briefings/0003.hlt",
+        "data/maps/campaign_02_02-sub/text/eng/briefings/0004.hlt",
+        "data/maps/campaign_02_02-sub/text/eng/briefings/0005.hlt",
+        "data/maps/campaign_02_02-sub/text/eng/briefings/0006.hlt",
+        "data/maps/campaign_02_02-sub/text/eng/briefings/0007.hlt",
+        "data/maps/campaign_02_02-sub/text/eng/briefings/0008.hlt",
+        "data/maps/campaign_02_02-sub/text/eng/briefings/0009.hlt",
+        "data/maps/campaign_02_02-sub/text/eng/briefings/0010.hlt",
+        "data/maps/campaign_02_02-sub/text/eng/briefings/0011.hlt",
+        "data/maps/campaign_02_02-sub/text/eng/briefings/0012.hlt",
+        "data/maps/campaign_02_02-sub/text/eng/briefings/0013.hlt",
+        "data/maps/campaign_02_02-sub/text/eng/briefings/0014.hlt",
+        "data/maps/campaign_02_02-sub/text/eng/briefings/0015.hlt",
+        "data/maps/campaign_02_02-sub/text/eng/briefings/0016.hlt",
+        "data/maps/campaign_02_02-sub/text/eng/briefings/0017.hlt",
+        "data/maps/campaign_02_02-sub/text/eng/briefings/0018.hlt",
+        "data/maps/campaign_02_02-sub/text/eng/briefings/0019.hlt",
+        "data/maps/campaign_02_02-sub/text/eng/briefings/0050.hlt"
+      ],
+      "from": "northland-en",
+      "to": "campaign_02_02_sub/locales/rus/text/rus/briefings/"
+    },
+    {
+      "take": [
+        "data/maps/campaign_02_02-sub/text/eng/briefings/graphics/2-2-00.pcx",
+        "data/maps/campaign_02_02-sub/text/eng/briefings/graphics/2-2-01.pcx",
+        "data/maps/campaign_02_02-sub/text/eng/briefings/graphics/2-2-02.pcx",
+        "data/maps/campaign_02_02-sub/text/eng/briefings/graphics/2-2-03.pcx",
+        "data/maps/campaign_02_02-sub/text/eng/briefings/graphics/2-2-04.pcx"
+      ],
+      "from": "northland-en",
+      "to": "campaign_02_02_sub/locales/rus/text/rus/briefings/graphics/"
+    },
+    {
+      "take": [
+        "data/maps/campaign_02_01/text/eng/briefings/0020.hlt",
+        "data/maps/campaign_02_01/text/eng/briefings/0100.hlt",
+        "data/maps/campaign_02_01/text/eng/briefings/0200.hlt",
+        "data/maps/campaign_02_01/text/eng/briefings/0300.hlt",
+        "data/maps/campaign_02_01/text/eng/briefings/0500.hlt"
+      ],
+      "from": "northland-en",
+      "to": "campaign_02_02_sub/locales/eng/text/eng/briefings/"
+    },
+    {
+      "take": "data/maps/campaign_02_01/text/eng/briefings/fonts/**",
+      "from": "northland-en",
+      "to": "campaign_02_02_sub/locales/eng/text/eng/briefings/fonts/"
+    },
+    {
+      "take": [
+        "data/maps/campaign_02_01/text/eng/briefings/graphics/hero_dead_f.pcx",
+        "data/maps/campaign_02_01/text/eng/briefings/graphics/people_dead_f.pcx"
+      ],
+      "from": "northland-en",
+      "to": "campaign_02_02_sub/locales/eng/text/eng/briefings/graphics/"
+    },
+    {
+      "take": "data/maps/campaign_02_01/text/eng/briefings/palettes/**",
+      "from": "northland-en",
+      "to": "campaign_02_02_sub/locales/eng/text/eng/briefings/palettes/"
+    },
+    {
+      "take": [
+        "data/maps/campaign_02_01/text/eng/briefings/0020.hlt",
+        "data/maps/campaign_02_01/text/eng/briefings/0100.hlt",
+        "data/maps/campaign_02_01/text/eng/briefings/0200.hlt",
+        "data/maps/campaign_02_01/text/eng/briefings/0300.hlt",
+        "data/maps/campaign_02_01/text/eng/briefings/0500.hlt"
+      ],
+      "from": "northland-en",
+      "to": "campaign_02_02_sub/locales/ita/text/ita/briefings/"
+    },
+    {
+      "take": "data/maps/campaign_02_01/text/eng/briefings/fonts/**",
+      "from": "northland-en",
+      "to": "campaign_02_02_sub/locales/ita/text/ita/briefings/fonts/"
+    },
+    {
+      "take": [
+        "data/maps/campaign_02_01/text/eng/briefings/graphics/hero_dead_f.pcx",
+        "data/maps/campaign_02_01/text/eng/briefings/graphics/people_dead_f.pcx"
+      ],
+      "from": "northland-en",
+      "to": "campaign_02_02_sub/locales/ita/text/ita/briefings/graphics/"
+    },
+    {
+      "take": "data/maps/campaign_02_01/text/eng/briefings/palettes/**",
+      "from": "northland-en",
+      "to": "campaign_02_02_sub/locales/ita/text/ita/briefings/palettes/"
+    },
+    {
+      "take": [
+        "data/maps/campaign_02_01/text/eng/briefings/0020.hlt",
+        "data/maps/campaign_02_01/text/eng/briefings/0100.hlt",
+        "data/maps/campaign_02_01/text/eng/briefings/0200.hlt",
+        "data/maps/campaign_02_01/text/eng/briefings/0300.hlt",
+        "data/maps/campaign_02_01/text/eng/briefings/0500.hlt"
+      ],
+      "from": "northland-en",
+      "to": "campaign_02_02_sub/locales/rus/text/rus/briefings/"
+    },
+    {
+      "take": "data/maps/campaign_02_01/text/eng/briefings/fonts/**",
+      "from": "northland-en",
+      "to": "campaign_02_02_sub/locales/rus/text/rus/briefings/fonts/"
+    },
+    {
+      "take": [
+        "data/maps/campaign_02_01/text/eng/briefings/graphics/hero_dead_f.pcx",
+        "data/maps/campaign_02_01/text/eng/briefings/graphics/people_dead_f.pcx"
+      ],
+      "from": "northland-en",
+      "to": "campaign_02_02_sub/locales/rus/text/rus/briefings/graphics/"
+    },
+    {
+      "take": "data/maps/campaign_02_01/text/eng/briefings/palettes/**",
+      "from": "northland-en",
+      "to": "campaign_02_02_sub/locales/rus/text/rus/briefings/palettes/"
+    },
+    {
+      "take": [
+        "data/maps/campaign_02_02-sub/map.cif",
+        "data/maps/campaign_02_02-sub/map.dat"
+      ],
+      "from": "northland-en",
+      "to": "campaign_02_02_sub/world/"
+    }
+  ]
+}

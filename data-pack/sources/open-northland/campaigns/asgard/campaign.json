@@ -1,0 +1,192 @@
+{
+  "version": 2,
+  "id": "asgard",
+  "campaignId": 1,
+  "order": 1,
+  "title": {
+    "pol": "Bramy Asgardu",
+    "eng": "The Gates of Asgard",
+    "ger": "Die Tore Asgards",
+    "rus": "Врата Асгарда"
+  },
+  "languages": [
+    "pol",
+    "eng",
+    "ger",
+    "rus"
+  ],
+  "background": "presentation/map.png",
+  "logo": {
+    "pol": "presentation/logo-pol.png",
+    "eng": "presentation/logo-eng.png",
+    "ger": "presentation/logo-ger.png"
+  },
+  "stages": [
+    {
+      "missionId": 10,
+      "x": 0.21564885496183206,
+      "y": 0.3387096774193548
+    },
+    {
+      "missionId": 20,
+      "x": 0.37213740458015265,
+      "y": 0.48028673835125446,
+      "route": {
+        "file": "presentation/route-02.png",
+        "x": 0.21564885496183206,
+        "y": 0.32974910394265233,
+        "width": 0.16221374045801526,
+        "height": 0.15412186379928317
+      }
+    },
+    {
+      "missionId": 30,
+      "x": 0.3015267175572519,
+      "y": 0.46953405017921146,
+      "route": {
+        "file": "presentation/route-03.png",
+        "x": 0.2919847328244275,
+        "y": 0.46774193548387094,
+        "width": 0.08587786259541985,
+        "height": 0.03225806451612903
+      }
+    },
+    {
+      "missionId": 40,
+      "x": 0.4599236641221374,
+      "y": 0.6236559139784946,
+      "route": {
+        "file": "presentation/route-04.png",
+        "x": 0.1946564885496183,
+        "y": 0.46774193548387094,
+        "width": 0.27099236641221375,
+        "height": 0.20967741935483872
+      }
+    },
+    {
+      "missionId": 50,
+      "x": 0.5763358778625954,
+      "y": 0.5985663082437276,
+      "route": {
+        "file": "presentation/route-05.png",
+        "x": 0.4541984732824427,
+        "y": 0.6039426523297491,
+        "width": 0.13358778625954199,
+        "height": 0.06093189964157706
+      }
+    },
+    {
+      "missionId": 60,
+      "x": 0.6183206106870229,
+      "y": 0.6702508960573477,
+      "route": {
+        "file": "presentation/route-06.png",
+        "x": 0.5744274809160306,
+        "y": 0.6039426523297491,
+        "width": 0.026717557251908396,
+        "height": 0.07168458781362007
+      }
+    },
+    {
+      "missionId": 70,
+      "x": 0.6106870229007634,
+      "y": 0.6218637992831542,
+      "route": {
+        "file": "presentation/route-07.png",
+        "x": 0.6068702290076335,
+        "y": 0.6200716845878136,
+        "width": 0.01717557251908397,
+        "height": 0.053763440860215055
+      }
+    },
+    {
+      "missionId": 80,
+      "x": 0.6736641221374046,
+      "y": 0.7401433691756273,
+      "route": {
+        "file": "presentation/route-08.png",
+        "x": 0.6145038167938931,
+        "y": 0.6200716845878136,
+        "width": 0.0648854961832061,
+        "height": 0.12007168458781362
+      }
+    },
+    {
+      "missionId": 100,
+      "x": 0.75,
+      "y": 0.6774193548387096,
+      "route": {
+        "file": "presentation/route-09.png",
+        "x": 0.6679389312977099,
+        "y": 0.6720430107526881,
+        "width": 0.08396946564885496,
+        "height": 0.07168458781362007
+      }
+    },
+    {
+      "missionId": 110,
+      "x": 0.49809160305343514,
+      "y": 0.7132616487455197,
+      "route": {
+        "file": "presentation/route-10.png",
+        "x": 0.5019083969465649,
+        "y": 0.6720430107526881,
+        "width": 0.25,
+        "height": 0.06272401433691756
+      }
+    }
+  ],
+  "movies": {
+    "pol": {
+      "intro": {
+        "video": "films/video/intro.webm",
+        "audio": "films/pol/intro.webm",
+        "width": 640,
+        "height": 480
+      },
+      "videos": [
+        {
+          "sequence": 0,
+          "video": "films/video/seq_0000.webm",
+          "audio": "films/pol/seq_0000.webm",
+          "width": 640,
+          "height": 480
+        }
+      ]
+    },
+    "eng": {
+      "intro": {
+        "video": "films/video/intro.webm",
+        "audio": "films/eng/intro.webm",
+        "width": 640,
+        "height": 480
+      },
+      "videos": [
+        {
+          "sequence": 0,
+          "video": "films/video/seq_0000.webm",
+          "audio": "films/eng/seq_0000.webm",
+          "width": 640,
+          "height": 480
+        }
+      ]
+    },
+    "ger": {
+      "intro": {
+        "video": "films/video/intro.webm",
+        "audio": "films/ger/intro.webm",
+        "width": 640,
+        "height": 480
+      },
+      "videos": [
+        {
+          "sequence": 0,
+          "video": "films/video/seq_0000.webm",
+          "audio": "films/ger/seq_0000.webm",
+          "width": 640,
+          "height": 480
+        }
+      ]
+    }
+  }
+}

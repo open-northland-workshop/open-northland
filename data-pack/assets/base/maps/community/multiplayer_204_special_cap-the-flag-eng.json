@@ -1,0 +1,40 @@
+{
+  "steps": [
+    {
+      "take": "data/maps/multiplayer_204_special_cap-the-flag/text/pol/**",
+      "from": "wonder-pl",
+      "to": "multiplayer_204_special_cap-the-flag/text/eng/",
+      "except": [
+        "briefings/fonts/font10.fnt",
+        "briefings/fonts/font12.fnt",
+        "briefings/fonts/fonthead16bld.fnt",
+        "strings.cif",
+        "briefings/briefings.txt"
+      ]
+    },
+    {
+      "take": "data/maps/campaign_02_01/text/eng/briefings/fonts/**",
+      "from": "northland-en",
+      "to": "multiplayer_204_special_cap-the-flag/text/eng/briefings/fonts/"
+    },
+    {
+      "take": "data/maps/multiplayer_204_special_cap-the-flag/text/eng/briefings/briefings.txt",
+      "from": "wonder-en",
+      "to": "multiplayer_204_special_cap-the-flag/text/eng/briefings/"
+    },
+    {
+      "run": "strings-text",
+      "take": "data/maps/multiplayer_204_special_cap-the-flag/text/eng/strings.cif",
+      "from": "wonder-en",
+      "to": "multiplayer_204_special_cap-the-flag/text/eng/"
+    },
+    {
+      "patch": "multiplayer_204_special_cap-the-flag/text/eng/strings.ini",
+      "sha256": "5667c78999a55016a0d71dc026caf4dbd74bdd16607e72f329dfb9ae1ea38146",
+      "why": "Take the prefix off the map's name.",
+      "edits": [
+        "@ 2  chars 12-24 delete"
+      ]
+    }
+  ]
+}

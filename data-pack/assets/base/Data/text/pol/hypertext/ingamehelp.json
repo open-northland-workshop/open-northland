@@ -1,0 +1,12 @@
+{
+  "steps": [
+    {
+      "take": [
+        "data/text/pol/hypertext/ingamehelp/index.hlt",
+        "data/text/pol/hypertext/ingamehelp/keys.txt"
+      ],
+      "from": "wonder-pl",
+      "to": "ingamehelp/"
+    }
+  ]
+}

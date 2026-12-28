@@ -1,0 +1,658 @@
+@ 26138  copy 1
+@ 26138  insert: "\t\tEditName \"stone_wall_h\""
+@ 26138  insert: "\t\tEditGroups \"misc_stone_walls\""
+@ 26138  insert: "\t\tLogicType 88"
+@ 26138  insert: "\t\tLogicMaximumValency 150"
+@ 26138  copy 2726
+@ 26138  copy 7
+@ 26138  copy 6754
+@ 26138  copy 6755
+@ 26138  copy 6756
+@ 26138  copy 6757
+@ 26138  copy 6788
+@ 26138  copy 6789
+@ 26138  copy 6760
+@ 26138  copy 6761
+@ 26138  copy 6762
+@ 26138  copy 6763
+@ 26138  copy 6764
+@ 26138  copy 6795
+@ 26138  copy 6766
+@ 26138  copy 6797
+@ 26138  copy 6760
+    word 1: LogicWorkArea
+@ 26138  copy 10189
+    word 1: LogicWorkArea
+@ 26138  copy 16116
+@ 26138  copy 9777
+    word 1: LogicWorkArea
+@ 26138  copy 12476
+@ 26138  copy 2863
+    char 17 insert: 1 -
+    chars 18-19 delete
+@ 26138  copy 2885
+    char 21 insert: -
+    word 5: 3
+@ 26138  copy 16152
+    word 5: 2
+@ 26138  copy 17887
+    word 1: LogicWorkArea
+@ 26138  copy 6818
+    word 1: LogicWorkArea
+@ 26138  copy 2863
+    char 17 insert: "1 "
+    chars 19-21 delete
+@ 26138  copy 2886
+    word 5: 3
+@ 26138  copy 2866
+    char 17 insert: "1 "
+    char 19 delete
+    chars 21-22 delete
+@ 26138  copy 6797
+    word 1: LogicWorkArea
+@ 26138  copy 6768
+@ 26138  copy 6769
+@ 26138  insert: "\t\tGfxFrames 150 1"
+@ 26138  copy 6598
+@ 26138  copy 11
+@ 26138  copy 12
+@ 26138  copy 13
+@ 26138  copy 14
+@ 26138  copy 15
+@ 26138  copy 16
+@ 26138  insert: "\t\tGfxTransition 9 \"stone_wall_h\""
+@ 26138  insert: "\t\tGfxTransition 10 \"stone_wall_h\""
+@ 26138  copy 1
+@ 26138  insert: "\t\tEditName \"stone_wall_v\""
+@ 26138  insert: "\t\tEditGroups \"misc_stone_walls\""
+@ 26138  insert: "\t\tLogicType 88"
+@ 26138  insert: "\t\tLogicMaximumValency 150"
+@ 26138  copy 2726
+@ 26138  copy 7
+@ 26138  copy 6846
+@ 26138  copy 6815
+@ 26138  copy 6848
+@ 26138  copy 4322
+@ 26138  copy 6818
+@ 26138  copy 6851
+@ 26138  copy 6820
+@ 26138  copy 6853
+@ 26138  copy 6854
+@ 26138  copy 6823
+@ 26138  copy 6824
+@ 26138  copy 6857
+@ 26138  copy 6858
+@ 26138  copy 6859
+@ 26138  copy 6828
+@ 26138  copy 6829
+@ 26138  copy 6853
+    word 1: LogicWorkArea
+@ 26138  copy 2728
+    word 4: -3
+@ 26138  copy 6965
+    word 1: LogicWorkArea
+    char 24 delete
+@ 26138  copy 16118
+@ 26138  copy 9777
+    word 1: LogicWorkArea
+    char 24 delete
+@ 26138  copy 12477
+@ 26138  copy 2885
+    char 21 insert: -
+    word 5: 2
+@ 26138  copy 6935
+    word 1: LogicWorkArea
+@ 26138  copy 6568
+@ 26138  copy 2862
+    word 2: 1
+    char 22 delete
+@ 26138  copy 16194
+@ 26138  copy 9777
+    word 1: LogicWorkArea
+    char 27 delete
+@ 26138  copy 16125
+@ 26138  copy 6754
+    word 1: LogicWorkArea
+    char 27 delete
+@ 26138  copy 6971
+    word 1: LogicWorkArea
+@ 26138  copy 6829
+    word 1: LogicWorkArea
+@ 26138  copy 6768
+@ 26138  copy 6769
+@ 26138  insert: "\t\tGfxFrames 150 3"
+@ 26138  copy 6662
+@ 26138  copy 11
+@ 26138  copy 12
+@ 26138  copy 13
+@ 26138  copy 14
+@ 26138  copy 15
+@ 26138  copy 16
+@ 26138  insert: "\t\tGfxTransition 9 \"stone_wall_v\""
+@ 26138  insert: "\t\tGfxTransition 10 \"stone_wall_v\""
+@ 26138  copy 1
+@ 26138  insert: "\t\tEditName \"stone_wall_corner_01\""
+@ 26138  insert: "\t\tEditGroups \"misc_stone_walls\""
+@ 26138  insert: "\t\tLogicType 88"
+@ 26138  insert: "\t\tLogicMaximumValency 150"
+@ 26138  copy 2726
+@ 26138  copy 7
+@ 26138  copy 6878
+@ 26138  copy 6879
+@ 26138  copy 6880
+@ 26138  copy 6881
+@ 26138  copy 6882
+@ 26138  copy 6883
+@ 26138  copy 6884
+@ 26138  copy 6763
+@ 26138  copy 4513
+@ 26138  copy 6826
+@ 26138  copy 6888
+@ 26138  copy 4485
+    word 1: LogicWorkArea
+    char 25 delete
+@ 26138  copy 6762
+    word 1: LogicWorkArea
+@ 26138  copy 9777
+    word 1: LogicWorkArea
+    char 24 delete
+@ 26138  copy 2863
+    char 17 insert: 1 -
+    chars 18-19 delete
+@ 26138  copy 12477
+@ 26138  copy 2862
+    word 2: 1
+    char 19 delete
+@ 26138  copy 16152
+@ 26138  copy 6935
+    word 1: LogicWorkArea
+    char 24 delete
+@ 26138  copy 6879
+    word 1: LogicWorkArea
+    char 27 delete
+@ 26138  copy 2885
+@ 26138  copy 12346
+@ 26138  copy 6768
+@ 26138  copy 6769
+@ 26138  insert: "\t\tGfxFrames 150 4"
+@ 26138  copy 6678
+@ 26138  copy 11
+@ 26138  copy 12
+@ 26138  copy 13
+@ 26138  copy 14
+@ 26138  copy 15
+@ 26138  copy 16
+@ 26138  insert: "\t\tGfxTransition 9 \"stone_wall_corner_01\""
+@ 26138  insert: "\t\tGfxTransition 10 \"stone_wall_corner_01\""
+@ 26138  copy 1
+@ 26138  insert: "\t\tEditName \"stone_wall_corner_02\""
+@ 26138  insert: "\t\tEditGroups \"misc_stone_walls\""
+@ 26138  insert: "\t\tLogicType 88"
+@ 26138  insert: "\t\tLogicMaximumValency 150"
+@ 26138  copy 2726
+@ 26138  copy 7
+@ 26138  copy 6905
+@ 26138  copy 4591
+@ 26138  copy 4484
+@ 26138  copy 6908
+@ 26138  copy 6909
+@ 26138  copy 6910
+@ 26138  copy 6911
+@ 26138  copy 4594
+@ 26138  copy 4488
+@ 26138  copy 6914
+@ 26138  copy 6915
+@ 26138  copy 6916
+@ 26138  copy 6910
+    word 1: LogicWorkArea
+@ 26138  copy 2826
+    words 1-2: LogicWorkArea 1
+    char 28 insert: "2 "
+    chars 29-30 delete
+@ 26138  copy 16188
+@ 26138  copy 16119
+@ 26138  copy 12478
+@ 26138  copy 12342
+@ 26138  copy 12480
+@ 26138  copy 12344
+@ 26138  copy 12344
+    char 19 delete
+@ 26138  copy 2822
+    words 1-2: LogicWorkArea 1
+    word 4: 2
+@ 26138  copy 6789
+    word 1: LogicWorkArea
+@ 26138  copy 2728
+    words 4-5: 3 3
+@ 26138  copy 6768
+@ 26138  copy 6769
+@ 26138  insert: "\t\tGfxFrames 150 5"
+@ 26138  copy 3025
+@ 26138  copy 11
+@ 26138  copy 12
+@ 26138  copy 13
+@ 26138  copy 14
+@ 26138  copy 15
+@ 26138  copy 16
+@ 26138  insert: "\t\tGfxTransition 9 \"stone_wall_corner_02\""
+@ 26138  insert: "\t\tGfxTransition 10 \"stone_wall_corner_02\""
+@ 26138  copy 1
+@ 26138  insert: "\t\tEditName \"stone_wall_corner_03\""
+@ 26138  insert: "\t\tEditGroups \"misc_stone_walls\""
+@ 26138  insert: "\t\tLogicType 88"
+@ 26138  insert: "\t\tLogicMaximumValency 150"
+@ 26138  copy 2726
+@ 26138  copy 7
+@ 26138  copy 6933
+@ 26138  copy 6934
+@ 26138  copy 6935
+@ 26138  copy 6936
+@ 26138  copy 6937
+@ 26138  copy 6938
+@ 26138  copy 6939
+@ 26138  copy 6940
+@ 26138  copy 6941
+@ 26138  copy 6942
+@ 26138  copy 6764
+@ 26138  copy 6944
+@ 26138  copy 6945
+@ 26138  copy 6946
+@ 26138  copy 6947
+@ 26138  copy 6948
+@ 26138  copy 6940
+    word 1: LogicWorkArea
+@ 26138  copy 2826
+    words 1-2: LogicWorkArea 1
+    char 28 insert: "2 "
+    chars 29-30 delete
+@ 26138  copy 9777
+    word 1: LogicWorkArea
+    char 24 delete
+@ 26138  copy 6879
+    word 1: LogicWorkArea
+@ 26138  copy 7230
+    word 1: LogicWorkArea
+    char 24 delete
+@ 26138  copy 16152
+@ 26138  copy 2883
+@ 26138  copy 17887
+    word 1: LogicWorkArea
+@ 26138  copy 2863
+    chars 17-18 delete
+    char 22 insert: "4 "
+@ 26138  copy 2884
+@ 26138  copy 2885
+@ 26138  copy 2862
+    word 2: 1
+    char 19 delete
+    char 22 delete
+@ 26138  copy 9777
+    word 1: LogicWorkArea
+    char 27 delete
+@ 26138  copy 2826
+    word 1: LogicWorkArea
+    chars 22-24 delete
+    char 31 insert: " 1"
+@ 26138  copy 6755
+    word 1: LogicWorkArea
+    char 24 delete
+    char 27 delete
+@ 26138  copy 6948
+    word 1: LogicWorkArea
+@ 26138  copy 6768
+@ 26138  copy 6769
+@ 26138  insert: "\t\tGfxFrames 150 6"
+@ 26138  copy 6951
+@ 26138  copy 11
+@ 26138  copy 12
+@ 26138  copy 13
+@ 26138  copy 14
+@ 26138  copy 15
+@ 26138  copy 16
+@ 26138  insert: "\t\tGfxTransition 9 \"stone_wall_corner_03\""
+@ 26138  insert: "\t\tGfxTransition 10 \"stone_wall_corner_03\""
+@ 26138  copy 1
+@ 26138  insert: "\t\tEditName \"stone_wall_corner_04\""
+@ 26138  insert: "\t\tEditGroups \"misc_stone_walls\""
+@ 26138  insert: "\t\tLogicType 88"
+@ 26138  insert: "\t\tLogicMaximumValency 150"
+@ 26138  copy 2726
+@ 26138  copy 7
+@ 26138  copy 6965
+@ 26138  copy 4506
+@ 26138  copy 4483
+@ 26138  copy 6968
+@ 26138  copy 2831
+@ 26138  copy 6970
+@ 26138  copy 6971
+@ 26138  copy 6972
+@ 26138  copy 6973
+@ 26138  copy 4486
+@ 26138  copy 4487
+@ 26138  copy 4488
+@ 26138  copy 2852
+@ 26138  copy 6888
+@ 26138  copy 6979
+@ 26138  copy 6980
+@ 26138  copy 6972
+    word 1: LogicWorkArea
+@ 26138  copy 6754
+    word 1: LogicWorkArea
+@ 26138  copy 6910
+    word 1: LogicWorkArea
+@ 26138  copy 16117
+@ 26138  copy 16188
+@ 26138  copy 2862
+    word 2: 1
+@ 26138  copy 12344
+    char 19 delete
+    char 22 insert: -
+@ 26138  copy 4508
+    word 1: LogicWorkArea
+@ 26138  copy 12480
+@ 26138  copy 2884
+@ 26138  copy 2885
+@ 26138  copy 2826
+    word 1: LogicWorkArea
+    chars 22-24 delete
+    char 31 insert: " 1"
+@ 26138  copy 2822
+    word 1: LogicWorkArea
+    chars 22-24 delete
+    char 30 insert: " 1"
+@ 26138  copy 6820
+    word 1: LogicWorkArea
+@ 26138  copy 2728
+    word 4: 3
+@ 26138  copy 6980
+    word 1: LogicWorkArea
+@ 26138  copy 6768
+@ 26138  copy 6769
+@ 26138  insert: "\t\tGfxFrames 150 7"
+@ 26138  copy 6983
+@ 26138  copy 11
+@ 26138  copy 12
+@ 26138  copy 13
+@ 26138  copy 14
+@ 26138  copy 15
+@ 26138  copy 16
+@ 26138  insert: "\t\tGfxTransition 9 \"stone_wall_corner_04\""
+@ 26138  insert: "\t\tGfxTransition 10 \"stone_wall_corner_04\""
+@ 26138  copy 1
+@ 26138  insert: "\t\tEditName \"stone_gate_h\""
+@ 26138  insert: "\t\tEditGroups \"misc_stone_walls\""
+@ 26138  insert: "\t\tLogicType 89"
+@ 26138  copy 15951
+@ 26138  copy 2726
+@ 26138  copy 7
+@ 26138  copy 6754
+@ 26138  copy 6755
+@ 26138  copy 6756
+@ 26138  copy 6757
+@ 26138  copy 6788
+@ 26138  copy 6789
+@ 26138  copy 6760
+@ 26138  copy 6761
+@ 26138  copy 6762
+@ 26138  copy 6763
+@ 26138  copy 6764
+@ 26138  copy 6795
+@ 26138  copy 6766
+@ 26138  copy 6797
+@ 26138  copy 6760
+    word 1: LogicWorkArea
+@ 26138  copy 10189
+    word 1: LogicWorkArea
+@ 26138  copy 16116
+@ 26138  copy 9777
+    word 1: LogicWorkArea
+@ 26138  copy 12476
+@ 26138  copy 2863
+    char 17 insert: 1 -
+    chars 18-19 delete
+@ 26138  copy 2885
+    char 21 insert: -
+    word 5: 3
+@ 26138  copy 16152
+    word 5: 2
+@ 26138  copy 17887
+    word 1: LogicWorkArea
+@ 26138  copy 6818
+    word 1: LogicWorkArea
+@ 26138  copy 2863
+    char 17 insert: "1 "
+    chars 19-21 delete
+@ 26138  copy 2886
+    word 5: 3
+@ 26138  copy 2866
+    char 17 insert: "1 "
+    char 19 delete
+    chars 21-22 delete
+@ 26138  copy 6797
+    word 1: LogicWorkArea
+@ 26138  copy 8
+    word 6: ls_stone_gate
+    word 12: ls_stone_gate_s
+@ 26138  copy 6769
+@ 26138  insert: "\t\tGfxFrames 100 0"
+@ 26138  copy 2781
+@ 26138  copy 11
+@ 26138  copy 12
+@ 26138  copy 13
+@ 26138  copy 14
+@ 26138  copy 15
+@ 26138  copy 16
+@ 26138  insert: "\t\tGfxTransition 9 \"stone_gate_h\""
+@ 26138  insert: "\t\tGfxTransition 10 \"stone_gate_h\""
+@ 26138  copy 1
+@ 26138  insert: "\t\tEditName \"stone_gate_h_open\""
+@ 26138  insert: "\t\tEditGroups \"misc_stone_walls\""
+@ 26138  insert: "\t\tLogicType 90"
+@ 26138  copy 15951
+@ 26138  copy 2726
+@ 26138  copy 7
+@ 26138  copy 6754
+@ 26138  copy 15689
+@ 26138  copy 7201
+@ 26138  copy 9781
+    char 24 delete
+    word 5: 1
+@ 26138  copy 6818
+    char 24 delete
+@ 26138  copy 6789
+@ 26138  copy 6760
+@ 26138  copy 6761
+@ 26138  copy 6762
+@ 26138  copy 6763
+@ 26138  copy 6764
+@ 26138  copy 6795
+@ 26138  copy 6766
+@ 26138  copy 6797
+@ 26138  copy 6760
+    word 1: LogicWorkArea
+@ 26138  copy 10189
+    word 1: LogicWorkArea
+@ 26138  copy 6965
+    word 1: LogicWorkArea
+@ 26138  copy 9777
+    word 1: LogicWorkArea
+@ 26138  copy 2826
+    words 1-2: LogicWorkArea 1
+    char 28 insert: "2 "
+    chars 29-30 delete
+@ 26138  copy 2863
+    char 17 insert: 1 -
+    chars 18-19 delete
+@ 26138  copy 16119
+@ 26138  copy 7230
+    word 1: LogicWorkArea
+    char 24 delete
+@ 26138  copy 16152
+    word 5: 2
+@ 26138  copy 12480
+@ 26138  copy 17887
+    word 1: LogicWorkArea
+@ 26138  copy 2885
+@ 26138  copy 2863
+    char 17 insert: "1 "
+    chars 19-21 delete
+@ 26138  copy 16126
+@ 26138  copy 2866
+    char 17 insert: "1 "
+    char 19 delete
+    chars 21-22 delete
+@ 26138  copy 6797
+    word 1: LogicWorkArea
+@ 26138  copy 8
+    word 6: ls_stone_gate
+    word 12: ls_stone_gate_s
+@ 26138  copy 6769
+@ 26138  insert: "\t\tGfxFrames 100 1"
+@ 26138  copy 6598
+@ 26138  copy 11
+@ 26138  copy 12
+@ 26138  copy 13
+@ 26138  copy 14
+@ 26138  copy 15
+@ 26138  copy 16
+@ 26138  insert: "\t\tGfxTransition 9 \"stone_gate_h_open\""
+@ 26138  insert: "\t\tGfxTransition 10 \"stone_gate_h_open\""
+@ 26138  copy 1
+@ 26138  insert: "\t\tEditName \"stone_gate_v\""
+@ 26138  insert: "\t\tEditGroups \"misc_stone_walls\""
+@ 26138  insert: "\t\tLogicType 89"
+@ 26138  copy 15951
+@ 26138  copy 2726
+@ 26138  copy 7
+@ 26138  copy 6846
+@ 26138  copy 6815
+@ 26138  copy 6848
+@ 26138  copy 4322
+@ 26138  copy 6818
+@ 26138  copy 6851
+@ 26138  copy 6820
+@ 26138  copy 6853
+@ 26138  copy 6854
+@ 26138  copy 6823
+@ 26138  copy 6824
+@ 26138  copy 6857
+@ 26138  copy 6858
+@ 26138  copy 6859
+@ 26138  copy 6828
+@ 26138  copy 6829
+@ 26138  copy 6853
+    word 1: LogicWorkArea
+@ 26138  copy 2728
+    word 4: -3
+@ 26138  copy 6965
+    word 1: LogicWorkArea
+    char 24 delete
+@ 26138  copy 16118
+@ 26138  copy 9777
+    word 1: LogicWorkArea
+    char 24 delete
+@ 26138  copy 12477
+@ 26138  copy 2885
+    char 21 insert: -
+    word 5: 2
+@ 26138  copy 6935
+    word 1: LogicWorkArea
+@ 26138  copy 6568
+@ 26138  copy 2862
+    word 2: 1
+    char 22 delete
+@ 26138  copy 16194
+@ 26138  copy 9777
+    word 1: LogicWorkArea
+    char 27 delete
+@ 26138  copy 16125
+@ 26138  copy 6754
+    word 1: LogicWorkArea
+    char 27 delete
+@ 26138  copy 6971
+    word 1: LogicWorkArea
+@ 26138  copy 6829
+    word 1: LogicWorkArea
+@ 26138  copy 8
+    word 6: ls_stone_gate
+    word 12: ls_stone_gate_s
+@ 26138  copy 6769
+@ 26138  insert: "\t\tGfxFrames 100 2"
+@ 26138  copy 506
+@ 26138  copy 11
+@ 26138  copy 12
+@ 26138  copy 13
+@ 26138  copy 14
+@ 26138  copy 15
+@ 26138  copy 16
+@ 26138  insert: "\t\tGfxTransition 9 \"stone_gate_v\""
+@ 26138  insert: "\t\tGfxTransition 10 \"stone_gate_v\""
+@ 26138  copy 1
+@ 26138  insert: "\t\tEditName \"stone_gate_v_open\""
+@ 26138  insert: "\t\tEditGroups \"misc_stone_walls\""
+@ 26138  insert: "\t\tLogicType 90"
+@ 26138  copy 15951
+@ 26138  copy 2726
+@ 26138  copy 7
+@ 26138  copy 6846
+@ 26138  copy 6878
+@ 26138  copy 6939
+@ 26138  copy 6820
+@ 26138  copy 6853
+@ 26138  copy 6854
+@ 26138  copy 6823
+@ 26138  copy 6824
+@ 26138  copy 6857
+@ 26138  copy 6858
+@ 26138  copy 6859
+@ 26138  copy 6828
+@ 26138  copy 6829
+@ 26138  copy 6853
+    word 1: LogicWorkArea
+@ 26138  copy 2728
+    word 4: -3
+@ 26138  copy 6965
+    word 1: LogicWorkArea
+    char 24 delete
+@ 26138  copy 2822
+    word 1: LogicWorkArea
+    chars 22-24 delete
+    char 29 insert: -
+    char 30 insert: " 1"
+@ 26138  copy 9777
+    word 1: LogicWorkArea
+    char 24 delete
+@ 26138  copy 2885
+    char 21 insert: -
+    word 5: 2
+@ 26138  copy 6879
+    word 1: LogicWorkArea
+    char 27 delete
+@ 26138  copy 9777
+    word 1: LogicWorkArea
+    char 27 delete
+@ 26138  copy 2826
+    word 1: LogicWorkArea
+    chars 22-24 delete
+    char 31 insert: " 1"
+@ 26138  copy 6754
+    word 1: LogicWorkArea
+    char 27 delete
+@ 26138  copy 6971
+    word 1: LogicWorkArea
+@ 26138  copy 6829
+    word 1: LogicWorkArea
+@ 26138  copy 8
+    word 6: ls_stone_gate
+    word 12: ls_stone_gate_s
+@ 26138  copy 6769
+@ 26138  insert: "\t\tGfxFrames 100 3"
+@ 26138  copy 6662
+@ 26138  copy 11
+@ 26138  copy 12
+@ 26138  copy 13
+@ 26138  copy 14
+@ 26138  copy 15
+@ 26138  copy 16
+@ 26138  insert: "\t\tGfxTransition 9 \"stone_gate_v_open\""
+@ 26138  insert: "\t\tGfxTransition 10 \"stone_gate_v_open\""

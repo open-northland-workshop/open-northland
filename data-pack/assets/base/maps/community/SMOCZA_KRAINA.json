@@ -1,0 +1,14 @@
+{
+  "steps": [
+    {
+      "take": "CnModMaps/SMOCZA_KRAINA/**",
+      "from": "cnmod-1.3.2",
+      "to": "SMOCZA_KRAINA/"
+    },
+    {
+      "take": "maps/SMOCZA_KRAINA/opennorthland.json",
+      "from": "open-northland",
+      "to": "SMOCZA_KRAINA/"
+    }
+  ]
+}

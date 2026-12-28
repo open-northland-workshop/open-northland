@@ -1,0 +1,13 @@
+{
+  "steps": [
+    {
+      "take": [
+        "DataCnmd/pictures/bitmaps/loadscreen.bmp",
+        "DataCnmd/pictures/bitmaps/titlescreen.bmp",
+        "DataCnmd/pictures/bitmaps/titlescreen.png"
+      ],
+      "from": "cnmod-1.3.2",
+      "to": "bitmaps/"
+    }
+  ]
+}

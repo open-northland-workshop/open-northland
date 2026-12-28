@@ -1,0 +1,8 @@
+{
+  "steps": [
+    {
+      "take": "Data/GameSourceIncludes/logicdefines.inc",
+      "from": "cnmod-1.3.2"
+    }
+  ]
+}

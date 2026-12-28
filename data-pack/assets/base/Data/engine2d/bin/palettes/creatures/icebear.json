@@ -1,0 +1,8 @@
+{
+  "steps": [
+    {
+      "take": "data/engine2d/bin/palettes/creatures/icebear.pcx",
+      "from": "wonder-pl"
+    }
+  ]
+}

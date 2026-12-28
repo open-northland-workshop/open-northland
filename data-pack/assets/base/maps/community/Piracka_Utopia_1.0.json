@@ -1,0 +1,14 @@
+{
+  "steps": [
+    {
+      "take": "CnModMaps/Piracka_Utopia_1.0/**",
+      "from": "cnmod-1.3.2",
+      "to": "Piracka_Utopia_1.0/"
+    },
+    {
+      "take": "maps/Piracka_Utopia_1.0/opennorthland.json",
+      "from": "open-northland",
+      "to": "Piracka_Utopia_1.0/"
+    }
+  ]
+}

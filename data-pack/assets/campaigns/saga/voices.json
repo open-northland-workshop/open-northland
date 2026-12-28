@@ -1,0 +1,9 @@
+{
+  "steps": [
+    {
+      "take": "voices/campaigns/saga/maps/**",
+      "from": "open-northland-restricted-assets",
+      "to": "maps/"
+    }
+  ]
+}

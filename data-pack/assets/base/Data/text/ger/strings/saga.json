@@ -1,0 +1,9 @@
+{
+  "steps": [
+    {
+      "take": "Data/text/eng/strings/saga/saga001.ini",
+      "from": "cnmod-1.3.2",
+      "to": "saga/"
+    }
+  ]
+}

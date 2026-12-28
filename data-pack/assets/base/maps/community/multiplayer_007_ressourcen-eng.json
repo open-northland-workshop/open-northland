@@ -1,0 +1,47 @@
+{
+  "steps": [
+    {
+      "take": [
+        "data/maps/campaign_01_01/text/eng/briefings/fonts/font10.fnt",
+        "data/maps/campaign_01_01/text/eng/briefings/fonts/font12.fnt",
+        "data/maps/campaign_01_01/text/eng/briefings/fonts/font_10.fnt",
+        "data/maps/campaign_01_01/text/eng/briefings/fonts/fonthead16bld.fnt"
+      ],
+      "from": "asgard-en",
+      "to": "multiplayer_007_ressourcen/text/eng/briefings/fonts/"
+    },
+    {
+      "take": [
+        "data/maps/campaign_01_01/text/pol/briefings/palettes/font_dark.pcx",
+        "data/maps/campaign_01_01/text/pol/briefings/palettes/pal_white.bmp"
+      ],
+      "from": "asgard-pl",
+      "to": "multiplayer_007_ressourcen/text/eng/briefings/palettes/"
+    },
+    {
+      "take": "data/maps/multiplayer_02_06_ressourcen/text/eng/briefings/0000.hlt",
+      "from": "wonder-en",
+      "to": "multiplayer_007_ressourcen/text/eng/briefings/"
+    },
+    {
+      "take": "data/maps/multiplayer_007_ressourcen/text/eng/briefings/briefings.txt",
+      "from": "asgard-en",
+      "to": "multiplayer_007_ressourcen/text/eng/briefings/"
+    },
+    {
+      "run": "strings-text",
+      "take": "data/maps/multiplayer_007_ressourcen/text/eng/strings.cif",
+      "from": "asgard-en",
+      "to": "multiplayer_007_ressourcen/text/eng/"
+    },
+    {
+      "patch": "multiplayer_007_ressourcen/text/eng/strings.ini",
+      "sha256": "22ea1ec63a2b1b0c435f5afab5d3881c905d4009558b4350539a67288e00e17d",
+      "why": "Name the map's mode instead of putting it before the map's name.",
+      "edits": [
+        "@ 2  chars 12-20 delete",
+        "@ 11  insert: stringn 90100 \"Economy\""
+      ]
+    }
+  ]
+}

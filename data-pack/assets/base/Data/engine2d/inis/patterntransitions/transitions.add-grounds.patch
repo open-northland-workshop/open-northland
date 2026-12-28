@@ -1,0 +1,368 @@
+@ 58  copy 1
+@ 58  insert: "\t\tname \"moss\""
+@ 58  insert: "\t\tpatterngroup \"moss all\""
+@ 58  copy 1
+@ 58  insert: "\t\tname \"redEarth\""
+@ 58  insert: "\t\tpatterngroup \"redEarth all\""
+@ 58  copy 1
+@ 58  insert: "\t\tname \"pebbles\""
+@ 58  insert: "\t\tpatterngroup \"pebbles all\""
+@ 58  copy 1
+@ 58  insert: "\t\tname \"crackedClay\""
+@ 58  insert: "\t\tpatterngroup \"crackedClay all\""
+@ 58  copy 1
+@ 58  insert: "\t\tname \"ash\""
+@ 58  insert: "\t\tpatterngroup \"ash all\""
+@ 58  copy 1
+@ 58  insert: "\t\tname \"heath\""
+@ 58  insert: "\t\tpatterngroup \"heath all\""
+@ 58  copy 1
+@ 58  insert: "\t\tname \"tundra\""
+@ 58  insert: "\t\tpatterngroup \"tundra all\""
+@ 58  copy 1
+@ 58  insert: "\t\tname \"dirtySnow\""
+@ 58  insert: "\t\tpatterngroup \"dirtySnow all\""
+@ 692  copy 80
+@ 692  copy 81
+@ 692  copy 82
+@ 692  copy 83
+@ 692  copy 84
+@ 692  copy 85
+@ 692  copy 86
+@ 692  copy 87
+@ 692  copy 88
+@ 692  copy 89
+@ 692  copy 90
+@ 692  copy 91
+@ 692  copy 58
+@ 692  insert: "\t\tname \"moss 1\""
+@ 692  insert: "\t\tpointtype \"moss\""
+@ 692  copy 61
+    word 6: tran_moss
+@ 692  copy 62
+    word 6: tran_moss_a
+@ 692  copy 63
+@ 692  copy 64
+@ 692  copy 65
+@ 692  copy 66
+@ 692  copy 67
+@ 692  copy 68
+@ 692  copy 69
+@ 692  copy 70
+@ 692  copy 71
+@ 692  copy 72
+@ 692  copy 73
+@ 692  copy 74
+@ 692  copy 58
+@ 692  insert: "\t\tname \"moss 2\""
+@ 692  insert: "\t\tpointtype \"moss\""
+@ 692  copy 61
+    word 6: tran_moss
+@ 692  copy 62
+    word 6: tran_moss_a
+@ 692  copy 80
+@ 692  copy 81
+@ 692  copy 82
+@ 692  copy 83
+@ 692  copy 84
+@ 692  copy 85
+@ 692  copy 86
+@ 692  copy 87
+@ 692  copy 88
+@ 692  copy 89
+@ 692  copy 90
+@ 692  copy 91
+@ 692  copy 58
+@ 692  insert: "\t\tname \"redEarth 1\""
+@ 692  insert: "\t\tpointtype \"redEarth\""
+@ 692  copy 61
+    word 6: tran_red_earth
+@ 692  copy 62
+    word 6: tran_red_earth_a
+@ 692  copy 63
+@ 692  copy 64
+@ 692  copy 65
+@ 692  copy 66
+@ 692  copy 67
+@ 692  copy 68
+@ 692  copy 69
+@ 692  copy 70
+@ 692  copy 71
+@ 692  copy 72
+@ 692  copy 73
+@ 692  copy 74
+@ 692  copy 58
+@ 692  insert: "\t\tname \"redEarth 2\""
+@ 692  insert: "\t\tpointtype \"redEarth\""
+@ 692  copy 61
+    word 6: tran_red_earth
+@ 692  copy 62
+    word 6: tran_red_earth_a
+@ 692  copy 80
+@ 692  copy 81
+@ 692  copy 82
+@ 692  copy 83
+@ 692  copy 84
+@ 692  copy 85
+@ 692  copy 86
+@ 692  copy 87
+@ 692  copy 88
+@ 692  copy 89
+@ 692  copy 90
+@ 692  copy 91
+@ 692  copy 58
+@ 692  insert: "\t\tname \"pebbles 1\""
+@ 692  insert: "\t\tpointtype \"pebbles\""
+@ 692  copy 61
+    word 6: tran_pebbles
+@ 692  copy 62
+    word 6: tran_pebbles_a
+@ 692  copy 63
+@ 692  copy 64
+@ 692  copy 65
+@ 692  copy 66
+@ 692  copy 67
+@ 692  copy 68
+@ 692  copy 69
+@ 692  copy 70
+@ 692  copy 71
+@ 692  copy 72
+@ 692  copy 73
+@ 692  copy 74
+@ 692  copy 58
+@ 692  insert: "\t\tname \"pebbles 2\""
+@ 692  insert: "\t\tpointtype \"pebbles\""
+@ 692  copy 61
+    word 6: tran_pebbles
+@ 692  copy 62
+    word 6: tran_pebbles_a
+@ 692  copy 80
+@ 692  copy 81
+@ 692  copy 82
+@ 692  copy 83
+@ 692  copy 84
+@ 692  copy 85
+@ 692  copy 86
+@ 692  copy 87
+@ 692  copy 88
+@ 692  copy 89
+@ 692  copy 90
+@ 692  copy 91
+@ 692  copy 58
+@ 692  insert: "\t\tname \"crackedClay 1\""
+@ 692  insert: "\t\tpointtype \"crackedClay\""
+@ 692  copy 61
+    word 6: tran_cracked_clay
+@ 692  copy 62
+    word 6: tran_cracked_clay_a
+@ 692  copy 63
+@ 692  copy 64
+@ 692  copy 65
+@ 692  copy 66
+@ 692  copy 67
+@ 692  copy 68
+@ 692  copy 69
+@ 692  copy 70
+@ 692  copy 71
+@ 692  copy 72
+@ 692  copy 73
+@ 692  copy 74
+@ 692  copy 58
+@ 692  insert: "\t\tname \"crackedClay 2\""
+@ 692  insert: "\t\tpointtype \"crackedClay\""
+@ 692  copy 61
+    word 6: tran_cracked_clay
+@ 692  copy 62
+    word 6: tran_cracked_clay_a
+@ 692  copy 80
+@ 692  copy 81
+@ 692  copy 82
+@ 692  copy 83
+@ 692  copy 84
+@ 692  copy 85
+@ 692  copy 86
+@ 692  copy 87
+@ 692  copy 88
+@ 692  copy 89
+@ 692  copy 90
+@ 692  copy 91
+@ 692  copy 58
+@ 692  insert: "\t\tname \"ash 1\""
+@ 692  insert: "\t\tpointtype \"ash\""
+@ 692  copy 61
+    word 6: tran_ash
+@ 692  copy 62
+    word 6: tran_ash_a
+@ 692  copy 63
+@ 692  copy 64
+@ 692  copy 65
+@ 692  copy 66
+@ 692  copy 67
+@ 692  copy 68
+@ 692  copy 69
+@ 692  copy 70
+@ 692  copy 71
+@ 692  copy 72
+@ 692  copy 73
+@ 692  copy 74
+@ 692  copy 58
+@ 692  insert: "\t\tname \"ash 2\""
+@ 692  insert: "\t\tpointtype \"ash\""
+@ 692  copy 61
+    word 6: tran_ash
+@ 692  copy 62
+    word 6: tran_ash_a
+@ 692  copy 80
+@ 692  copy 81
+@ 692  copy 82
+@ 692  copy 83
+@ 692  copy 84
+@ 692  copy 85
+@ 692  copy 86
+@ 692  copy 87
+@ 692  copy 88
+@ 692  copy 89
+@ 692  copy 90
+@ 692  copy 91
+@ 692  copy 58
+@ 692  insert: "\t\tname \"heath 1\""
+@ 692  insert: "\t\tpointtype \"heath\""
+@ 692  copy 61
+    word 6: tran_heath
+@ 692  copy 62
+    word 6: tran_heath_a
+@ 692  copy 63
+@ 692  copy 64
+@ 692  copy 65
+@ 692  copy 66
+@ 692  copy 67
+@ 692  copy 68
+@ 692  copy 69
+@ 692  copy 70
+@ 692  copy 71
+@ 692  copy 72
+@ 692  copy 73
+@ 692  copy 74
+@ 692  copy 58
+@ 692  insert: "\t\tname \"heath 2\""
+@ 692  insert: "\t\tpointtype \"heath\""
+@ 692  copy 61
+    word 6: tran_heath
+@ 692  copy 62
+    word 6: tran_heath_a
+@ 692  copy 80
+@ 692  copy 81
+@ 692  copy 82
+@ 692  copy 83
+@ 692  copy 84
+@ 692  copy 85
+@ 692  copy 86
+@ 692  copy 87
+@ 692  copy 88
+@ 692  copy 89
+@ 692  copy 90
+@ 692  copy 91
+@ 692  copy 58
+@ 692  insert: "\t\tname \"tundra 1\""
+@ 692  insert: "\t\tpointtype \"tundra\""
+@ 692  copy 61
+    word 6: tran_tundra
+@ 692  copy 62
+    word 6: tran_tundra_a
+@ 692  copy 63
+@ 692  copy 64
+@ 692  copy 65
+@ 692  copy 66
+@ 692  copy 67
+@ 692  copy 68
+@ 692  copy 69
+@ 692  copy 70
+@ 692  copy 71
+@ 692  copy 72
+@ 692  copy 73
+@ 692  copy 74
+@ 692  copy 58
+@ 692  insert: "\t\tname \"tundra 2\""
+@ 692  insert: "\t\tpointtype \"tundra\""
+@ 692  copy 61
+    word 6: tran_tundra
+@ 692  copy 62
+    word 6: tran_tundra_a
+@ 692  copy 80
+@ 692  copy 81
+@ 692  copy 82
+@ 692  copy 83
+@ 692  copy 84
+@ 692  copy 85
+@ 692  copy 86
+@ 692  copy 87
+@ 692  copy 88
+@ 692  copy 89
+@ 692  copy 90
+@ 692  copy 91
+@ 692  copy 58
+@ 692  insert: "\t\tname \"dirtySnow 1\""
+@ 692  insert: "\t\tpointtype \"dirtySnow\""
+@ 692  copy 61
+    word 6: tran_dirty_snow
+@ 692  copy 62
+    word 6: tran_dirty_snow_a
+@ 692  copy 63
+@ 692  copy 64
+@ 692  copy 65
+@ 692  copy 66
+@ 692  copy 67
+@ 692  copy 68
+@ 692  copy 69
+@ 692  copy 70
+@ 692  copy 71
+@ 692  copy 72
+@ 692  copy 73
+@ 692  copy 74
+@ 692  copy 58
+@ 692  insert: "\t\tname \"dirtySnow 2\""
+@ 692  insert: "\t\tpointtype \"dirtySnow\""
+@ 692  copy 61
+    word 6: tran_dirty_snow
+@ 692  copy 62
+    word 6: tran_dirty_snow_a
+@ 692  copy 80
+@ 692  copy 81
+@ 692  copy 82
+@ 692  copy 83
+@ 692  copy 84
+@ 692  copy 85
+@ 692  copy 86
+@ 692  copy 87
+@ 692  copy 88
+@ 692  copy 89
+@ 692  copy 90
+@ 692  copy 91
+@ 692  copy 58
+@ 692  copy 569
+    char 22 insert: "earth "
+@ 692  copy 570
+@ 692  copy 61
+    word 6: overlay_road_earth
+@ 692  copy 62
+    word 6: overlay_road_earth_a
+@ 692  copy 63
+@ 692  copy 64
+@ 692  copy 65
+@ 692  copy 66
+@ 692  copy 67
+@ 692  copy 68
+@ 692  copy 69
+@ 692  copy 70
+@ 692  copy 71
+@ 692  copy 72
+@ 692  copy 73
+@ 692  copy 74
+@ 692  copy 58
+@ 692  copy 586
+    char 22 insert: "earth "
+@ 692  copy 570
+@ 692  copy 61
+    word 6: overlay_road_earth
+@ 692  copy 62
+    word 6: overlay_road_earth_a

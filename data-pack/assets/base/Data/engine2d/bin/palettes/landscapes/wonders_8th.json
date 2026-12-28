@@ -1,0 +1,8 @@
+{
+  "steps": [
+    {
+      "take": "data/engine2d/bin/palettes/landscapes/wonders_8th.pcx",
+      "from": "wonder-pl"
+    }
+  ]
+}

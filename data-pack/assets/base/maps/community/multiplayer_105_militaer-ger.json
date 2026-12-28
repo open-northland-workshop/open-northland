@@ -1,0 +1,40 @@
+{
+  "steps": [
+    {
+      "take": "data/maps/multiplayer_105_militaer/text/eng/briefings/0000.hlt",
+      "from": "northland-en",
+      "to": "multiplayer_105_militaer/text/ger/briefings/"
+    },
+    {
+      "take": "data/maps/multiplayer_105_militaer/text/eng/briefings/fonts/**",
+      "from": "northland-en",
+      "to": "multiplayer_105_militaer/text/ger/briefings/fonts/"
+    },
+    {
+      "take": "data/maps/multiplayer_105_militaer/text/eng/briefings/palettes/**",
+      "from": "northland-en",
+      "to": "multiplayer_105_militaer/text/ger/briefings/palettes/"
+    },
+    {
+      "take": "data/maps/multiplayer_105_militaer/text/ger/briefings/briefings.txt",
+      "from": "northland-de",
+      "to": "multiplayer_105_militaer/text/ger/briefings/"
+    },
+    {
+      "run": "strings-text",
+      "take": "data/maps/multiplayer_105_militaer/text/ger/strings.cif",
+      "from": "northland-de",
+      "to": "multiplayer_105_militaer/text/ger/"
+    },
+    {
+      "patch": "multiplayer_105_militaer/text/ger/strings.ini",
+      "sha256": "24fa9d49f311648f9881a5dc09373607e208808b72f4b27282953da4a95c6693",
+      "why": "Name the map's mode instead of putting it before the map's name.",
+      "encoding": "cp1252",
+      "edits": [
+        "@ 11  chars 13-21 delete",
+        "@ 13  insert: stringn 90100 \"Militär\""
+      ]
+    }
+  ]
+}

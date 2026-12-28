@@ -1,0 +1,14 @@
+{
+  "steps": [
+    {
+      "take": "CnModMaps/Battle_for_the_Four_Hills_MULTIPLAYER/**",
+      "from": "cnmod-1.3.2",
+      "to": "Battle_for_the_Four_Hills_MULTIPLAYER/"
+    },
+    {
+      "take": "maps/Battle_for_the_Four_Hills_MULTIPLAYER/opennorthland.json",
+      "from": "open-northland",
+      "to": "Battle_for_the_Four_Hills_MULTIPLAYER/"
+    }
+  ]
+}

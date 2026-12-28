@@ -1,0 +1,29 @@
+{
+  "steps": [
+    {
+      "run": "campaign-pictures",
+      "take": "data/gui/**",
+      "from": "northland-en",
+      "to": "presentation/",
+      "with": {
+        "library": "data/gui/lang/eng/bobs/ls_menu_logos.bmd",
+        "palette": "data/gui/palettes/campaignmap.pcx",
+        "frames": {
+          "map": 2
+        },
+        "routes": {
+          "mode": "cumulative",
+          "frames": [
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19
+          ]
+        }
+      }
+    }
+  ]
+}

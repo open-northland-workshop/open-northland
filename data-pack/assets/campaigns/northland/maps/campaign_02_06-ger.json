@@ -1,0 +1,77 @@
+{
+  "steps": [
+    {
+      "take": "data/maps/campaign_02_06/text/ger/strings.cif",
+      "from": "northland-de",
+      "to": "campaign_02_06/locales/ger/text/ger/"
+    },
+    {
+      "take": [
+        "data/maps/campaign_02_06/text/ger/briefings/0000.hlt",
+        "data/maps/campaign_02_06/text/ger/briefings/0001.hlt",
+        "data/maps/campaign_02_06/text/ger/briefings/0002.hlt",
+        "data/maps/campaign_02_06/text/ger/briefings/0003.hlt",
+        "data/maps/campaign_02_06/text/ger/briefings/0004.hlt",
+        "data/maps/campaign_02_06/text/ger/briefings/0005.hlt",
+        "data/maps/campaign_02_06/text/ger/briefings/0006.hlt",
+        "data/maps/campaign_02_06/text/ger/briefings/0007.hlt",
+        "data/maps/campaign_02_06/text/ger/briefings/0008.hlt",
+        "data/maps/campaign_02_06/text/ger/briefings/0009.hlt",
+        "data/maps/campaign_02_06/text/ger/briefings/0010.hlt",
+        "data/maps/campaign_02_06/text/ger/briefings/0011.hlt",
+        "data/maps/campaign_02_06/text/ger/briefings/0012.hlt",
+        "data/maps/campaign_02_06/text/ger/briefings/0013.hlt",
+        "data/maps/campaign_02_06/text/ger/briefings/0014.hlt",
+        "data/maps/campaign_02_06/text/ger/briefings/0015.hlt",
+        "data/maps/campaign_02_06/text/ger/briefings/0016.hlt",
+        "data/maps/campaign_02_06/text/ger/briefings/0017.hlt",
+        "data/maps/campaign_02_06/text/ger/briefings/0018.hlt",
+        "data/maps/campaign_02_06/text/ger/briefings/0019.hlt",
+        "data/maps/campaign_02_06/text/ger/briefings/0020.hlt",
+        "data/maps/campaign_02_06/text/ger/briefings/0100.hlt",
+        "data/maps/campaign_02_06/text/ger/briefings/0300.hlt",
+        "data/maps/campaign_02_06/text/ger/briefings/0400.hlt",
+        "data/maps/campaign_02_06/text/ger/briefings/0500.hlt",
+        "data/maps/campaign_02_06/text/ger/briefings/briefings.txt",
+        "data/maps/campaign_02_06/text/ger/briefings/0050.hlt"
+      ],
+      "from": "northland-de",
+      "to": "campaign_02_06/locales/ger/text/ger/briefings/"
+    },
+    {
+      "take": [
+        "data/maps/campaign_02_06/text/eng/briefings/fonts/font10.fnt",
+        "data/maps/campaign_02_06/text/eng/briefings/fonts/font12.fnt",
+        "data/maps/campaign_02_06/text/eng/briefings/fonts/fonthead16bld.fnt"
+      ],
+      "from": "northland-en",
+      "to": "campaign_02_06/locales/ger/text/ger/briefings/fonts/"
+    },
+    {
+      "take": [
+        "data/maps/campaign_02_06/text/eng/briefings/graphics/6-1-00.pcx",
+        "data/maps/campaign_02_06/text/eng/briefings/graphics/6-1-01.pcx",
+        "data/maps/campaign_02_06/text/eng/briefings/graphics/hero_dead_f.pcx",
+        "data/maps/campaign_02_06/text/eng/briefings/graphics/people_dead_f.pcx"
+      ],
+      "from": "northland-en",
+      "to": "campaign_02_06/locales/ger/text/ger/briefings/graphics/"
+    },
+    {
+      "take": [
+        "data/maps/campaign_02_06/text/eng/briefings/palettes/font_dark.pcx",
+        "data/maps/campaign_02_06/text/eng/briefings/palettes/pal_white.bmp"
+      ],
+      "from": "northland-en",
+      "to": "campaign_02_06/locales/ger/text/ger/briefings/palettes/"
+    },
+    {
+      "patch": "campaign_02_06/locales/ger/text/ger/briefings/0050.hlt",
+      "sha256": "d33f69c6fe2aec4d169d119c7f768844fe78a12311073370bf7900a1f0526d3d",
+      "why": "Speak a page the original leaves silent.",
+      "edits": [
+        "@ 9  insert: <onscreencallback:2000,9050,0>"
+      ]
+    }
+  ]
+}

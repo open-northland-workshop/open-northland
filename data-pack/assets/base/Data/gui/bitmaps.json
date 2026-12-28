@@ -1,0 +1,9 @@
+{
+  "steps": [
+    {
+      "take": "data/gui/bitmaps/**",
+      "from": "wonder-pl",
+      "to": "bitmaps/"
+    }
+  ]
+}

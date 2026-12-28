@@ -1,0 +1,9 @@
+{
+  "steps": [
+    {
+      "take": "DataX/Dm2/**",
+      "from": "wonder-pl",
+      "to": "Dm2/"
+    }
+  ]
+}

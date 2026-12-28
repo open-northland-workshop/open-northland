@@ -1,0 +1,19 @@
+{
+  "steps": [
+    {
+      "run": "cultures1-sprites",
+      "take": "data_v/**",
+      "from": "cultures-1",
+      "with": {
+        "name": "c1_props_2",
+        "frames": [
+          "misc_landscape 246 data_v/gg_system/palette.pcx -130 -29",
+          "misc_landscape 242 data_v/fhll_data/pictures/scout.pcx -38 -21",
+          "misc_landscape 243 data_v/fhll_data/pictures/scout.pcx -52 -29",
+          "misc_landscape 244 data_v/fhll_data/pictures/scout.pcx -18 -29",
+          "misc_landscape 245 data_v/fhll_data/pictures/scout.pcx -18 -29"
+        ]
+      }
+    }
+  ]
+}

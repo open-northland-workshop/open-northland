@@ -1,0 +1,14 @@
+{
+  "steps": [
+    {
+      "take": "CnModMaps/Kraina Starych Bohaterów/**",
+      "from": "cnmod-1.3.2",
+      "to": "Kraina Starych Bohaterów/"
+    },
+    {
+      "take": "maps/Kraina Starych Bohaterów/opennorthland.json",
+      "from": "open-northland",
+      "to": "Kraina Starych Bohaterów/"
+    }
+  ]
+}

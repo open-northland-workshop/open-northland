@@ -1,0 +1,9 @@
+{
+  "steps": [
+    {
+      "take": "translations/maps/community/multiplayer_105_militaer/**",
+      "from": "open-northland-restricted-assets",
+      "to": "multiplayer_105_militaer/"
+    }
+  ]
+}

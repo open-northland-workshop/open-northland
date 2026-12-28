@@ -1,0 +1,8 @@
+{
+  "steps": [
+    {
+      "take": "Data/engine2d/bin/bobs/nowe/frank_sewery2.bmd",
+      "from": "cnmod-1.3.2"
+    }
+  ]
+}

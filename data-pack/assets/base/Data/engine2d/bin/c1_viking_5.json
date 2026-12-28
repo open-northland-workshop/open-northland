@@ -1,0 +1,21 @@
+{
+  "steps": [
+    {
+      "run": "cultures1-sprites",
+      "take": "data_v/**",
+      "from": "cultures-1",
+      "with": {
+        "name": "c1_viking_5",
+        "frames": [
+          "house_stock_house 0 haus1 -78 -164",
+          "house_stock_tent 0 haus_Zelt -87 -100",
+          "house_stonecollector_tent 0 haus_Zelt -90 -96",
+          "house_weaponsmithery_armors_house 0 haus1 -91 -117",
+          "house_weaponsmithery_bows_house 0 haus1 -111 -92",
+          "house_weaponsmithery_spears_house 0 haus1 -88 -110",
+          "house_weaponsmithery_swords_house 0 haus1 -94 -109"
+        ]
+      }
+    }
+  ]
+}

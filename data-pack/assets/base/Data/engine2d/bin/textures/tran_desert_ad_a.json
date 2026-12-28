@@ -1,0 +1,8 @@
+{
+  "steps": [
+    {
+      "take": "data/engine2d/bin/textures/tran_desert_ad_a.pcx",
+      "from": "wonder-pl"
+    }
+  ]
+}

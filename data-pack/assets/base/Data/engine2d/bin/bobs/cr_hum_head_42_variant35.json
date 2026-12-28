@@ -1,0 +1,62 @@
+{
+  "steps": [
+    {
+      "take": "data/engine2d/bin/bobs/cr_hum_head_42.bmd",
+      "from": "wonder-pl",
+      "to": "cr_hum_head_42_variant35.bmd"
+    },
+    {
+      "frames": "cr_hum_head_42_variant35.bmd",
+      "take": "data/engine2d/bin/bobs/cr_hum_head_42.bmd",
+      "from": "wonder-pl",
+      "map": [
+        "466 = 1203",
+        "468 = 1205",
+        "480 = 1217",
+        "483 = 1220",
+        "562 = 1203",
+        "576 = 1217",
+        "579 = 1220"
+      ]
+    },
+    {
+      "frames": "cr_hum_head_42_variant35.bmd",
+      "take": "sprites/saracen/cr_hum_head_42_variant35.bmd",
+      "from": "open-northland",
+      "map": [
+        "0-333 = 0-333",
+        "357-465 = 334-442",
+        "467 = 443",
+        "469-479 = 444-454",
+        "481-482 = 455-456",
+        "484-550 = 457-523",
+        "551 = 432",
+        "552-555 = 524-527",
+        "556 = 437",
+        "557-561 = 528-532",
+        "563-575 = 533-545",
+        "577 = 546",
+        "578 = 456",
+        "580 = 547",
+        "581 = 458",
+        "582-585 = 548-551",
+        "586-587 = 463-464",
+        "588-589 = 552-553",
+        "590 = 467",
+        "591-592 = 554-555",
+        "593 = 470",
+        "594-631 = 556-593"
+      ]
+    },
+    {
+      "frames": "cr_hum_head_42_variant35.bmd",
+      "take": "graphics/sprites/saracen/cr_hum_head_42_variant35.bmd",
+      "from": "open-northland-restricted-assets",
+      "map": [
+        "334 = 0",
+        "339-342 = 1-4",
+        "344-356 = 5-17"
+      ]
+    }
+  ]
+}

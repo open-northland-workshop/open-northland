@@ -1,0 +1,20 @@
+{
+  "steps": [
+    {
+      "take": [
+        "Data/text/eng/hypertext/history/index.hlt",
+        "Data/text/eng/hypertext/history/mythology.txt",
+        "Data/text/eng/hypertext/history/mythology_00.hlt",
+        "Data/text/eng/hypertext/history/mythology_01.hlt",
+        "Data/text/eng/hypertext/history/mythology_02.hlt",
+        "Data/text/eng/hypertext/history/mythology_03.hlt",
+        "Data/text/eng/hypertext/history/mythology_04.hlt",
+        "Data/text/eng/hypertext/history/mythology_05.hlt",
+        "Data/text/eng/hypertext/history/mythology_06.hlt",
+        "Data/text/eng/hypertext/history/mythology_07.hlt"
+      ],
+      "from": "cnmod-1.3.2",
+      "to": "history/"
+    }
+  ]
+}

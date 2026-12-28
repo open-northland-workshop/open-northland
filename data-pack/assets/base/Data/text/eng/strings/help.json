@@ -1,0 +1,9 @@
+{
+  "steps": [
+    {
+      "take": "data/text/eng/strings/help/**",
+      "from": "northland-en",
+      "to": "help/"
+    }
+  ]
+}

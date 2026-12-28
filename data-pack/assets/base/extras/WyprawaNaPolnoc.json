@@ -1,0 +1,9 @@
+{
+  "steps": [
+    {
+      "take": "DataCnmd/WyprawaNaPolnoc/ls_menu_logos.bmd",
+      "from": "cnmod-1.3.2",
+      "to": "WyprawaNaPolnoc/"
+    }
+  ]
+}

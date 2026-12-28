@@ -1,0 +1,82 @@
+{
+  "steps": [
+    {
+      "run": "strings-text",
+      "take": "data/maps/campaign_02_06/text/eng/strings.cif",
+      "from": "northland-it",
+      "to": "campaign_02_06/locales/ita/text/ita/"
+    },
+    {
+      "patch": "campaign_02_06/locales/ita/text/ita/strings.ini",
+      "sha256": "c79afd95d6ee376573715aeb17bd43abda157ab1277f689067aaf1f0a610b900",
+      "why": "Write the accents the original spells with an apostrophe, correct its errors and use the names of the game's Italian texts.",
+      "encoding": "cp1252",
+      "edits": [
+        "@ 8  chars 13-18: Tribù",
+        "@ 17  chars 71-72: è"
+      ]
+    },
+    {
+      "take": "data/maps/campaign_02_06/text/eng/**",
+      "from": "northland-en",
+      "to": "campaign_02_06/locales/ita/text/ita/",
+      "except": [
+        "briefings/briefings.txt",
+        "strings.cif"
+      ]
+    },
+    {
+      "take": "data/maps/campaign_02_06/text/eng/briefings/briefings.txt",
+      "from": "northland-it",
+      "to": "campaign_02_06/locales/ita/text/ita/briefings/"
+    },
+    {
+      "patch": "campaign_02_06/locales/ita/text/ita/briefings/briefings.txt",
+      "sha256": "37669beecee5686a487c9027e63544c0b3d96c0ca74330ecc791003ef4bc2a08",
+      "why": "Write the accents the original spells with an apostrophe, and correct its spelling.",
+      "encoding": "cp1252",
+      "edits": [
+        "@ 12  chars 74-75: è",
+        "@ 14  chars 116-117: è",
+        "@ 14  chars 360-361: è",
+        "@ 26  chars 128-138: profondità",
+        "@ 30  chars 1-4: Più",
+        "@ 30  chars 18-28: profondità",
+        "@ 30  chars 31-34: più",
+        "@ 48  chars 220-224: così",
+        "@ 48  chars 254-255: è",
+        "@ 48  chars 295-298: più",
+        "@ 50  chars 28-32: così",
+        "@ 57  chars 119-120: è",
+        "@ 59  chars 30-31: è",
+        "@ 59  chars 77-83: umiltà",
+        "@ 59  chars 185-189: sarà",
+        "@ 67  chars 119-120: è",
+        "@ 69  chars 50-53: già",
+        "@ 75  chars 1-4: Ciò",
+        "@ 75  chars 26-32: lasciò",
+        "@ 77  chars 20-26: ignorò",
+        "@ 77  chars 59-65: lanciò",
+        "@ 78  chars 1-6: Gridò",
+        "@ 78  chars 52-55: più",
+        "@ 80  chars 1-9: Riuscirà",
+        "@ 84  chars 11-12: È",
+        "@ 86  chars 21-22: è",
+        "@ 86  chars 136-146: permetterà",
+        "@ 92  chars 23-24: è",
+        "@ 101  chars 1-4: Più",
+        "@ 115  chars 37-38: è",
+        "@ 115  chars 120-127: rimarrà",
+        "@ 123  chars 40-41: è",
+        "@ 123  chars 118-119: è",
+        "@ 123  chars 205-212: rimarrà",
+        "@ 131  chars 40-41: è",
+        "@ 131  chars 117-118: è",
+        "@ 131  chars 204-211: rimarrà",
+        "@ 139  chars 40-41: è",
+        "@ 139  chars 92-93: è",
+        "@ 139  chars 179-186: rimarrà"
+      ]
+    }
+  ]
+}

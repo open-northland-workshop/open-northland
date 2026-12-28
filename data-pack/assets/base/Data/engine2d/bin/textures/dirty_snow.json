@@ -1,0 +1,15 @@
+{
+  "steps": [
+    {
+      "take": [
+        "graphics/grounds/text_dirty_snow_00.pcx",
+        "graphics/grounds/text_dirty_snow_01.pcx",
+        "graphics/grounds/text_dirty_snow_10.pcx",
+        "graphics/grounds/text_dirty_snow_11.pcx",
+        "graphics/grounds/tran_dirty_snow.pcx",
+        "graphics/grounds/tran_dirty_snow_a.pcx"
+      ],
+      "from": "open-northland-restricted-assets"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "steps": [
+    {
+      "take": [
+        "Data/engine2d/bin/bobs/test/frank_farmm.bmd",
+        "Data/engine2d/bin/bobs/test/frank_farmm_s.bmd"
+      ],
+      "from": "cnmod-1.3.2"
+    }
+  ]
+}

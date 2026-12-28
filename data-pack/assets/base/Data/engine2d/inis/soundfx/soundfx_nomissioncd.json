@@ -1,0 +1,8 @@
+{
+  "steps": [
+    {
+      "take": "data/engine2d/inis/soundfx/soundfx_nomissioncd.cif",
+      "from": "wonder-pl"
+    }
+  ]
+}

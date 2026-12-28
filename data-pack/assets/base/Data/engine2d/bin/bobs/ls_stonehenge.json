@@ -1,0 +1,11 @@
+{
+  "steps": [
+    {
+      "take": [
+        "data/engine2d/bin/bobs/ls_stonehenge.bmd",
+        "data/engine2d/bin/bobs/ls_stonehenge_s.bmd"
+      ],
+      "from": "wonder-pl"
+    }
+  ]
+}

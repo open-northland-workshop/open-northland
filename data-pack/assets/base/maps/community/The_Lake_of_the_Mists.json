@@ -1,0 +1,14 @@
+{
+  "steps": [
+    {
+      "take": "CnModMaps/The_Lake_of_the_Mists/**",
+      "from": "cnmod-1.3.2",
+      "to": "The_Lake_of_the_Mists/"
+    },
+    {
+      "take": "maps/The_Lake_of_the_Mists/opennorthland.json",
+      "from": "open-northland",
+      "to": "The_Lake_of_the_Mists/"
+    }
+  ]
+}

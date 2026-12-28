@@ -1,0 +1,9 @@
+{
+  "steps": [
+    {
+      "take": "data/text/pol/hypertext/credits/palettes/font_white.pcx",
+      "from": "wonder-pl",
+      "to": "palettes/"
+    }
+  ]
+}

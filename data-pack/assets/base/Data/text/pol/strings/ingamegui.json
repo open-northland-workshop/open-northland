@@ -1,0 +1,9 @@
+{
+  "steps": [
+    {
+      "take": "data/text/pol/strings/ingamegui/**",
+      "from": "wonder-pl",
+      "to": "ingamegui/"
+    }
+  ]
+}

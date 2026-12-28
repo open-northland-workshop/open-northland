@@ -1,0 +1,9 @@
+{
+  "steps": [
+    {
+      "take": "CnModMaps/BLEKINY_NURT/**",
+      "from": "cnmod-1.3.2",
+      "to": "BLEKINY_NURT/"
+    }
+  ]
+}

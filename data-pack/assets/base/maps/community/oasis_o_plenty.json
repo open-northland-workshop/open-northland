@@ -1,0 +1,14 @@
+{
+  "steps": [
+    {
+      "take": "CnModMaps/oasis_o_plenty/**",
+      "from": "cnmod-1.3.2",
+      "to": "oasis_o_plenty/"
+    },
+    {
+      "take": "maps/oasis_o_plenty/opennorthland.json",
+      "from": "open-northland",
+      "to": "oasis_o_plenty/"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "steps": [
+    {
+      "take": "data/maps/singleplayer_02_06/map.dat",
+      "from": "northland-en",
+      "to": "singleplayer_02_06/"
+    },
+    {
+      "take": "data/maps/singleplayer_02_06/minimap/minimap.pcx",
+      "from": "northland-en",
+      "to": "singleplayer_02_06/minimap/"
+    },
+    {
+      "take": "data/maps/singleplayer_02_06/text/**",
+      "from": "northland-en",
+      "to": "singleplayer_02_06/text/",
+      "except": [
+        "eng/strings.cif"
+      ]
+    },
+    {
+      "take": "data/maps/singleplayer_02_06/text/eng/**",
+      "from": "northland-en",
+      "to": "singleplayer_02_06/text/rus/",
+      "except": [
+        "strings.cif",
+        "briefings/briefings.txt"
+      ]
+    },
+    {
+      "run": "map-text",
+      "take": "data/maps/singleplayer_02_06/map.cif",
+      "from": "northland-en",
+      "to": "singleplayer_02_06/"
+    },
+    {
+      "run": "strings-text",
+      "take": "data/maps/singleplayer_02_06/text/eng/strings.cif",
+      "from": "northland-en",
+      "to": "singleplayer_02_06/text/eng/"
+    },
+    {
+      "take": "maps/singleplayer_02_06/opennorthland.json",
+      "from": "open-northland",
+      "to": "singleplayer_02_06/"
+    }
+  ]
+}

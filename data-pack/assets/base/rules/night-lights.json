@@ -1,0 +1,8 @@
+{
+  "steps": [
+    {
+      "take": "rules/night-lights.json",
+      "from": "open-northland"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "steps": [
+    {
+      "take": "data/maps/singleplayer_01_04/map.dat",
+      "from": "asgard-pl",
+      "to": "singleplayer_01_04/"
+    },
+    {
+      "take": "data/maps/singleplayer_01_04/minimap/minimap.pcx",
+      "from": "asgard-pl",
+      "to": "singleplayer_01_04/minimap/"
+    },
+    {
+      "take": "data/maps/singleplayer_01_04/text/**",
+      "from": "asgard-pl",
+      "to": "singleplayer_01_04/text/",
+      "except": [
+        "pol/strings.cif"
+      ]
+    },
+    {
+      "run": "map-text",
+      "take": "data/maps/singleplayer_01_04/map.cif",
+      "from": "asgard-pl",
+      "to": "singleplayer_01_04/"
+    },
+    {
+      "run": "strings-text",
+      "take": "data/maps/singleplayer_01_04/text/pol/strings.cif",
+      "from": "asgard-pl",
+      "to": "singleplayer_01_04/text/pol/"
+    },
+    {
+      "take": "maps/singleplayer_01_04/opennorthland.json",
+      "from": "open-northland",
+      "to": "singleplayer_01_04/"
+    }
+  ]
+}

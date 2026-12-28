@@ -1,0 +1,9 @@
+{
+  "steps": [
+    {
+      "take": "voices/maps/community/StraznicyPolnocy_sub1/**",
+      "from": "open-northland-restricted-assets",
+      "to": "StraznicyPolnocy_sub1/"
+    }
+  ]
+}

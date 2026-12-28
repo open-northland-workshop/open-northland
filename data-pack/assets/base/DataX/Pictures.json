@@ -1,0 +1,9 @@
+{
+  "steps": [
+    {
+      "take": "DataX/Pictures/post00.bmp",
+      "from": "cnmod-1.3.2",
+      "to": "Pictures/"
+    }
+  ]
+}

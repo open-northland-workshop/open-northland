@@ -1,0 +1,38 @@
+{
+  "steps": [
+    {
+      "take": "Data/engine2d/bin/bobs/cr_hum_body_32.bmd",
+      "from": "cnmod-1.3.2",
+      "to": "cr_hum_body_32_variant235.bmd"
+    },
+    {
+      "frames": "cr_hum_body_32_variant235.bmd",
+      "take": "sprites/frank/cr_hum_body_32_variant235.bmd",
+      "from": "open-northland",
+      "map": [
+        "0-149 = 0-149",
+        "306-333 = 150-177",
+        "357-395 = 178-216",
+        "418-439 = 217-238",
+        "536-631 = 239-334"
+      ]
+    },
+    {
+      "take": "data/engine2d/bin/bobs/cr_hum_body_32_s.bmd",
+      "from": "wonder-pl",
+      "to": "cr_hum_body_32_s_variant235.bmd"
+    },
+    {
+      "frames": "cr_hum_body_32_s_variant235.bmd",
+      "take": "data/engine2d/bin/bobs/cr_hum_body_05_s.bmd",
+      "from": "wonder-pl",
+      "map": [
+        "0-149 = 0-149",
+        "306-320 = 306-320",
+        "357-395 = 357-395",
+        "418-439 = 418-439",
+        "536-631 = 536-631"
+      ]
+    }
+  ]
+}

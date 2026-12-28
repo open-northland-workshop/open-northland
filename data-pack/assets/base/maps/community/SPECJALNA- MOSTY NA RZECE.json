@@ -1,0 +1,9 @@
+{
+  "steps": [
+    {
+      "take": "CnModMaps/SPECJALNA- MOSTY NA RZECE/**",
+      "from": "cnmod-1.3.2",
+      "to": "SPECJALNA- MOSTY NA RZECE/"
+    }
+  ]
+}

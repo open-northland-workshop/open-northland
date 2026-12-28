@@ -1,0 +1,14 @@
+{
+  "steps": [
+    {
+      "take": "CnModMaps/Oczy_Weza/**",
+      "from": "cnmod-1.3.2",
+      "to": "Oczy_Weza/"
+    },
+    {
+      "take": "maps/Oczy_Weza/opennorthland.json",
+      "from": "open-northland",
+      "to": "Oczy_Weza/"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "steps": [
+    {
+      "take": "CnModMaps/Niezwykla Wyprawa/**",
+      "from": "cnmod-1.3.2",
+      "to": "Niezwykla Wyprawa/"
+    },
+    {
+      "take": "maps/Niezwykla Wyprawa/opennorthland.json",
+      "from": "open-northland",
+      "to": "Niezwykla Wyprawa/"
+    }
+  ]
+}

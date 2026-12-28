@@ -1,0 +1,39 @@
+{
+  "steps": [
+    {
+      "take": "data/engine2d/bin/bobs/cr_hum_head_51.bmd",
+      "from": "wonder-pl",
+      "to": "cr_hum_head_51_variant6.bmd"
+    },
+    {
+      "frames": "cr_hum_head_51_variant6.bmd",
+      "take": "data/engine2d/bin/bobs/cr_hum_head_51.bmd",
+      "from": "wonder-pl",
+      "map": [
+        "5418-5513 = 3044-3139"
+      ]
+    },
+    {
+      "frames": "cr_hum_head_51_variant6.bmd",
+      "take": "sprites/byzantine/cr_hum_head_51_variant6.bmd",
+      "from": "open-northland",
+      "map": [
+        "1487-1529 = 0-42",
+        "1568-1627 = 43-102",
+        "1647-1766 = 103-222",
+        "1787-1930 = 223-366",
+        "2948-3043 = 367-462",
+        "3524-3619 = 463-558",
+        "5226-5417 = 559-750"
+      ]
+    },
+    {
+      "frames": "cr_hum_head_51_variant6.bmd",
+      "take": "graphics/sprites/byzantine/cr_hum_head_51_variant6.bmd",
+      "from": "open-northland-restricted-assets",
+      "map": [
+        "3044-3139 = 0-95"
+      ]
+    }
+  ]
+}

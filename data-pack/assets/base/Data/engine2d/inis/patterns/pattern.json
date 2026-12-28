@@ -1,0 +1,20 @@
+{
+  "steps": [
+    {
+      "take": "data/engine2d/inis/patterns/pattern.cif",
+      "from": "wonder-pl"
+    },
+    {
+      "patch": "pattern.cif",
+      "sha256": "fec4264728ea061f558ccd6ea938c4224f3b56256eb3b156ca4fb6043903b367",
+      "why": "Add ground kinds and road skins, and mark block patterns seamless.",
+      "file": "pattern.add-grounds.patch"
+    },
+    {
+      "patch": "pattern.cif",
+      "sha256": "670823a61c95a114aab06997ecc3ed99040c6c68265b55fa35b7c9bc88a0efe7",
+      "why": "Repair the seams and edges of grounds.",
+      "file": "pattern.repair-grounds.patch"
+    }
+  ]
+}

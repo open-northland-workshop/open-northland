@@ -1,0 +1,62 @@
+{
+  "steps": [
+    {
+      "take": "CnModMaps/StraznicyPolnocy_sub2/**",
+      "from": "cnmod-1.3.2",
+      "to": "StraznicyPolnocy_sub2/"
+    },
+    {
+      "take": "maps/StraznicyPolnocy_sub2/opennorthland.json",
+      "from": "open-northland",
+      "to": "StraznicyPolnocy_sub2/"
+    },
+    {
+      "patch": "StraznicyPolnocy_sub2/text/eng/briefings/0500.hlt",
+      "sha256": "9e06569562e1a32948f69524344421228288949ba1d35d597adf3ad6624f4cef",
+      "why": "Speak a page the original leaves silent.",
+      "edits": [
+        "@ 4  insert: <onscreencallback:2000,500,0>"
+      ]
+    },
+    {
+      "patch": "StraznicyPolnocy_sub2/text/eng/briefings/0501.hlt",
+      "sha256": "746f074b1a8c99979cdbbb6ec0e7b09ef254878e511a59ac537afbc9b585ac97",
+      "why": "Speak a page the original leaves silent.",
+      "edits": [
+        "@ 5  insert: <onscreencallback:2000,501,0>"
+      ]
+    },
+    {
+      "patch": "StraznicyPolnocy_sub2/text/eng/briefings/0502.hlt",
+      "sha256": "62f20adcc504b221566669597617f66465b95eb03ca142dd3805d8697e4dbdee",
+      "why": "Speak a page the original leaves silent.",
+      "edits": [
+        "@ 4  insert: <onscreencallback:2000,502,0>"
+      ]
+    },
+    {
+      "patch": "StraznicyPolnocy_sub2/text/pol/briefings/0500.hlt",
+      "sha256": "9e06569562e1a32948f69524344421228288949ba1d35d597adf3ad6624f4cef",
+      "why": "Speak a page the original leaves silent.",
+      "edits": [
+        "@ 4  insert: <onscreencallback:2000,500,0>"
+      ]
+    },
+    {
+      "patch": "StraznicyPolnocy_sub2/text/pol/briefings/0501.hlt",
+      "sha256": "746f074b1a8c99979cdbbb6ec0e7b09ef254878e511a59ac537afbc9b585ac97",
+      "why": "Speak a page the original leaves silent.",
+      "edits": [
+        "@ 5  insert: <onscreencallback:2000,501,0>"
+      ]
+    },
+    {
+      "patch": "StraznicyPolnocy_sub2/text/pol/briefings/0502.hlt",
+      "sha256": "62f20adcc504b221566669597617f66465b95eb03ca142dd3805d8697e4dbdee",
+      "why": "Speak a page the original leaves silent.",
+      "edits": [
+        "@ 4  insert: <onscreencallback:2000,502,0>"
+      ]
+    }
+  ]
+}

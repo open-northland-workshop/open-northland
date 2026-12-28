@@ -1,0 +1,19 @@
+{
+  "steps": [
+    {
+      "run": "cultures1-sprites",
+      "take": "data_v/**",
+      "from": "cultures-1",
+      "with": {
+        "name": "c1_statues_2",
+        "frames": [
+          "maya_various 2 haus_maya -39 -44",
+          "maya_various 4 haus_maya -42 -89",
+          "maya_various 5 haus_maya -44 -88",
+          "maya_various 6 haus_maya -39 -88",
+          "missioncd 59 data_v/gg_system/palette.pcx -138 -177"
+        ]
+      }
+    }
+  ]
+}

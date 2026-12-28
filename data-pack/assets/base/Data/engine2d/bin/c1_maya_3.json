@@ -1,0 +1,19 @@
+{
+  "steps": [
+    {
+      "run": "cultures1-sprites",
+      "take": "data_v/**",
+      "from": "cultures-1",
+      "with": {
+        "name": "c1_maya_3",
+        "frames": [
+          "maya_cult 0 haus_maya -102 -151",
+          "maya_stock 0 haus_maya -108 -94",
+          "maya_tower 0 haus_maya -87 -153",
+          "maya_woodcutter 0 haus_maya -56 -142",
+          "missioncd 169 data_v/fhll_data/pictures/scout.pcx -189 -165"
+        ]
+      }
+    }
+  ]
+}

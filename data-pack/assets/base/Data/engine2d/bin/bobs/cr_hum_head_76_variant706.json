@@ -1,0 +1,25 @@
+{
+  "steps": [
+    {
+      "take": "data/engine2d/bin/bobs/cr_hum_head_76.bmd",
+      "from": "wonder-pl",
+      "to": "cr_hum_head_76_variant706.bmd"
+    },
+    {
+      "frames": "cr_hum_head_76_variant706.bmd",
+      "take": "sprites/egypt/cr_hum_head_76_variant706.bmd",
+      "from": "open-northland",
+      "map": [
+        "95-220 = 0-125",
+        "1487-1529 = 126-168",
+        "1568-1627 = 169-228",
+        "1647-1766 = 229-348",
+        "1787-1930 = 349-492",
+        "2660-2755 = 493-588",
+        "2948-3043 = 589-684",
+        "3524-3619 = 685-780",
+        "5226-5417 = 781-972"
+      ]
+    }
+  ]
+}

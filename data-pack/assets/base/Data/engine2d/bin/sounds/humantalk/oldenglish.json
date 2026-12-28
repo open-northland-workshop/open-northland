@@ -1,0 +1,9 @@
+{
+  "steps": [
+    {
+      "take": "data/engine2d/bin/sounds/humantalk/oldenglish/**",
+      "from": "wonder-pl",
+      "to": "oldenglish/"
+    }
+  ]
+}

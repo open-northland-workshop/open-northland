@@ -232,11 +232,10 @@ for (const [path, markdown] of filesAndContent) {
 }
 checkTicketCycles(ticketDependencies);
 
-const referenceFiles = await Promise.all(
-  repository
-    .filter((path) => ticketReferenceFile.test(path))
-    .map(async (path) => [path, await readFile(path, 'utf8')]),
-);
+// One after another: Windows allows a process 8192 open files, fewer than there are here.
+const referenceFiles = [];
+for (const path of repository)
+  if (ticketReferenceFile.test(path)) referenceFiles.push([path, await readFile(path, 'utf8')]);
 await checkTicketReferences([...filesAndContent, ...referenceFiles]);
 
 const packageJson = JSON.parse(await readFile(resolve(repoRoot, 'package.json'), 'utf8'));

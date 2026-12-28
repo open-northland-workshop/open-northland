@@ -1,0 +1,11 @@
+{
+  "steps": [
+    {
+      "take": [
+        "Data/engine2d/bin/bobs/cr_hum_body_32.bmd",
+        "Data/engine2d/bin/bobs/cr_hum_body_32_s.bmd"
+      ],
+      "from": "cnmod-1.3.2"
+    }
+  ]
+}

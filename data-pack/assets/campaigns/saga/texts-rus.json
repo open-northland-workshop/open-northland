@@ -1,0 +1,74 @@
+{
+  "steps": [
+    {
+      "take": "translations/campaigns/saga/maps/campaign_04_01/locales/rus/**",
+      "from": "open-northland-restricted-assets",
+      "to": "maps/campaign_04_01/locales/rus/"
+    },
+    {
+      "take": "translations/campaigns/saga/maps/campaign_04_01_sub1/locales/rus/**",
+      "from": "open-northland-restricted-assets",
+      "to": "maps/campaign_04_01_sub1/locales/rus/"
+    },
+    {
+      "take": "translations/campaigns/saga/maps/campaign_04_01_sub2/locales/rus/**",
+      "from": "open-northland-restricted-assets",
+      "to": "maps/campaign_04_01_sub2/locales/rus/"
+    },
+    {
+      "take": "translations/campaigns/saga/maps/campaign_04_01_sub3/locales/rus/**",
+      "from": "open-northland-restricted-assets",
+      "to": "maps/campaign_04_01_sub3/locales/rus/"
+    },
+    {
+      "take": "translations/campaigns/saga/maps/campaign_04_02/locales/rus/**",
+      "from": "open-northland-restricted-assets",
+      "to": "maps/campaign_04_02/locales/rus/"
+    },
+    {
+      "take": "translations/campaigns/saga/maps/campaign_04_02_sub1/locales/rus/**",
+      "from": "open-northland-restricted-assets",
+      "to": "maps/campaign_04_02_sub1/locales/rus/"
+    },
+    {
+      "take": "translations/campaigns/saga/maps/campaign_04_02_sub2/locales/rus/**",
+      "from": "open-northland-restricted-assets",
+      "to": "maps/campaign_04_02_sub2/locales/rus/"
+    },
+    {
+      "take": "translations/campaigns/saga/maps/campaign_04_03/locales/rus/**",
+      "from": "open-northland-restricted-assets",
+      "to": "maps/campaign_04_03/locales/rus/"
+    },
+    {
+      "take": "translations/campaigns/saga/maps/campaign_04_03_sub1/locales/rus/**",
+      "from": "open-northland-restricted-assets",
+      "to": "maps/campaign_04_03_sub1/locales/rus/"
+    },
+    {
+      "take": "translations/campaigns/saga/maps/campaign_04_04/locales/rus/**",
+      "from": "open-northland-restricted-assets",
+      "to": "maps/campaign_04_04/locales/rus/"
+    },
+    {
+      "take": "translations/campaigns/saga/maps/campaign_04_04_sub1/locales/rus/**",
+      "from": "open-northland-restricted-assets",
+      "to": "maps/campaign_04_04_sub1/locales/rus/"
+    },
+    {
+      "take": "translations/campaigns/saga/maps/campaign_04_04_sub2/locales/rus/**",
+      "from": "open-northland-restricted-assets",
+      "to": "maps/campaign_04_04_sub2/locales/rus/"
+    },
+    {
+      "take": "translations/campaigns/saga/maps/campaign_04_05/locales/rus/**",
+      "from": "open-northland-restricted-assets",
+      "to": "maps/campaign_04_05/locales/rus/"
+    },
+    {
+      "take": "translations/campaigns/saga/maps/campaign_04_05_sub1/locales/rus/**",
+      "from": "open-northland-restricted-assets",
+      "to": "maps/campaign_04_05_sub1/locales/rus/"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "steps": [
+    {
+      "take": "data/maps/campaign_01_03/**",
+      "from": "asgard-pl",
+      "to": "campaign_01_03/locales/pol/",
+      "except": [
+        "map.cif",
+        "map.dat"
+      ]
+    },
+    {
+      "take": [
+        "data/maps/campaign_01_03/map.cif",
+        "data/maps/campaign_01_03/map.dat"
+      ],
+      "from": "asgard-pl",
+      "to": "campaign_01_03/world/"
+    }
+  ]
+}

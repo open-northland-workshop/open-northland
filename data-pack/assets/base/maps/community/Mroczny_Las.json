@@ -1,0 +1,14 @@
+{
+  "steps": [
+    {
+      "take": "CnModMaps/Mroczny_Las/**",
+      "from": "cnmod-1.3.2",
+      "to": "Mroczny_Las/"
+    },
+    {
+      "take": "maps/Mroczny_Las/opennorthland.json",
+      "from": "open-northland",
+      "to": "Mroczny_Las/"
+    }
+  ]
+}

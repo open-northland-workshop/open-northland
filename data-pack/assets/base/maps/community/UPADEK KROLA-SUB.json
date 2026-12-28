@@ -1,0 +1,14 @@
+{
+  "steps": [
+    {
+      "take": "CnModMaps/UPADEK KROLA-SUB/**",
+      "from": "cnmod-1.3.2",
+      "to": "UPADEK KROLA-SUB/"
+    },
+    {
+      "take": "maps/UPADEK KROLA-SUB/opennorthland.json",
+      "from": "open-northland",
+      "to": "UPADEK KROLA-SUB/"
+    }
+  ]
+}

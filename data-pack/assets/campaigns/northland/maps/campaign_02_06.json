@@ -1,0 +1,46 @@
+{
+  "steps": [
+    {
+      "take": "data/maps/campaign_02_06/**",
+      "from": "northland-en",
+      "to": "campaign_02_06/locales/eng/",
+      "except": [
+        "map.cif",
+        "map.dat"
+      ]
+    },
+    {
+      "take": "data/maps/campaign_02_06/text/eng/**",
+      "from": "northland-en",
+      "to": "campaign_02_06/locales/rus/text/rus/",
+      "except": [
+        "strings.cif",
+        "briefings/briefings.txt"
+      ]
+    },
+    {
+      "take": [
+        "data/maps/campaign_02_06/map.cif",
+        "data/maps/campaign_02_06/map.dat"
+      ],
+      "from": "northland-en",
+      "to": "campaign_02_06/world/"
+    },
+    {
+      "patch": "campaign_02_06/locales/eng/text/eng/briefings/0050.hlt",
+      "sha256": "d33f69c6fe2aec4d169d119c7f768844fe78a12311073370bf7900a1f0526d3d",
+      "why": "Speak a page the original leaves silent.",
+      "edits": [
+        "@ 9  insert: <onscreencallback:2000,9050,0>"
+      ]
+    },
+    {
+      "patch": "campaign_02_06/locales/rus/text/rus/briefings/0050.hlt",
+      "sha256": "d33f69c6fe2aec4d169d119c7f768844fe78a12311073370bf7900a1f0526d3d",
+      "why": "Speak a page the original leaves silent.",
+      "edits": [
+        "@ 9  insert: <onscreencallback:2000,9050,0>"
+      ]
+    }
+  ]
+}

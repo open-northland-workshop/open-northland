@@ -1,0 +1,25 @@
+{
+  "steps": [
+    {
+      "take": "data/maps/multiplayer_103_special_militär/map.dat",
+      "from": "northland-en",
+      "to": "multiplayer_103_special_militar/"
+    },
+    {
+      "take": "data/maps/multiplayer_103_special_militär/minimap/minimap.pcx",
+      "from": "northland-en",
+      "to": "multiplayer_103_special_militar/minimap/"
+    },
+    {
+      "run": "map-text",
+      "take": "data/maps/multiplayer_103_special_militär/map.cif",
+      "from": "northland-en",
+      "to": "multiplayer_103_special_militar/"
+    },
+    {
+      "take": "maps/multiplayer_103_special_militar/opennorthland.json",
+      "from": "open-northland",
+      "to": "multiplayer_103_special_militar/"
+    }
+  ]
+}

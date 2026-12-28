@@ -1,0 +1,88 @@
+{
+  "steps": [
+    {
+      "run": "strings-text",
+      "take": "data/maps/campaign_02_07/text/eng/strings.cif",
+      "from": "northland-it",
+      "to": "campaign_02_07/locales/ita/text/ita/"
+    },
+    {
+      "patch": "campaign_02_07/locales/ita/text/ita/strings.ini",
+      "sha256": "d2279a59cdaacd3e6aaedf10abea847d754a8ed928d6b1d881696c07361ddab8",
+      "why": "Write the accents the original spells with an apostrophe, correct its errors and use the names of the game's Italian texts.",
+      "encoding": "cp1252",
+      "edits": [
+        "@ 15  chars 13-18: Tribù"
+      ]
+    },
+    {
+      "take": "data/maps/campaign_02_07/text/eng/**",
+      "from": "northland-en",
+      "to": "campaign_02_07/locales/ita/text/ita/",
+      "except": [
+        "briefings/briefings.txt",
+        "strings.cif"
+      ]
+    },
+    {
+      "take": "data/maps/campaign_02_07/text/eng/briefings/briefings.txt",
+      "from": "northland-it",
+      "to": "campaign_02_07/locales/ita/text/ita/briefings/"
+    },
+    {
+      "patch": "campaign_02_07/locales/ita/text/ita/briefings/briefings.txt",
+      "sha256": "45cb7fe016d000a55eff119d3ce70141f0b8b55c09f493700c40aa343d267b99",
+      "why": "Write the accents the original spells with an apostrophe, and correct its spelling.",
+      "encoding": "cp1252",
+      "edits": [
+        "@ 13  chars 202-205: può",
+        "@ 15  chars 15-16: è",
+        "@ 33  chars 51-52: è",
+        "@ 33  chars 126-136: difficoltà",
+        "@ 40  chars 4-14: profondità",
+        "@ 40  chars 86-87: è",
+        "@ 52  chars 138-145: quaggiù",
+        "@ 54  chars 33-34: è",
+        "@ 54  chars 50-54: così",
+        "@ 69  chars 4-14: profondità",
+        "@ 69  chars 129-130: è",
+        "@ 71  chars 238-242: così",
+        "@ 72  chars 8-12: sarà",
+        "@ 72  chars 98-101: può",
+        "@ 78  chars 4-5: è",
+        "@ 94  chars 201-205: sarà",
+        "@ 94  chars 243-246: già",
+        "@ 106  chars 127-128: è",
+        "@ 118  chars 124-125: è",
+        "@ 121  chars 23-24: è",
+        "@ 128  chars 30-31: è",
+        "@ 129  chars 25-31: Perché",
+        "@ 129  chars 140-147: è così",
+        "@ 129  chars 150-156: perché",
+        "@ 136  chars 43-44: è",
+        "@ 136  chars 205-212: opererà",
+        "@ 143  chars 43-44: è",
+        "@ 147  chars 43-44: è",
+        "@ 151  chars 43-44: è",
+        "@ 158  chars 27-30: Può",
+        "@ 158  chars 138-139: è",
+        "@ 166  chars 11-21: dimostrerà",
+        "@ 166  chars 35-39: sarà",
+        "@ 173  chars 11-21: dimostrerà",
+        "@ 173  chars 35-39: sarà",
+        "@ 177  chars 78-85: Suonerà",
+        "@ 199  chars 37-38: è",
+        "@ 199  chars 120-127: rimarrà",
+        "@ 207  chars 40-41: è",
+        "@ 207  chars 118-119: è",
+        "@ 207  chars 205-212: rimarrà",
+        "@ 215  chars 40-41: è",
+        "@ 215  chars 117-118: è",
+        "@ 215  chars 204-211: rimarrà",
+        "@ 223  chars 40-41: è",
+        "@ 223  chars 92-93: è",
+        "@ 223  chars 179-186: rimarrà"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "steps": [
+    {
+      "take": "Data/text/rus/strings/updates/update103.cif",
+      "from": "cnmod-1.3.2",
+      "to": "updates/"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "steps": [
+    {
+      "run": "cultures1-sprites",
+      "take": "data_v/**",
+      "from": "cultures-1",
+      "with": {
+        "name": "c1_maya_1",
+        "frames": [
+          "maya_various 3 haus_maya -82 -103",
+          "maya_farmer 0 haus_maya -81 -108",
+          "maya_fisher 0 haus_maya -88 -104",
+          "maya_goldminer 0 haus_maya -105 -150",
+          "maya_goldsmith 0 haus_maya -90 -167",
+          "maya_mili 0 haus_maya -102 -159"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "steps": [
+    {
+      "run": "cultures1-sprites",
+      "take": "data_v/**",
+      "from": "cultures-1",
+      "with": {
+        "name": "c1_viking_4",
+        "frames": [
+          "house_coatcutter_house 0 haus2 -99 -132",
+          "house_merchant_house 0 haus1 -105 -132",
+          "house_miller_house 0 haus2 -130 -211",
+          "house_potter_house 0 haus2 -100 -110",
+          "house_school_house 0 haus1 -96 -105",
+          "house_shepherd_house 0 haus1 -77 -148",
+          "house_craftsman_house 0 haus2 -98 -94"
+        ]
+      }
+    }
+  ]
+}

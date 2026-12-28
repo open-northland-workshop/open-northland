@@ -1,0 +1,9 @@
+{
+  "steps": [
+    {
+      "take": "data/engine2d/bin/bobs/cr_hum_body_32_s.bmd",
+      "from": "wonder-pl",
+      "to": "cr_hum_body_32_s_variant31.bmd"
+    }
+  ]
+}

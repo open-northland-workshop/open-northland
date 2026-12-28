@@ -1,0 +1,71 @@
+{
+  "steps": [
+    {
+      "take": "data/maps/campaign_01_10-sub/text/pol/strings.cif",
+      "from": "asgard-pl",
+      "to": "campaign_01_10_sub/locales/pol/text/pol/"
+    },
+    {
+      "take": [
+        "data/maps/campaign_01_10-sub/text/pol/briefings/0000.hlt",
+        "data/maps/campaign_01_10-sub/text/pol/briefings/0001.hlt",
+        "data/maps/campaign_01_10-sub/text/pol/briefings/0002.hlt",
+        "data/maps/campaign_01_10-sub/text/pol/briefings/0003.hlt",
+        "data/maps/campaign_01_10-sub/text/pol/briefings/0004.hlt",
+        "data/maps/campaign_01_10-sub/text/pol/briefings/0005.hlt",
+        "data/maps/campaign_01_10-sub/text/pol/briefings/0006.hlt",
+        "data/maps/campaign_01_10-sub/text/pol/briefings/0007.hlt",
+        "data/maps/campaign_01_10-sub/text/pol/briefings/0008.hlt",
+        "data/maps/campaign_01_10-sub/text/pol/briefings/0009.hlt",
+        "data/maps/campaign_01_10-sub/text/pol/briefings/0010.hlt",
+        "data/maps/campaign_01_10-sub/text/pol/briefings/0011.hlt",
+        "data/maps/campaign_01_10-sub/text/pol/briefings/0012.hlt",
+        "data/maps/campaign_01_10-sub/text/pol/briefings/0013.hlt",
+        "data/maps/campaign_01_10-sub/text/pol/briefings/0014.hlt",
+        "data/maps/campaign_01_10-sub/text/pol/briefings/0015.hlt",
+        "data/maps/campaign_01_10-sub/text/pol/briefings/0016.hlt",
+        "data/maps/campaign_01_10-sub/text/pol/briefings/0017.hlt",
+        "data/maps/campaign_01_10-sub/text/pol/briefings/0018.hlt",
+        "data/maps/campaign_01_10-sub/text/pol/briefings/0019.hlt",
+        "data/maps/campaign_01_10-sub/text/pol/briefings/briefings.txt"
+      ],
+      "from": "asgard-pl",
+      "to": "campaign_01_10_sub/locales/pol/text/pol/briefings/"
+    },
+    {
+      "take": [
+        "data/maps/campaign_01_01/text/pol/briefings/fonts/font10.fnt",
+        "data/maps/campaign_01_01/text/pol/briefings/fonts/font_10.fnt",
+        "data/maps/campaign_01_01/text/pol/briefings/fonts/fonthead16bld.fnt"
+      ],
+      "from": "asgard-pl",
+      "to": "campaign_01_10_sub/locales/pol/text/pol/briefings/fonts/"
+    },
+    {
+      "take": [
+        "data/maps/campaign_01_01/text/pol/briefings/graphics/hero_dead_f.pcx",
+        "data/maps/campaign_01_01/text/pol/briefings/graphics/people_dead_f.pcx"
+      ],
+      "from": "asgard-pl",
+      "to": "campaign_01_10_sub/locales/pol/text/pol/briefings/graphics/"
+    },
+    {
+      "take": "data/maps/campaign_01_01/text/pol/briefings/palettes/**",
+      "from": "asgard-pl",
+      "to": "campaign_01_10_sub/locales/pol/text/pol/briefings/palettes/"
+    },
+    {
+      "take": [
+        "data/maps/campaign_01_10-sub/map.cif",
+        "data/maps/campaign_01_10-sub/map.dat"
+      ],
+      "from": "asgard-pl",
+      "to": "campaign_01_10_sub/world/"
+    },
+    {
+      "take": "data/gui/fonts/font12.fnt",
+      "from": "asgard-pl",
+      "to": "campaign_01_10_sub/locales/pol/text/pol/briefings/fonts/"
+    }
+  ]
+}

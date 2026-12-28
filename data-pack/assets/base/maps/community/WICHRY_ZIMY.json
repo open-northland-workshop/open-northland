@@ -1,0 +1,14 @@
+{
+  "steps": [
+    {
+      "take": "CnModMaps/WICHRY_ZIMY/**",
+      "from": "cnmod-1.3.2",
+      "to": "WICHRY_ZIMY/"
+    },
+    {
+      "take": "maps/WICHRY_ZIMY/opennorthland.json",
+      "from": "open-northland",
+      "to": "WICHRY_ZIMY/"
+    }
+  ]
+}

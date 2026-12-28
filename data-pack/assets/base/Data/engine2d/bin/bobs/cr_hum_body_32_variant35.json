@@ -1,0 +1,25 @@
+{
+  "steps": [
+    {
+      "take": "data/engine2d/bin/bobs/cr_hum_body_32_s.bmd",
+      "from": "wonder-pl",
+      "to": "cr_hum_body_32_s_variant35.bmd"
+    },
+    {
+      "frames": "cr_hum_body_32_s_variant35.bmd",
+      "take": "data/engine2d/bin/bobs/cr_hum_body_05_s.bmd",
+      "from": "wonder-pl",
+      "map": [
+        "160-175 = 160-175",
+        "186-201 = 186-201",
+        "212-227 = 212-227",
+        "238-253 = 238-253",
+        "264-279 = 264-279",
+        "290-320 = 290-320",
+        "357-407 = 357-407",
+        "418-439 = 418-439",
+        "536-631 = 536-631"
+      ]
+    }
+  ]
+}

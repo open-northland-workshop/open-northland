@@ -1,0 +1,14 @@
+{
+  "steps": [
+    {
+      "take": "CnModMaps/WIELKA INWAZJA/**",
+      "from": "cnmod-1.3.2",
+      "to": "WIELKA INWAZJA/"
+    },
+    {
+      "take": "maps/WIELKA INWAZJA/opennorthland.json",
+      "from": "open-northland",
+      "to": "WIELKA INWAZJA/"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "steps": [
+    {
+      "take": "data/edit/randomgroups/**",
+      "from": "wonder-pl",
+      "to": "randomgroups/"
+    }
+  ]
+}

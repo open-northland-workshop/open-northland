@@ -1,0 +1,8 @@
+{
+  "steps": [
+    {
+      "take": "data/logic/tribetypes/tribetypes.cif",
+      "from": "wonder-pl"
+    }
+  ]
+}

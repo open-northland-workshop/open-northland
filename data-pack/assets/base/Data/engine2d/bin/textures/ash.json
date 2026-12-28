@@ -1,0 +1,15 @@
+{
+  "steps": [
+    {
+      "take": [
+        "graphics/grounds/text_ash_00.pcx",
+        "graphics/grounds/text_ash_01.pcx",
+        "graphics/grounds/text_ash_10.pcx",
+        "graphics/grounds/text_ash_11.pcx",
+        "graphics/grounds/tran_ash.pcx",
+        "graphics/grounds/tran_ash_a.pcx"
+      ],
+      "from": "open-northland-restricted-assets"
+    }
+  ]
+}

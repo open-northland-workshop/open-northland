@@ -1,0 +1,31 @@
+{
+  "steps": [
+    {
+      "take": "Data/logic/goodtypes.ini",
+      "from": "cnmod-1.3.2"
+    },
+    {
+      "patch": "goodtypes.ini",
+      "sha256": "dde54befc96d647621df6f62be8cc956f88a22190a68b02a0d6369472dea963c",
+      "why": "Make the short and long bow alternatives and toughen leather armor; a weapon does at least as much damage to leather as to a tunic.",
+      "edits": [
+        "@ 376  char 23 insert: \" 5\""
+      ]
+    },
+    {
+      "patch": "goodtypes.ini",
+      "sha256": "7e615606cc281b56f96f9957fa5232df3f7cb9fa7915c4ea59db170507a9d89a",
+      "why": "Brew potions with crockery where they took coins.",
+      "edits": [
+        "@ 87  word 2: 0",
+        "@ 305  word 2: 1",
+        "@ 435  word 5: 28",
+        "@ 444  words 8-9: 28",
+        "@ 453  word 5: 28",
+        "@ 462  words 8-9: 28",
+        "@ 471  word 5: 28",
+        "@ 480  words 8-9: 28"
+      ]
+    }
+  ]
+}

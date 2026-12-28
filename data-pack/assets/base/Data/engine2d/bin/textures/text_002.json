@@ -1,0 +1,8 @@
+{
+  "steps": [
+    {
+      "take": "data/engine2d/bin/textures/text_002.pcx",
+      "from": "wonder-pl"
+    }
+  ]
+}

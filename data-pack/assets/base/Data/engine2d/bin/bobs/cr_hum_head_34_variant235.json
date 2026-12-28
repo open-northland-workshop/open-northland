@@ -1,0 +1,43 @@
+{
+  "steps": [
+    {
+      "take": "data/engine2d/bin/bobs/cr_hum_head_34.bmd",
+      "from": "wonder-pl",
+      "to": "cr_hum_head_34_variant235.bmd"
+    },
+    {
+      "frames": "cr_hum_head_34_variant235.bmd",
+      "take": "data/engine2d/bin/bobs/cr_hum_head_34.bmd",
+      "from": "wonder-pl",
+      "map": [
+        "564 = 468",
+        "576 = 1217",
+        "579-580 = 483-484",
+        "581 = 1222",
+        "585-586 = 489-490",
+        "591-592 = 495-496",
+        "601 = 505",
+        "623 = 527"
+      ]
+    },
+    {
+      "frames": "cr_hum_head_34_variant235.bmd",
+      "take": "sprites/frank/cr_hum_head_34_variant235.bmd",
+      "from": "open-northland",
+      "map": [
+        "0-149 = 0-149",
+        "306-333 = 150-177",
+        "357-395 = 178-216",
+        "418-439 = 217-238",
+        "536-563 = 239-266",
+        "565-575 = 267-277",
+        "577-578 = 278-279",
+        "582-584 = 280-282",
+        "587-590 = 283-286",
+        "593-600 = 287-294",
+        "602-622 = 295-315",
+        "624-631 = 316-323"
+      ]
+    }
+  ]
+}

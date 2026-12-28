@@ -1,0 +1,36 @@
+{
+  "steps": [
+    {
+      "take": "data/maps/tutorial_006/text/eng/**",
+      "from": "northland-en",
+      "to": "tutorial_006/text/ita/",
+      "except": [
+        "briefings/briefings.txt",
+        "strings.cif"
+      ]
+    },
+    {
+      "run": "strings-text",
+      "take": "data/maps/tutorial_006/text/eng/strings.cif",
+      "from": "northland-it",
+      "to": "tutorial_006/text/ita/"
+    },
+    {
+      "patch": "tutorial_006/text/ita/strings.ini",
+      "sha256": "679dcd6683cd1b241d1a9febdd74b3896252a7beaa9a684d8ed6fa4e7e14b9a0",
+      "why": "Write the accents the original spells with an apostrophe, correct its errors and use the names of the game's Italian texts.",
+      "encoding": "cp1252",
+      "edits": [
+        "@ 5  word 3: Equipaggia",
+        "@ 5  word 5: soldati",
+        "@ 5  words 11-14: con archi lunghi",
+        "@ 5  chars 78-89 delete",
+        "@ 5  words 19-20: spade corte",
+        "@ 9  word 7: risolvere il conflitto con",
+        "@ 16  chars 77-82: unità",
+        "@ 16  chars 96-98: dà",
+        "@ 16  chars 148-153: tribù"
+      ]
+    }
+  ]
+}

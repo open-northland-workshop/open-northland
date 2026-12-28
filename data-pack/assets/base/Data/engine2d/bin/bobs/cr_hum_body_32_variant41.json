@@ -1,0 +1,18 @@
+{
+  "steps": [
+    {
+      "take": "data/engine2d/bin/bobs/cr_hum_body_32_s.bmd",
+      "from": "wonder-pl",
+      "to": "cr_hum_body_32_s_variant41.bmd"
+    },
+    {
+      "frames": "cr_hum_body_32_s_variant41.bmd",
+      "take": "data/engine2d/bin/bobs/cr_hum_body_05_s.bmd",
+      "from": "wonder-pl",
+      "map": [
+        "1441-1475 = 1441-1475",
+        "1495-1515 = 1495-1515"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "steps": [
+    {
+      "take": "voices/attack-alerts/**",
+      "from": "open-northland-restricted-assets",
+      "to": "attack-alerts/"
+    }
+  ]
+}

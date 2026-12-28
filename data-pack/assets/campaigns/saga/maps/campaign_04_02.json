@@ -1,0 +1,330 @@
+{
+  "steps": [
+    {
+      "take": "data/maps/_campaign_04_02/text/ger/strings.cif",
+      "from": "saga-de",
+      "to": "campaign_04_02/locales/ger/text/ger/"
+    },
+    {
+      "take": [
+        "data/maps/_campaign_04_02/text/ger/briefings/0000.hlt",
+        "data/maps/_campaign_04_02/text/ger/briefings/0001.hlt",
+        "data/maps/_campaign_04_02/text/ger/briefings/0003.hlt",
+        "data/maps/_campaign_04_02/text/ger/briefings/0004.hlt",
+        "data/maps/_campaign_04_02/text/ger/briefings/0005.hlt",
+        "data/maps/_campaign_04_02/text/ger/briefings/0006.hlt",
+        "data/maps/_campaign_04_02/text/ger/briefings/0007.hlt",
+        "data/maps/_campaign_04_02/text/ger/briefings/0008.hlt",
+        "data/maps/_campaign_04_02/text/ger/briefings/0009.hlt",
+        "data/maps/_campaign_04_02/text/ger/briefings/0010.hlt",
+        "data/maps/_campaign_04_02/text/ger/briefings/0011.hlt",
+        "data/maps/_campaign_04_02/text/ger/briefings/0012.hlt",
+        "data/maps/_campaign_04_02/text/ger/briefings/0013.hlt",
+        "data/maps/_campaign_04_02/text/ger/briefings/0014.hlt",
+        "data/maps/_campaign_04_02/text/ger/briefings/0015.hlt",
+        "data/maps/_campaign_04_02/text/ger/briefings/0016.hlt",
+        "data/maps/_campaign_04_02/text/ger/briefings/0017.hlt",
+        "data/maps/_campaign_04_02/text/ger/briefings/0018.hlt",
+        "data/maps/_campaign_04_02/text/ger/briefings/0300.hlt",
+        "data/maps/_campaign_04_02/text/ger/briefings/briefings.txt",
+        "data/maps/_campaign_04_02/text/ger/briefings/0050.hlt"
+      ],
+      "from": "saga-de",
+      "to": "campaign_04_02/locales/ger/text/ger/briefings/"
+    },
+    {
+      "take": [
+        "data/maps/_campaign_04_02/text/ger/briefings/graphics/2_1.pcx",
+        "data/maps/_campaign_04_02/text/ger/briefings/graphics/2_2.pcx"
+      ],
+      "from": "saga-de",
+      "to": "campaign_04_02/locales/ger/text/ger/briefings/graphics/"
+    },
+    {
+      "take": [
+        "data/maps/_campaign_04_02/text/ger/briefings/0000.hlt",
+        "data/maps/_campaign_04_02/text/ger/briefings/0001.hlt",
+        "data/maps/_campaign_04_02/text/ger/briefings/0003.hlt",
+        "data/maps/_campaign_04_02/text/ger/briefings/0004.hlt",
+        "data/maps/_campaign_04_02/text/ger/briefings/0005.hlt",
+        "data/maps/_campaign_04_02/text/ger/briefings/0006.hlt",
+        "data/maps/_campaign_04_02/text/ger/briefings/0007.hlt",
+        "data/maps/_campaign_04_02/text/ger/briefings/0008.hlt",
+        "data/maps/_campaign_04_02/text/ger/briefings/0009.hlt",
+        "data/maps/_campaign_04_02/text/ger/briefings/0010.hlt",
+        "data/maps/_campaign_04_02/text/ger/briefings/0011.hlt",
+        "data/maps/_campaign_04_02/text/ger/briefings/0012.hlt",
+        "data/maps/_campaign_04_02/text/ger/briefings/0013.hlt",
+        "data/maps/_campaign_04_02/text/ger/briefings/0014.hlt",
+        "data/maps/_campaign_04_02/text/ger/briefings/0015.hlt",
+        "data/maps/_campaign_04_02/text/ger/briefings/0016.hlt",
+        "data/maps/_campaign_04_02/text/ger/briefings/0017.hlt",
+        "data/maps/_campaign_04_02/text/ger/briefings/0018.hlt",
+        "data/maps/_campaign_04_02/text/ger/briefings/0300.hlt",
+        "data/maps/_campaign_04_02/text/ger/briefings/0050.hlt"
+      ],
+      "from": "saga-de",
+      "to": "campaign_04_02/locales/rus/text/rus/briefings/"
+    },
+    {
+      "take": [
+        "data/maps/_campaign_04_02/text/ger/briefings/graphics/2_1.pcx",
+        "data/maps/_campaign_04_02/text/ger/briefings/graphics/2_2.pcx"
+      ],
+      "from": "saga-de",
+      "to": "campaign_04_02/locales/rus/text/rus/briefings/graphics/"
+    },
+    {
+      "take": [
+        "data/maps/_campaign_04_02/text/ger/briefings/0000.hlt",
+        "data/maps/_campaign_04_02/text/ger/briefings/0001.hlt",
+        "data/maps/_campaign_04_02/text/ger/briefings/0003.hlt",
+        "data/maps/_campaign_04_02/text/ger/briefings/0004.hlt",
+        "data/maps/_campaign_04_02/text/ger/briefings/0005.hlt",
+        "data/maps/_campaign_04_02/text/ger/briefings/0006.hlt",
+        "data/maps/_campaign_04_02/text/ger/briefings/0007.hlt",
+        "data/maps/_campaign_04_02/text/ger/briefings/0008.hlt",
+        "data/maps/_campaign_04_02/text/ger/briefings/0009.hlt",
+        "data/maps/_campaign_04_02/text/ger/briefings/0010.hlt",
+        "data/maps/_campaign_04_02/text/ger/briefings/0011.hlt",
+        "data/maps/_campaign_04_02/text/ger/briefings/0012.hlt",
+        "data/maps/_campaign_04_02/text/ger/briefings/0013.hlt",
+        "data/maps/_campaign_04_02/text/ger/briefings/0014.hlt",
+        "data/maps/_campaign_04_02/text/ger/briefings/0015.hlt",
+        "data/maps/_campaign_04_02/text/ger/briefings/0016.hlt",
+        "data/maps/_campaign_04_02/text/ger/briefings/0017.hlt",
+        "data/maps/_campaign_04_02/text/ger/briefings/0018.hlt",
+        "data/maps/_campaign_04_02/text/ger/briefings/0300.hlt",
+        "data/maps/_campaign_04_02/text/ger/briefings/0050.hlt"
+      ],
+      "from": "saga-de",
+      "to": "campaign_04_02/locales/eng/text/eng/briefings/"
+    },
+    {
+      "take": [
+        "data/maps/_campaign_04_02/text/ger/briefings/graphics/2_1.pcx",
+        "data/maps/_campaign_04_02/text/ger/briefings/graphics/2_2.pcx"
+      ],
+      "from": "saga-de",
+      "to": "campaign_04_02/locales/eng/text/eng/briefings/graphics/"
+    },
+    {
+      "take": [
+        "data/maps/_campaign_04_02/text/ger/briefings/0000.hlt",
+        "data/maps/_campaign_04_02/text/ger/briefings/0001.hlt",
+        "data/maps/_campaign_04_02/text/ger/briefings/0003.hlt",
+        "data/maps/_campaign_04_02/text/ger/briefings/0004.hlt",
+        "data/maps/_campaign_04_02/text/ger/briefings/0005.hlt",
+        "data/maps/_campaign_04_02/text/ger/briefings/0006.hlt",
+        "data/maps/_campaign_04_02/text/ger/briefings/0007.hlt",
+        "data/maps/_campaign_04_02/text/ger/briefings/0008.hlt",
+        "data/maps/_campaign_04_02/text/ger/briefings/0009.hlt",
+        "data/maps/_campaign_04_02/text/ger/briefings/0010.hlt",
+        "data/maps/_campaign_04_02/text/ger/briefings/0011.hlt",
+        "data/maps/_campaign_04_02/text/ger/briefings/0012.hlt",
+        "data/maps/_campaign_04_02/text/ger/briefings/0013.hlt",
+        "data/maps/_campaign_04_02/text/ger/briefings/0014.hlt",
+        "data/maps/_campaign_04_02/text/ger/briefings/0015.hlt",
+        "data/maps/_campaign_04_02/text/ger/briefings/0016.hlt",
+        "data/maps/_campaign_04_02/text/ger/briefings/0017.hlt",
+        "data/maps/_campaign_04_02/text/ger/briefings/0018.hlt",
+        "data/maps/_campaign_04_02/text/ger/briefings/0300.hlt",
+        "data/maps/_campaign_04_02/text/ger/briefings/0050.hlt"
+      ],
+      "from": "saga-de",
+      "to": "campaign_04_02/locales/pol/text/pol/briefings/"
+    },
+    {
+      "take": [
+        "data/maps/_campaign_04_02/text/ger/briefings/graphics/2_1.pcx",
+        "data/maps/_campaign_04_02/text/ger/briefings/graphics/2_2.pcx"
+      ],
+      "from": "saga-de",
+      "to": "campaign_04_02/locales/pol/text/pol/briefings/graphics/"
+    },
+    {
+      "take": [
+        "data/maps/_campaign_04_01/text/ger/briefings/0002.hlt",
+        "data/maps/_campaign_04_01/text/ger/briefings/0019.hlt",
+        "data/maps/_campaign_04_01/text/ger/briefings/0020.hlt",
+        "data/maps/_campaign_04_01/text/ger/briefings/0100.hlt",
+        "data/maps/_campaign_04_01/text/ger/briefings/0200.hlt"
+      ],
+      "from": "saga-de",
+      "to": "campaign_04_02/locales/ger/text/ger/briefings/"
+    },
+    {
+      "take": [
+        "data/maps/_campaign_04_01/text/ger/briefings/fonts/font10.fnt",
+        "data/maps/_campaign_04_01/text/ger/briefings/fonts/font12.fnt",
+        "data/maps/_campaign_04_01/text/ger/briefings/fonts/fonthead16bld.fnt"
+      ],
+      "from": "saga-de",
+      "to": "campaign_04_02/locales/ger/text/ger/briefings/fonts/"
+    },
+    {
+      "take": [
+        "data/maps/_campaign_04_01/text/ger/briefings/graphics/hero_dead_f.pcx",
+        "data/maps/_campaign_04_01/text/ger/briefings/graphics/people_dead_f.pcx"
+      ],
+      "from": "saga-de",
+      "to": "campaign_04_02/locales/ger/text/ger/briefings/graphics/"
+    },
+    {
+      "take": [
+        "data/maps/_campaign_04_01/text/ger/briefings/palettes/font_dark.pcx",
+        "data/maps/_campaign_04_01/text/ger/briefings/palettes/pal_white.bmp"
+      ],
+      "from": "saga-de",
+      "to": "campaign_04_02/locales/ger/text/ger/briefings/palettes/"
+    },
+    {
+      "take": [
+        "data/maps/_campaign_04_01/text/ger/briefings/0002.hlt",
+        "data/maps/_campaign_04_01/text/ger/briefings/0019.hlt",
+        "data/maps/_campaign_04_01/text/ger/briefings/0020.hlt",
+        "data/maps/_campaign_04_01/text/ger/briefings/0100.hlt",
+        "data/maps/_campaign_04_01/text/ger/briefings/0200.hlt"
+      ],
+      "from": "saga-de",
+      "to": "campaign_04_02/locales/eng/text/eng/briefings/"
+    },
+    {
+      "take": [
+        "data/maps/_campaign_04_01/text/ger/briefings/fonts/font10.fnt",
+        "data/maps/_campaign_04_01/text/ger/briefings/fonts/font12.fnt",
+        "data/maps/_campaign_04_01/text/ger/briefings/fonts/fonthead16bld.fnt"
+      ],
+      "from": "saga-de",
+      "to": "campaign_04_02/locales/eng/text/eng/briefings/fonts/"
+    },
+    {
+      "take": [
+        "data/maps/_campaign_04_01/text/ger/briefings/graphics/hero_dead_f.pcx",
+        "data/maps/_campaign_04_01/text/ger/briefings/graphics/people_dead_f.pcx"
+      ],
+      "from": "saga-de",
+      "to": "campaign_04_02/locales/eng/text/eng/briefings/graphics/"
+    },
+    {
+      "take": [
+        "data/maps/_campaign_04_01/text/ger/briefings/palettes/font_dark.pcx",
+        "data/maps/_campaign_04_01/text/ger/briefings/palettes/pal_white.bmp"
+      ],
+      "from": "saga-de",
+      "to": "campaign_04_02/locales/eng/text/eng/briefings/palettes/"
+    },
+    {
+      "take": [
+        "data/maps/_campaign_04_01/text/ger/briefings/0002.hlt",
+        "data/maps/_campaign_04_01/text/ger/briefings/0019.hlt",
+        "data/maps/_campaign_04_01/text/ger/briefings/0020.hlt",
+        "data/maps/_campaign_04_01/text/ger/briefings/0100.hlt",
+        "data/maps/_campaign_04_01/text/ger/briefings/0200.hlt"
+      ],
+      "from": "saga-de",
+      "to": "campaign_04_02/locales/pol/text/pol/briefings/"
+    },
+    {
+      "take": [
+        "data/maps/_campaign_04_01/text/ger/briefings/fonts/font10.fnt",
+        "data/maps/_campaign_04_01/text/ger/briefings/fonts/font12.fnt",
+        "data/maps/_campaign_04_01/text/ger/briefings/fonts/fonthead16bld.fnt"
+      ],
+      "from": "saga-de",
+      "to": "campaign_04_02/locales/pol/text/pol/briefings/fonts/"
+    },
+    {
+      "take": [
+        "data/maps/_campaign_04_01/text/ger/briefings/graphics/hero_dead_f.pcx",
+        "data/maps/_campaign_04_01/text/ger/briefings/graphics/people_dead_f.pcx"
+      ],
+      "from": "saga-de",
+      "to": "campaign_04_02/locales/pol/text/pol/briefings/graphics/"
+    },
+    {
+      "take": [
+        "data/maps/_campaign_04_01/text/ger/briefings/palettes/font_dark.pcx",
+        "data/maps/_campaign_04_01/text/ger/briefings/palettes/pal_white.bmp"
+      ],
+      "from": "saga-de",
+      "to": "campaign_04_02/locales/pol/text/pol/briefings/palettes/"
+    },
+    {
+      "take": [
+        "data/maps/_campaign_04_01/text/ger/briefings/0002.hlt",
+        "data/maps/_campaign_04_01/text/ger/briefings/0019.hlt",
+        "data/maps/_campaign_04_01/text/ger/briefings/0020.hlt",
+        "data/maps/_campaign_04_01/text/ger/briefings/0100.hlt",
+        "data/maps/_campaign_04_01/text/ger/briefings/0200.hlt"
+      ],
+      "from": "saga-de",
+      "to": "campaign_04_02/locales/rus/text/rus/briefings/"
+    },
+    {
+      "take": [
+        "data/maps/_campaign_04_01/text/ger/briefings/fonts/font10.fnt",
+        "data/maps/_campaign_04_01/text/ger/briefings/fonts/font12.fnt",
+        "data/maps/_campaign_04_01/text/ger/briefings/fonts/fonthead16bld.fnt"
+      ],
+      "from": "saga-de",
+      "to": "campaign_04_02/locales/rus/text/rus/briefings/fonts/"
+    },
+    {
+      "take": [
+        "data/maps/_campaign_04_01/text/ger/briefings/graphics/hero_dead_f.pcx",
+        "data/maps/_campaign_04_01/text/ger/briefings/graphics/people_dead_f.pcx"
+      ],
+      "from": "saga-de",
+      "to": "campaign_04_02/locales/rus/text/rus/briefings/graphics/"
+    },
+    {
+      "take": [
+        "data/maps/_campaign_04_01/text/ger/briefings/palettes/font_dark.pcx",
+        "data/maps/_campaign_04_01/text/ger/briefings/palettes/pal_white.bmp"
+      ],
+      "from": "saga-de",
+      "to": "campaign_04_02/locales/rus/text/rus/briefings/palettes/"
+    },
+    {
+      "take": [
+        "data/maps/_campaign_04_02/map.cif",
+        "data/maps/_campaign_04_02/map.dat"
+      ],
+      "from": "saga-de",
+      "to": "campaign_04_02/world/"
+    },
+    {
+      "patch": "campaign_04_02/locales/eng/text/eng/briefings/0050.hlt",
+      "sha256": "ee519b542285bf571ad8ef639eac20d5d4b359526113d9df05517a7945459ebe",
+      "why": "Speak a page the original leaves silent.",
+      "edits": [
+        "@ 9  insert: <onscreencallback:2000,9050,0>"
+      ]
+    },
+    {
+      "patch": "campaign_04_02/locales/ger/text/ger/briefings/0050.hlt",
+      "sha256": "ee519b542285bf571ad8ef639eac20d5d4b359526113d9df05517a7945459ebe",
+      "why": "Speak a page the original leaves silent.",
+      "edits": [
+        "@ 9  insert: <onscreencallback:2000,9050,0>"
+      ]
+    },
+    {
+      "patch": "campaign_04_02/locales/pol/text/pol/briefings/0050.hlt",
+      "sha256": "ee519b542285bf571ad8ef639eac20d5d4b359526113d9df05517a7945459ebe",
+      "why": "Speak a page the original leaves silent.",
+      "edits": [
+        "@ 9  insert: <onscreencallback:2000,9050,0>"
+      ]
+    },
+    {
+      "patch": "campaign_04_02/locales/rus/text/rus/briefings/0050.hlt",
+      "sha256": "ee519b542285bf571ad8ef639eac20d5d4b359526113d9df05517a7945459ebe",
+      "why": "Speak a page the original leaves silent.",
+      "edits": [
+        "@ 9  insert: <onscreencallback:2000,9050,0>"
+      ]
+    }
+  ]
+}

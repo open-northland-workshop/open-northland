@@ -1,0 +1,22 @@
+{
+  "steps": [
+    {
+      "take": "data/maps/campaign_01_11/sfx/pol/0021.wav",
+      "from": "asgard-pl",
+      "to": "campaign_01_11/locales/pol/sfx/pol/"
+    },
+    {
+      "take": "data/maps/campaign_01_11/text/**",
+      "from": "asgard-pl",
+      "to": "campaign_01_11/locales/pol/text/"
+    },
+    {
+      "take": [
+        "data/maps/campaign_01_11/map.cif",
+        "data/maps/campaign_01_11/map.dat"
+      ],
+      "from": "asgard-pl",
+      "to": "campaign_01_11/world/"
+    }
+  ]
+}

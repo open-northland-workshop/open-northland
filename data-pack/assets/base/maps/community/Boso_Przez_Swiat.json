@@ -1,0 +1,14 @@
+{
+  "steps": [
+    {
+      "take": "CnModMaps/Boso_Przez_Swiat/**",
+      "from": "cnmod-1.3.2",
+      "to": "Boso_Przez_Swiat/"
+    },
+    {
+      "take": "maps/Boso_Przez_Swiat/opennorthland.json",
+      "from": "open-northland",
+      "to": "Boso_Przez_Swiat/"
+    }
+  ]
+}

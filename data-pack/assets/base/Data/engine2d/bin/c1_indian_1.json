@@ -1,0 +1,20 @@
+{
+  "steps": [
+    {
+      "run": "cultures1-sprites",
+      "take": "data_v/**",
+      "from": "cultures-1",
+      "with": {
+        "name": "c1_indian_1",
+        "frames": [
+          "indians_berrycollector_tent 0 haus_indians -84 -101",
+          "indians_fisher_tent 0 haus_indians -76 -109",
+          "indians_tent01 0 haus_indians -79 -122",
+          "indians_home_house 0 haus_indians -75 -121",
+          "indians_hunter_tent 0 haus_indians -79 -110",
+          "indians_stock_tent 0 haus_indians -68 -101"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "steps": [
+    {
+      "take": "data/engine2d/bin/palettes/goods/goods_furniture.pcx",
+      "from": "wonder-pl"
+    }
+  ]
+}

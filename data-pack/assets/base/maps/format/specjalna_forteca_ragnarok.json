@@ -1,0 +1,8 @@
+{
+  "steps": [
+    {
+      "take": "maps/maps/format/specjalna_forteca_ragnarok.zip",
+      "from": "open-northland-restricted-assets"
+    }
+  ]
+}

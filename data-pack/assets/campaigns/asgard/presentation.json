@@ -1,0 +1,32 @@
+{
+  "steps": [
+    {
+      "run": "campaign-pictures",
+      "take": "data/gui/**",
+      "from": "asgard-pl",
+      "to": "presentation/",
+      "with": {
+        "library": "data/gui/lang/pol/bobs/ls_menu_logos.bmd",
+        "palette": "data/gui/palettes/campaignmap.pcx",
+        "frames": {
+          "map": 2,
+          "logo-pol": 0
+        },
+        "routes": {
+          "mode": "segments",
+          "frames": [
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ]
+        }
+      }
+    }
+  ]
+}

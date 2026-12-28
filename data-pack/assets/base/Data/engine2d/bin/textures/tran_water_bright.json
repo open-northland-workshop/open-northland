@@ -1,0 +1,8 @@
+{
+  "steps": [
+    {
+      "take": "Data/engine2d/bin/textures/tran_water_bright.pcx",
+      "from": "cnmod-1.3.2"
+    }
+  ]
+}

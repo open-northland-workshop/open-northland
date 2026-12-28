@@ -1,0 +1,20 @@
+{
+  "steps": [
+    {
+      "take": [
+        "data/text/pol/hypertext/history/index.hlt",
+        "data/text/pol/hypertext/history/mythology.txt",
+        "data/text/pol/hypertext/history/mythology_00.hlt",
+        "data/text/pol/hypertext/history/mythology_01.hlt",
+        "data/text/pol/hypertext/history/mythology_02.hlt",
+        "data/text/pol/hypertext/history/mythology_03.hlt",
+        "data/text/pol/hypertext/history/mythology_04.hlt",
+        "data/text/pol/hypertext/history/mythology_05.hlt",
+        "data/text/pol/hypertext/history/mythology_06.hlt",
+        "data/text/pol/hypertext/history/mythology_07.hlt"
+      ],
+      "from": "wonder-pl",
+      "to": "history/"
+    }
+  ]
+}

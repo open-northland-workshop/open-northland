@@ -1,0 +1,8 @@
+{
+  "steps": [
+    {
+      "take": "data/engine2d/bin/palettes/misc/vertexcolors.pcx",
+      "from": "wonder-pl"
+    }
+  ]
+}

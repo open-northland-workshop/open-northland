@@ -1,0 +1,104 @@
+{
+  "steps": [
+    {
+      "run": "strings-text",
+      "take": "data/maps/campaign_02_04/text/eng/strings.cif",
+      "from": "northland-it",
+      "to": "campaign_02_04/locales/ita/text/ita/"
+    },
+    {
+      "patch": "campaign_02_04/locales/ita/text/ita/strings.ini",
+      "sha256": "44fafc941ba300a570db6114578f22ad6571b9def8201a6afeb6cf8e4304c28f",
+      "why": "Write the accents the original spells with an apostrophe, correct its errors and use the names of the game's Italian texts.",
+      "encoding": "cp1252",
+      "edits": [
+        "@ 9  chars 63-67: così",
+        "@ 11  chars 46-50: così",
+        "@ 13  chars 30-35: unità",
+        "@ 14  chars 71-81: neutralità",
+        "@ 16  chars 52-57: unità",
+        "@ 17  chars 47-51: così",
+        "@ 18  chars 42-46: così",
+        "@ 19  chars 13-18: Tribù",
+        "@ 39  chars 53-54: è"
+      ]
+    },
+    {
+      "take": "data/maps/campaign_02_04/text/eng/**",
+      "from": "northland-en",
+      "to": "campaign_02_04/locales/ita/text/ita/",
+      "except": [
+        "briefings/briefings.txt",
+        "strings.cif"
+      ]
+    },
+    {
+      "take": "data/maps/campaign_02_04/text/eng/briefings/briefings.txt",
+      "from": "northland-it",
+      "to": "campaign_02_04/locales/ita/text/ita/briefings/"
+    },
+    {
+      "patch": "campaign_02_04/locales/ita/text/ita/briefings/briefings.txt",
+      "sha256": "cc078eac13de0d1b222733108fa6347094e0c9d731708ca8a6c064c1038d7cad",
+      "why": "Write the accents the original spells with an apostrophe, and correct its spelling.",
+      "encoding": "cp1252",
+      "edits": [
+        "@ 7  chars 243-244: è",
+        "@ 7  chars 307-310: più",
+        "@ 9  chars 46-50: così",
+        "@ 10  chars 3-4: è",
+        "@ 16  chars 136-137: è",
+        "@ 16  chars 172-176: così",
+        "@ 16  chars 191-192: è",
+        "@ 29  chars 1-7: Perciò",
+        "@ 31  chars 75-83: oscurità",
+        "@ 35  chars 1-2: È",
+        "@ 35  chars 43-44: è",
+        "@ 43  chars 90-95: città",
+        "@ 43  chars 135-139: sarà",
+        "@ 46  chars 22-26: così",
+        "@ 46  chars 69-75: carità",
+        "@ 57  chars 38-49: autenticità",
+        "@ 58  chars 145-148: più",
+        "@ 61  chars 3-4: è",
+        "@ 61  chars 59-62: può",
+        "@ 63  chars 28-35: porterà",
+        "@ 72  chars 49-52: può",
+        "@ 72  chars 80-81: è",
+        "@ 72  chars 124-127: può",
+        "@ 86  chars 65-66: è",
+        "@ 93  chars 108-112: così",
+        "@ 93  chars 217-221: così",
+        "@ 93  chars 301-302: è",
+        "@ 93  chars 470-474: così",
+        "@ 94  chars 4-7: più",
+        "@ 94  chars 28-31: più",
+        "@ 102  chars 32-35: più",
+        "@ 102  chars 85-88: più",
+        "@ 110  chars 1-2: È",
+        "@ 113  chars 37-41: sarà",
+        "@ 129  chars 120-126: perché",
+        "@ 138  chars 48-49: è",
+        "@ 144  chars 115-116: è",
+        "@ 154  chars 56-57: è",
+        "@ 166  chars 119-122: più",
+        "@ 172  chars 95-98: più",
+        "@ 178  chars 29-30: è",
+        "@ 189  chars 37-38: è",
+        "@ 189  chars 120-127: rimarrà",
+        "@ 197  chars 40-41: è",
+        "@ 197  chars 108-109: è",
+        "@ 197  chars 199-206: rimarrà",
+        "@ 205  chars 40-41: è",
+        "@ 205  chars 118-119: è",
+        "@ 205  chars 205-212: rimarrà",
+        "@ 213  chars 40-41: è",
+        "@ 213  chars 117-118: è",
+        "@ 213  chars 204-211: rimarrà",
+        "@ 221  chars 40-41: è",
+        "@ 221  chars 92-93: è",
+        "@ 221  chars 179-186: rimarrà"
+      ]
+    }
+  ]
+}

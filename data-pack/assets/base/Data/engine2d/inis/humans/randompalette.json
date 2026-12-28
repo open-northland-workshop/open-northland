@@ -1,0 +1,8 @@
+{
+  "steps": [
+    {
+      "take": "Data/engine2d/inis/humans/randompalette.ini",
+      "from": "cnmod-1.3.2"
+    }
+  ]
+}

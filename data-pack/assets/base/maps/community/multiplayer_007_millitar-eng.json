@@ -1,0 +1,47 @@
+{
+  "steps": [
+    {
+      "take": [
+        "data/maps/campaign_01_01/text/eng/briefings/fonts/font10.fnt",
+        "data/maps/campaign_01_01/text/eng/briefings/fonts/font12.fnt",
+        "data/maps/campaign_01_01/text/eng/briefings/fonts/font_10.fnt",
+        "data/maps/campaign_01_01/text/eng/briefings/fonts/fonthead16bld.fnt"
+      ],
+      "from": "asgard-en",
+      "to": "multiplayer_007_millitar/text/eng/briefings/fonts/"
+    },
+    {
+      "take": [
+        "data/maps/campaign_01_01/text/pol/briefings/palettes/font_dark.pcx",
+        "data/maps/campaign_01_01/text/pol/briefings/palettes/pal_white.bmp"
+      ],
+      "from": "asgard-pl",
+      "to": "multiplayer_007_millitar/text/eng/briefings/palettes/"
+    },
+    {
+      "take": "data/maps/multiplayer_02_06_ressourcen/text/eng/briefings/0000.hlt",
+      "from": "wonder-en",
+      "to": "multiplayer_007_millitar/text/eng/briefings/"
+    },
+    {
+      "take": "data/maps/multiplayer_007_millitär/text/eng/briefings/briefings.txt",
+      "from": "asgard-en",
+      "to": "multiplayer_007_millitar/text/eng/briefings/"
+    },
+    {
+      "run": "strings-text",
+      "take": "data/maps/multiplayer_007_millitär/text/eng/strings.cif",
+      "from": "asgard-en",
+      "to": "multiplayer_007_millitar/text/eng/"
+    },
+    {
+      "patch": "multiplayer_007_millitar/text/eng/strings.ini",
+      "sha256": "001c6f1c6b8da48823a0ae57c57d4094dd1b235077ea0012e1ec0fb31884f0ce",
+      "why": "Name the map's mode instead of putting it before the map's name.",
+      "edits": [
+        "@ 2  chars 12-21 delete",
+        "@ 11  insert: stringn 90100 \"Military\""
+      ]
+    }
+  ]
+}

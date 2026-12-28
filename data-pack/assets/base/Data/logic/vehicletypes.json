@@ -1,0 +1,25 @@
+{
+  "steps": [
+    {
+      "take": "data/logic/vehicletypes.cif",
+      "from": "wonder-pl"
+    },
+    {
+      "take": "Data/logic/vehicletypes.ini",
+      "from": "cnmod-1.3.2"
+    },
+    {
+      "patch": "vehicletypes.ini",
+      "sha256": "bf28ec9c9668862ceb96fe33acfe4f761690651fcb0011d36d027a7fd2bf1c78",
+      "why": "Drop the saber and axe trades, with their passenger slots in vehicles.",
+      "edits": [
+        "@ 269-272  delete",
+        "@ 279  delete",
+        "@ 376-379  delete",
+        "@ 386  delete",
+        "@ 403-406  delete",
+        "@ 413  delete"
+      ]
+    }
+  ]
+}

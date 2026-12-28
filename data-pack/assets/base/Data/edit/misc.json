@@ -1,0 +1,9 @@
+{
+  "steps": [
+    {
+      "take": "data/edit/misc/pal.pcx",
+      "from": "wonder-pl",
+      "to": "misc/"
+    }
+  ]
+}

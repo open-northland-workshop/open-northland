@@ -1,0 +1,81 @@
+{
+  "steps": [
+    {
+      "run": "strings-text",
+      "take": "data/maps/campaign_02_02/text/eng/strings.cif",
+      "from": "northland-it",
+      "to": "campaign_02_02/locales/ita/text/ita/"
+    },
+    {
+      "patch": "campaign_02_02/locales/ita/text/ita/strings.ini",
+      "sha256": "d6181cf0d06c7d8cba11bf4b200672ff61cc2df22daa5f0d48b8bda8954f67d8",
+      "why": "Write the accents the original spells with an apostrophe, correct its errors and use the names of the game's Italian texts.",
+      "encoding": "cp1252",
+      "edits": [
+        "@ 3  chars 32-37: unità",
+        "@ 4  chars 20-25: unità",
+        "@ 5  chars 20-25: unità",
+        "@ 11  chars 21-26: unità",
+        "@ 12  chars 21-26: unità",
+        "@ 13  chars 41-46: unità",
+        "@ 14  chars 13-18: Tribù"
+      ]
+    },
+    {
+      "take": "data/maps/campaign_02_02/text/eng/**",
+      "from": "northland-en",
+      "to": "campaign_02_02/locales/ita/text/ita/",
+      "except": [
+        "briefings/briefings.txt",
+        "strings.cif"
+      ]
+    },
+    {
+      "take": "data/maps/campaign_02_02/text/eng/briefings/briefings.txt",
+      "from": "northland-it",
+      "to": "campaign_02_02/locales/ita/text/ita/briefings/"
+    },
+    {
+      "patch": "campaign_02_02/locales/ita/text/ita/briefings/briefings.txt",
+      "sha256": "fb97712c8674d5a054263db3bdab40ce9acfdbbcfa9e2b3995ba041c9f818794",
+      "why": "Write the accents the original spells with an apostrophe, and correct its spelling.",
+      "encoding": "cp1252",
+      "edits": [
+        "@ 7  chars 40-41: è",
+        "@ 7  chars 154-156: là",
+        "@ 7  chars 230-236: perché",
+        "@ 12  chars 27-33: è più",
+        "@ 12  chars 163-169: perché",
+        "@ 12  chars 296-300: Così",
+        "@ 29  chars 156-157: È",
+        "@ 31  chars 118-121: più",
+        "@ 39  chars 164-166: là",
+        "@ 41  word 4: esploratori",
+        "@ 56  chars 155-161: perciò",
+        "@ 70  chars 156-157: è",
+        "@ 88  chars 45-49: così",
+        "@ 88  chars 155-158: più",
+        "@ 90  chars 21-26: unità",
+        "@ 90  chars 82-87: unità",
+        "@ 94  chars 48-49: è",
+        "@ 94  chars 91-95: così",
+        "@ 113  chars 129-130: è",
+        "@ 128  chars 175-187: dirà perché",
+        "@ 138  chars 30-31: è",
+        "@ 144  chars 23-31: tribù è",
+        "@ 144  chars 114-119: tribù",
+        "@ 162  chars 37-38: è",
+        "@ 162  chars 120-127: rimarrà",
+        "@ 170  chars 40-41: è",
+        "@ 170  chars 108-109: è",
+        "@ 170  chars 199-206: rimarrà",
+        "@ 178  chars 40-41: è",
+        "@ 178  chars 118-119: è",
+        "@ 178  chars 205-212: rimarrà",
+        "@ 186  chars 40-41: è",
+        "@ 186  chars 92-93: è",
+        "@ 186  chars 179-186: rimarrà"
+      ]
+    }
+  ]
+}

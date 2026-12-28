@@ -1,0 +1,9 @@
+{
+  "steps": [
+    {
+      "take": "CnModMaps/multiplayer_201_special_coop/**",
+      "from": "cnmod-1.3.2",
+      "to": "multiplayer_201_special_coop/"
+    }
+  ]
+}

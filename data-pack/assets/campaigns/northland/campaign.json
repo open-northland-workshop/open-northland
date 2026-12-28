@@ -1,0 +1,9 @@
+{
+  "steps": [
+    {
+      "take": "campaigns/northland/campaign.json",
+      "from": "open-northland",
+      "to": "campaign.json"
+    }
+  ]
+}

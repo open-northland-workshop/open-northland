@@ -1,0 +1,21 @@
+{
+  "steps": [
+    {
+      "run": "cultures1-sprites",
+      "take": "data_v/**",
+      "from": "cultures-1",
+      "with": {
+        "name": "c1_ruins_1",
+        "frames": [
+          "maya_various 80 haus_maya -52 -52",
+          "maya_various 81 haus_maya -85 -88",
+          "maya_various 82 haus_maya -57 -91",
+          "maya_various 83 haus_maya -74 -72",
+          "ruins 6 haus2 -112 -134",
+          "ruins 3 haus4 -93 -60",
+          "ruins 5 haus_Zelt -81 -111"
+        ]
+      }
+    }
+  ]
+}

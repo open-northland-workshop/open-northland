@@ -1,0 +1,11 @@
+{
+  "steps": [
+    {
+      "take": [
+        "graphics/lava/tran_lava.pcx",
+        "graphics/lava/tran_lava_a.pcx"
+      ],
+      "from": "open-northland-restricted-assets"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "steps": [
+    {
+      "take": "Data/engine2d/bin/bobs/cr_hum_body_32.bmd",
+      "from": "cnmod-1.3.2",
+      "to": "cr_hum_body_32_variant233.bmd"
+    },
+    {
+      "frames": "cr_hum_body_32_variant233.bmd",
+      "take": "sprites/frank/cr_hum_body_32_variant233.bmd",
+      "from": "open-northland",
+      "map": [
+        "2291-2863 = 0-572"
+      ]
+    },
+    {
+      "frames": "cr_hum_body_32_variant233.bmd",
+      "take": "graphics/sprites/frank/cr_hum_body_32_variant233.bmd",
+      "from": "open-northland-restricted-assets",
+      "map": [
+        "2255-2290 = 0-35"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "steps": [
+    {
+      "take": "data/engine2d/bin/palettes/landscapes/haus_byzantine02.pcx",
+      "from": "wonder-pl"
+    }
+  ]
+}

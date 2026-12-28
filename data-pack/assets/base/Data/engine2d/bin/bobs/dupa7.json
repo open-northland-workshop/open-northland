@@ -1,0 +1,8 @@
+{
+  "steps": [
+    {
+      "take": "Data/engine2d/bin/bobs/dupa7.bmd",
+      "from": "cnmod-1.3.2"
+    }
+  ]
+}

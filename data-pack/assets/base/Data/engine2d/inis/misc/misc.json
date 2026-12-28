@@ -1,0 +1,8 @@
+{
+  "steps": [
+    {
+      "take": "Data/engine2d/inis/misc/misc.ini",
+      "from": "cnmod-1.3.2"
+    }
+  ]
+}

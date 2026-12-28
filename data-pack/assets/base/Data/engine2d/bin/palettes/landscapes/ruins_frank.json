@@ -1,0 +1,8 @@
+{
+  "steps": [
+    {
+      "take": "data/engine2d/bin/palettes/landscapes/ruins_frank.pcx",
+      "from": "wonder-pl"
+    }
+  ]
+}

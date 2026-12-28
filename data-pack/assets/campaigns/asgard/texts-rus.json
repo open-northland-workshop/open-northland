@@ -1,0 +1,74 @@
+{
+  "steps": [
+    {
+      "take": "translations/campaigns/asgard/maps/campaign_01_01/locales/rus/**",
+      "from": "open-northland-restricted-assets",
+      "to": "maps/campaign_01_01/locales/rus/"
+    },
+    {
+      "take": "translations/campaigns/asgard/maps/campaign_01_02/locales/rus/**",
+      "from": "open-northland-restricted-assets",
+      "to": "maps/campaign_01_02/locales/rus/"
+    },
+    {
+      "take": "translations/campaigns/asgard/maps/campaign_01_02_sub/locales/rus/**",
+      "from": "open-northland-restricted-assets",
+      "to": "maps/campaign_01_02_sub/locales/rus/"
+    },
+    {
+      "take": "translations/campaigns/asgard/maps/campaign_01_03/locales/rus/**",
+      "from": "open-northland-restricted-assets",
+      "to": "maps/campaign_01_03/locales/rus/"
+    },
+    {
+      "take": "translations/campaigns/asgard/maps/campaign_01_04/locales/rus/**",
+      "from": "open-northland-restricted-assets",
+      "to": "maps/campaign_01_04/locales/rus/"
+    },
+    {
+      "take": "translations/campaigns/asgard/maps/campaign_01_04_sub/locales/rus/**",
+      "from": "open-northland-restricted-assets",
+      "to": "maps/campaign_01_04_sub/locales/rus/"
+    },
+    {
+      "take": "translations/campaigns/asgard/maps/campaign_01_05/locales/rus/**",
+      "from": "open-northland-restricted-assets",
+      "to": "maps/campaign_01_05/locales/rus/"
+    },
+    {
+      "take": "translations/campaigns/asgard/maps/campaign_01_05_sub/locales/rus/**",
+      "from": "open-northland-restricted-assets",
+      "to": "maps/campaign_01_05_sub/locales/rus/"
+    },
+    {
+      "take": "translations/campaigns/asgard/maps/campaign_01_06/locales/rus/**",
+      "from": "open-northland-restricted-assets",
+      "to": "maps/campaign_01_06/locales/rus/"
+    },
+    {
+      "take": "translations/campaigns/asgard/maps/campaign_01_07/locales/rus/**",
+      "from": "open-northland-restricted-assets",
+      "to": "maps/campaign_01_07/locales/rus/"
+    },
+    {
+      "take": "translations/campaigns/asgard/maps/campaign_01_08/locales/rus/**",
+      "from": "open-northland-restricted-assets",
+      "to": "maps/campaign_01_08/locales/rus/"
+    },
+    {
+      "take": "translations/campaigns/asgard/maps/campaign_01_10/locales/rus/**",
+      "from": "open-northland-restricted-assets",
+      "to": "maps/campaign_01_10/locales/rus/"
+    },
+    {
+      "take": "translations/campaigns/asgard/maps/campaign_01_10_sub/locales/rus/**",
+      "from": "open-northland-restricted-assets",
+      "to": "maps/campaign_01_10_sub/locales/rus/"
+    },
+    {
+      "take": "translations/campaigns/asgard/maps/campaign_01_11/locales/rus/**",
+      "from": "open-northland-restricted-assets",
+      "to": "maps/campaign_01_11/locales/rus/"
+    }
+  ]
+}

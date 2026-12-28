@@ -1,0 +1,100 @@
+{
+  "version": 1,
+  "game": "northland",
+  "objects": [
+    {
+      "hx": 232,
+      "hy": 210,
+      "from": null,
+      "to": {
+        "type": "wall_01",
+        "level": 100,
+        "owner": 6
+      }
+    },
+    {
+      "hx": 238,
+      "hy": 212,
+      "from": null,
+      "to": {
+        "type": "wall_01",
+        "level": 100,
+        "owner": 6
+      }
+    },
+    {
+      "hx": 231,
+      "hy": 217,
+      "from": null,
+      "to": {
+        "type": "wall_01",
+        "level": 100,
+        "owner": 6
+      }
+    },
+    {
+      "hx": 231,
+      "hy": 219,
+      "from": null,
+      "to": {
+        "type": "wall_01",
+        "level": 100,
+        "owner": 6
+      }
+    },
+    {
+      "hx": 231,
+      "hy": 221,
+      "from": {
+        "type": "debris stones 07",
+        "level": 1,
+        "owner": null
+      },
+      "to": {
+        "type": "wall_01",
+        "level": 100,
+        "owner": 6
+      }
+    },
+    {
+      "hx": 231,
+      "hy": 223,
+      "from": null,
+      "to": {
+        "type": "wall_05",
+        "level": 100,
+        "owner": 6
+      }
+    },
+    {
+      "hx": 261,
+      "hy": 206,
+      "from": null,
+      "to": {
+        "type": "wall_01",
+        "level": 100,
+        "owner": 6
+      }
+    },
+    {
+      "hx": 217,
+      "hy": 240,
+      "from": null,
+      "to": {
+        "type": "wall_02",
+        "level": 100,
+        "owner": 6
+      }
+    },
+    {
+      "hx": 216,
+      "hy": 244,
+      "from": null,
+      "to": {
+        "type": "wall_01",
+        "level": 100,
+        "owner": 6
+      }
+    }
+  ]
+}

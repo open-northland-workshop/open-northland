@@ -1,0 +1,24 @@
+{
+  "steps": [
+    {
+      "take": "CnModMaps/Arabskie Wyspy - wolna gra mieszana/text/eng/briefings/0500.hlt",
+      "from": "cnmod-1.3.2",
+      "to": "BOGATA_KOTLINA/text/eng/briefings/"
+    },
+    {
+      "take": "CnModMaps/Arabskie Wyspy - wolna gra mieszana/text/eng/briefings/Fonts/font12.fnt",
+      "from": "cnmod-1.3.2",
+      "to": "BOGATA_KOTLINA/text/eng/briefings/Fonts/"
+    },
+    {
+      "take": "CnModMaps/Arabskie Wyspy - wolna gra mieszana/text/eng/briefings/Palettes/font_dark.pcx",
+      "from": "cnmod-1.3.2",
+      "to": "BOGATA_KOTLINA/text/eng/briefings/Palettes/"
+    },
+    {
+      "take": "data/maps/campaign_01_01/text/pol/briefings/fonts/fonthead16bld.fnt",
+      "from": "asgard-pl",
+      "to": "BOGATA_KOTLINA/text/eng/briefings/Fonts/"
+    }
+  ]
+}

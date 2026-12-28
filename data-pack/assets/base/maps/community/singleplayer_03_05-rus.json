@@ -1,0 +1,46 @@
+{
+  "steps": [
+    {
+      "take": [
+        "data/maps/singleplayer_03_05/text/pol/briefings/0000.hlt",
+        "data/maps/singleplayer_03_05/text/pol/briefings/0001.hlt",
+        "data/maps/singleplayer_03_05/text/pol/briefings/0002.hlt",
+        "data/maps/singleplayer_03_05/text/pol/briefings/0003.hlt",
+        "data/maps/singleplayer_03_05/text/pol/briefings/0004.hlt",
+        "data/maps/singleplayer_03_05/text/pol/briefings/0005.hlt",
+        "data/maps/singleplayer_03_05/text/pol/briefings/0006.hlt",
+        "data/maps/singleplayer_03_05/text/pol/briefings/0007.hlt",
+        "data/maps/singleplayer_03_05/text/pol/briefings/0008.hlt",
+        "data/maps/singleplayer_03_05/text/pol/briefings/0009.hlt",
+        "data/maps/singleplayer_03_05/text/pol/briefings/0010.hlt",
+        "data/maps/singleplayer_03_05/text/pol/briefings/0011.hlt",
+        "data/maps/singleplayer_03_05/text/pol/briefings/0012.hlt",
+        "data/maps/singleplayer_03_05/text/pol/briefings/0013.hlt",
+        "data/maps/singleplayer_03_05/text/pol/briefings/0014.hlt",
+        "data/maps/singleplayer_03_05/text/pol/briefings/0015.hlt"
+      ],
+      "from": "wonder-pl",
+      "to": "singleplayer_03_05/text/rus/briefings/"
+    },
+    {
+      "take": "data/maps/singleplayer_03_05/text/pol/briefings/graphics/**",
+      "from": "wonder-pl",
+      "to": "singleplayer_03_05/text/rus/briefings/graphics/"
+    },
+    {
+      "take": "data/maps/singleplayer_03_05/text/pol/briefings/palettes/**",
+      "from": "wonder-pl",
+      "to": "singleplayer_03_05/text/rus/briefings/palettes/"
+    },
+    {
+      "take": "data/maps/campaign_02_01/text/eng/briefings/fonts/**",
+      "from": "northland-en",
+      "to": "singleplayer_03_05/text/rus/briefings/fonts/"
+    },
+    {
+      "take": "translations/maps/community/singleplayer_03_05/**",
+      "from": "open-northland-restricted-assets",
+      "to": "singleplayer_03_05/"
+    }
+  ]
+}

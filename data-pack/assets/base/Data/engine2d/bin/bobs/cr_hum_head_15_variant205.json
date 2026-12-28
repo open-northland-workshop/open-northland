@@ -1,0 +1,17 @@
+{
+  "steps": [
+    {
+      "take": "data/engine2d/bin/bobs/cr_hum_head_15.bmd",
+      "from": "wonder-pl",
+      "to": "cr_hum_head_15_variant205.bmd"
+    },
+    {
+      "frames": "cr_hum_head_15_variant205.bmd",
+      "take": "sprites/frank/cr_hum_head_15_variant205.bmd",
+      "from": "open-northland",
+      "map": [
+        "106-165 = 0-59"
+      ]
+    }
+  ]
+}

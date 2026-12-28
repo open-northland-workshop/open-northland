@@ -1,0 +1,14 @@
+{
+  "steps": [
+    {
+      "take": "CnModMaps/Mroczny_Swiat/**",
+      "from": "cnmod-1.3.2",
+      "to": "Mroczny_Swiat/"
+    },
+    {
+      "take": "maps/Mroczny_Swiat/opennorthland.json",
+      "from": "open-northland",
+      "to": "Mroczny_Swiat/"
+    }
+  ]
+}

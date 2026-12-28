@@ -1,0 +1,8 @@
+{
+  "steps": [
+    {
+      "take": "data/engine2d/bin/textures/tran_swamp.pcx",
+      "from": "wonder-pl"
+    }
+  ]
+}

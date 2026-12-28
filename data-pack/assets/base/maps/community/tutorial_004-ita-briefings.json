@@ -1,0 +1,9 @@
+{
+  "steps": [
+    {
+      "take": "translations/maps/community/tutorial_004/text/ita/briefings/briefings.txt",
+      "from": "open-northland-restricted-assets",
+      "to": "tutorial_004/text/ita/briefings/briefings.txt"
+    }
+  ]
+}

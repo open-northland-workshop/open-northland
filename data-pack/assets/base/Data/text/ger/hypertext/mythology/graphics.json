@@ -1,0 +1,12 @@
+{
+  "steps": [
+    {
+      "take": [
+        "data/text/pol/hypertext/history/graphics/5-1-00.pcx",
+        "data/text/pol/hypertext/history/graphics/6-1-01.pcx"
+      ],
+      "from": "wonder-pl",
+      "to": "graphics/"
+    }
+  ]
+}

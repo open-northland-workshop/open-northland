@@ -1,0 +1,14 @@
+{
+  "steps": [
+    {
+      "take": "CnModMaps/SARACEN_4_SUB_4/**",
+      "from": "cnmod-1.3.2",
+      "to": "SARACEN_4_SUB_4/"
+    },
+    {
+      "take": "maps/SARACEN_4_SUB_4/opennorthland.json",
+      "from": "open-northland",
+      "to": "SARACEN_4_SUB_4/"
+    }
+  ]
+}

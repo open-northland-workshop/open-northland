@@ -1,0 +1,14 @@
+{
+  "steps": [
+    {
+      "take": "Data/engine2d/inis/palettes/palettes.ini",
+      "from": "cnmod-1.3.2"
+    },
+    {
+      "patch": "palettes.ini",
+      "sha256": "8327dd79586df06ae69deb1ebd1759637e35a29e71ea63bbadac52695f673091",
+      "why": "Add landscape objects.",
+      "file": "palettes.add-landscapes.patch"
+    }
+  ]
+}

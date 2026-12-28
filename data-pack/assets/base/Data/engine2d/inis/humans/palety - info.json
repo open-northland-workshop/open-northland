@@ -1,0 +1,8 @@
+{
+  "steps": [
+    {
+      "take": "Data/engine2d/inis/humans/palety - info.txt",
+      "from": "cnmod-1.3.2"
+    }
+  ]
+}

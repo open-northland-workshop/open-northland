@@ -1,0 +1,9 @@
+{
+  "steps": [
+    {
+      "take": "translations/maps/community/singleplayer_02_03-sub3/**",
+      "from": "open-northland-restricted-assets",
+      "to": "singleplayer_02_03-sub3/"
+    }
+  ]
+}

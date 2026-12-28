@@ -1,0 +1,32 @@
+{
+  "steps": [
+    {
+      "take": "data/maps/weinachten_2002/text/eng/**",
+      "from": "northland-en",
+      "to": "weinachten_2002/text/ger/",
+      "except": [
+        "briefings/briefings.txt",
+        "strings.cif"
+      ]
+    },
+    {
+      "take": "data/maps/weinachten_2002/text/ger/briefings/briefings.txt",
+      "from": "northland-de",
+      "to": "weinachten_2002/text/ger/briefings/"
+    },
+    {
+      "run": "strings-text",
+      "take": "data/maps/weinachten_2002/text/ger/strings.cif",
+      "from": "northland-de",
+      "to": "weinachten_2002/text/ger/"
+    },
+    {
+      "patch": "weinachten_2002/text/ger/strings.ini",
+      "sha256": "ebdcdc0b7471cf4d842fc77923a1cf8e1ce47401cc3ccd274a51bdfb95a8ade8",
+      "encoding": "cp1252",
+      "edits": [
+        "@ 28  char 13 delete"
+      ]
+    }
+  ]
+}

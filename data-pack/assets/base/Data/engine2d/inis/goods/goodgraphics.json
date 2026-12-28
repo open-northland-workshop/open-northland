@@ -1,0 +1,8 @@
+{
+  "steps": [
+    {
+      "take": "data/engine2d/inis/goods/goodgraphics.cif",
+      "from": "wonder-pl"
+    }
+  ]
+}

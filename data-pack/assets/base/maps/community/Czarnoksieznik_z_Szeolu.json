@@ -1,0 +1,14 @@
+{
+  "steps": [
+    {
+      "take": "CnModMaps/Czarnoksieznik_z_Szeolu/**",
+      "from": "cnmod-1.3.2",
+      "to": "Czarnoksieznik_z_Szeolu/"
+    },
+    {
+      "take": "maps/Czarnoksieznik_z_Szeolu/opennorthland.json",
+      "from": "open-northland",
+      "to": "Czarnoksieznik_z_Szeolu/"
+    }
+  ]
+}

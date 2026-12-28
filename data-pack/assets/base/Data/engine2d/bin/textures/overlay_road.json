@@ -1,0 +1,8 @@
+{
+  "steps": [
+    {
+      "take": "Data/engine2d/bin/textures/overlay_road.pcx",
+      "from": "cnmod-1.3.2"
+    }
+  ]
+}

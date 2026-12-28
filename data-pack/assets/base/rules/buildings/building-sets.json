@@ -1,0 +1,8 @@
+{
+  "steps": [
+    {
+      "take": "rules/building-sets.json",
+      "from": "open-northland"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "steps": [
+    {
+      "take": "CnModMaps/Arabskie Wyspy - wolna gra mieszana/**",
+      "from": "cnmod-1.3.2",
+      "to": "Arabskie Wyspy - wolna gra mieszana/"
+    },
+    {
+      "take": "maps/Arabskie Wyspy - wolna gra mieszana/opennorthland.json",
+      "from": "open-northland",
+      "to": "Arabskie Wyspy - wolna gra mieszana/"
+    }
+  ]
+}

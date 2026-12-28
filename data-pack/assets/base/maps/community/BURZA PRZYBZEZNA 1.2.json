@@ -1,0 +1,14 @@
+{
+  "steps": [
+    {
+      "take": "CnModMaps/BURZA PRZYBZEZNA 1.2/**",
+      "from": "cnmod-1.3.2",
+      "to": "BURZA PRZYBZEZNA 1.2/"
+    },
+    {
+      "take": "maps/BURZA PRZYBZEZNA 1.2/opennorthland.json",
+      "from": "open-northland",
+      "to": "BURZA PRZYBZEZNA 1.2/"
+    }
+  ]
+}

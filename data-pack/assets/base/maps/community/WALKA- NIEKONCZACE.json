@@ -1,0 +1,9 @@
+{
+  "steps": [
+    {
+      "take": "CnModMaps/WALKA- NIEKONCZACE/**",
+      "from": "cnmod-1.3.2",
+      "to": "WALKA- NIEKONCZACE/"
+    }
+  ]
+}

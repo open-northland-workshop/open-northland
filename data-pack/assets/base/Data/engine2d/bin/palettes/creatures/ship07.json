@@ -1,0 +1,8 @@
+{
+  "steps": [
+    {
+      "take": "data/engine2d/bin/palettes/creatures/ship07.pcx",
+      "from": "wonder-pl"
+    }
+  ]
+}

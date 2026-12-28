@@ -1,0 +1,14 @@
+{
+  "steps": [
+    {
+      "take": "CnModMaps/WYSPA LUPIEZCOW/**",
+      "from": "cnmod-1.3.2",
+      "to": "WYSPA LUPIEZCOW/"
+    },
+    {
+      "take": "maps/WYSPA LUPIEZCOW/opennorthland.json",
+      "from": "open-northland",
+      "to": "WYSPA LUPIEZCOW/"
+    }
+  ]
+}

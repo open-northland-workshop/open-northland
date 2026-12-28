@@ -1,0 +1,52 @@
+{
+  "steps": [
+    {
+      "take": [
+        "data/maps/campaign_01_06/text/pol/briefings/0000.hlt",
+        "data/maps/campaign_01_06/text/pol/briefings/0001.hlt",
+        "data/maps/campaign_01_06/text/pol/briefings/0002.hlt",
+        "data/maps/campaign_01_06/text/pol/briefings/0003.hlt",
+        "data/maps/campaign_01_06/text/pol/briefings/0004.hlt",
+        "data/maps/campaign_01_06/text/pol/briefings/0005.hlt",
+        "data/maps/campaign_01_06/text/pol/briefings/0006.hlt",
+        "data/maps/campaign_01_06/text/pol/briefings/0007.hlt",
+        "data/maps/campaign_01_06/text/pol/briefings/0008.hlt",
+        "data/maps/campaign_01_06/text/pol/briefings/0009.hlt",
+        "data/maps/campaign_01_06/text/pol/briefings/0010.hlt",
+        "data/maps/campaign_01_06/text/pol/briefings/0011.hlt",
+        "data/maps/campaign_01_06/text/pol/briefings/0012.hlt",
+        "data/maps/campaign_01_06/text/pol/briefings/0013.hlt"
+      ],
+      "from": "asgard-pl",
+      "to": "campaign_01_06/locales/rus/text/rus/briefings/"
+    },
+    {
+      "take": [
+        "data/maps/campaign_01_06/text/eng/briefings/fonts/font10.fnt",
+        "data/maps/campaign_01_06/text/eng/briefings/fonts/font12.fnt",
+        "data/maps/campaign_01_06/text/eng/briefings/fonts/font_10.fnt",
+        "data/maps/campaign_01_06/text/eng/briefings/fonts/fonthead16bld.fnt"
+      ],
+      "from": "asgard-en",
+      "to": "campaign_01_06/locales/rus/text/rus/briefings/fonts/"
+    },
+    {
+      "take": [
+        "data/maps/campaign_01_06/text/pol/briefings/graphics/06_01.pcx",
+        "data/maps/campaign_01_06/text/pol/briefings/graphics/06_02.pcx",
+        "data/maps/campaign_01_06/text/pol/briefings/graphics/hero_dead_f.pcx",
+        "data/maps/campaign_01_06/text/pol/briefings/graphics/people_dead_f.pcx"
+      ],
+      "from": "asgard-pl",
+      "to": "campaign_01_06/locales/rus/text/rus/briefings/graphics/"
+    },
+    {
+      "take": [
+        "data/maps/campaign_01_06/text/pol/briefings/palettes/font_dark.pcx",
+        "data/maps/campaign_01_06/text/pol/briefings/palettes/pal_white.bmp"
+      ],
+      "from": "asgard-pl",
+      "to": "campaign_01_06/locales/rus/text/rus/briefings/palettes/"
+    }
+  ]
+}

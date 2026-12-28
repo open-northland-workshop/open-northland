@@ -1,0 +1,21 @@
+{
+  "steps": [
+    {
+      "take": "data/maps/campaign_02_04/**",
+      "from": "northland-pl",
+      "to": "campaign_02_04/locales/pol/",
+      "except": [
+        "map.cif",
+        "map.dat"
+      ]
+    },
+    {
+      "patch": "campaign_02_04/locales/pol/text/pol/briefings/0050.hlt",
+      "sha256": "941204eff2195d2e4c1219b8ce6e16f2a1ff1d50fcb89e761b2206106a79c93e",
+      "why": "Speak a page the original leaves silent.",
+      "edits": [
+        "@ 9  insert: <onscreencallback:2000,9050,0>"
+      ]
+    }
+  ]
+}

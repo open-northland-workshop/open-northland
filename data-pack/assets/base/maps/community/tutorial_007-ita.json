@@ -1,0 +1,33 @@
+{
+  "steps": [
+    {
+      "take": "data/maps/tutorial_007/text/eng/**",
+      "from": "northland-en",
+      "to": "tutorial_007/text/ita/",
+      "except": [
+        "briefings/briefings.txt",
+        "strings.cif"
+      ]
+    },
+    {
+      "run": "strings-text",
+      "take": "data/maps/tutorial_007/text/eng/strings.cif",
+      "from": "northland-it",
+      "to": "tutorial_007/text/ita/"
+    },
+    {
+      "patch": "tutorial_007/text/ita/strings.ini",
+      "sha256": "05a9459d9b23408ed80d0179dca8366a8f92f6b389a8d2720704b9f8c7b349e1",
+      "why": "Write the accents the original spells with an apostrophe, correct its errors and use the names of the game's Italian texts.",
+      "encoding": "cp1252",
+      "edits": [
+        "@ 5  word 3: Sconfiggi",
+        "@ 7  word 11: carpentiere",
+        "@ 9  word 9: vasellame",
+        "@ 11  chars 27-32: unità",
+        "@ 14  chars 13-18: Tribù",
+        "@ 22  chars 67-72: verrà"
+      ]
+    }
+  ]
+}

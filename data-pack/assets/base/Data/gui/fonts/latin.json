@@ -1,0 +1,9 @@
+{
+  "steps": [
+    {
+      "take": "Data/gui/fonts/latin/**",
+      "from": "cnmod-1.3.2",
+      "to": "latin/"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "steps": [
+    {
+      "take": [
+        "graphics/grounds/text_moss_00.pcx",
+        "graphics/grounds/text_moss_01.pcx",
+        "graphics/grounds/text_moss_10.pcx",
+        "graphics/grounds/text_moss_11.pcx",
+        "graphics/grounds/tran_moss.pcx",
+        "graphics/grounds/tran_moss_a.pcx"
+      ],
+      "from": "open-northland-restricted-assets"
+    }
+  ]
+}

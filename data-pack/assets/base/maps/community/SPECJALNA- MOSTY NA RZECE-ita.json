@@ -1,0 +1,67 @@
+{
+  "steps": [
+    {
+      "take": "data/maps/campaign_02_01/text/ger/briefings/fonts/**",
+      "from": "saga-de",
+      "to": "SPECJALNA- MOSTY NA RZECE/text/ita/briefings/fonts/"
+    },
+    {
+      "take": "data/maps/campaign_02_01/text/ger/briefings/palettes/**",
+      "from": "saga-de",
+      "to": "SPECJALNA- MOSTY NA RZECE/text/ita/briefings/palettes/"
+    },
+    {
+      "take": "data/maps/multiplayer_02_06_ressourcen/text/ger/briefings/0000.hlt",
+      "from": "saga-de",
+      "to": "SPECJALNA- MOSTY NA RZECE/text/ita/briefings/"
+    },
+    {
+      "take": "data/maps/multiplayer_102_special_coop/text/eng/briefings/briefings.txt",
+      "from": "northland-it",
+      "to": "SPECJALNA- MOSTY NA RZECE/text/ita/briefings/briefings.txt"
+    },
+    {
+      "run": "strings-text",
+      "take": "data/maps/multiplayer_102_special_coop/text/eng/strings.cif",
+      "from": "northland-it",
+      "to": "SPECJALNA- MOSTY NA RZECE/text/ita/"
+    },
+    {
+      "patch": "SPECJALNA- MOSTY NA RZECE/text/ita/briefings/briefings.txt",
+      "sha256": "145a941a81a12c0a932f72b6807ad62b32263e435c29b40bff940df5ecd9057d",
+      "why": "Write the accents the original spells with an apostrophe, correct its errors and use the names of the game's Italian texts.",
+      "encoding": "cp1252",
+      "edits": [
+        "@ 8  chars 31-36: tribù",
+        "@ 10  chars 16-17: è",
+        "@ 10  chars 77-82: tribù",
+        "@ 13  chars 140-141: è",
+        "@ 13  chars 206-209: più",
+        "@ 16  chars 73-76: più",
+        "@ 18  chars 35-38: più",
+        "@ 19  chars 28-29: è",
+        "@ 19  chars 99-110: ricomincerà",
+        "@ 21  chars 11-16: tribù",
+        "@ 22  chars 53-58: tribù",
+        "@ 22  chars 79-85: perché",
+        "@ 22  chars 131-141: funzionerà",
+        "@ 24  chars 204-212: obbedirà",
+        "@ 24  chars 238-247: capotribù"
+      ]
+    },
+    {
+      "patch": "SPECJALNA- MOSTY NA RZECE/text/ita/strings.ini",
+      "sha256": "7b262f5a4d854e702c166c29cfcd650dc4038b80f13f24d72a119d390bf3fc94",
+      "why": "Write the accents the original spells with an apostrophe, correct its errors and use the names of the game's Italian texts.",
+      "encoding": "cp1252",
+      "edits": [
+        "@ 2  chars 12-18 delete",
+        "@ 3  chars 14-19: Tribù",
+        "@ 5  chars 57-65: quantità",
+        "@ 6  chars 37-42: unità",
+        "@ 7  chars 36-41: unità",
+        "@ 8  chars 36-41: unità"
+      ]
+    }
+  ]
+}

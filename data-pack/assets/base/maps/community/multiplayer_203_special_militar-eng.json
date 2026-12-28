@@ -1,0 +1,41 @@
+{
+  "steps": [
+    {
+      "take": "data/maps/campaign_02_01/text/eng/briefings/fonts/**",
+      "from": "northland-en",
+      "to": "multiplayer_203_special_militar/text/eng/briefings/fonts/"
+    },
+    {
+      "take": "data/maps/campaign_02_01/text/eng/briefings/palettes/**",
+      "from": "northland-en",
+      "to": "multiplayer_203_special_militar/text/eng/briefings/palettes/"
+    },
+    {
+      "take": [
+        "CnModMaps/BLEKINY_NURT/text/eng/briefings/0000.hlt",
+        "CnModMaps/BLEKINY_NURT/text/eng/briefings/0001.hlt"
+      ],
+      "from": "cnmod-1.3.2",
+      "to": "multiplayer_203_special_militar/text/eng/briefings/"
+    },
+    {
+      "take": "data/maps/multiplayer_203_special_militär/text/eng/briefings/briefings.txt",
+      "from": "wonder-en",
+      "to": "multiplayer_203_special_militar/text/eng/briefings/"
+    },
+    {
+      "run": "strings-text",
+      "take": "data/maps/multiplayer_203_special_militär/text/eng/strings.cif",
+      "from": "wonder-en",
+      "to": "multiplayer_203_special_militar/text/eng/"
+    },
+    {
+      "patch": "multiplayer_203_special_militar/text/eng/strings.ini",
+      "sha256": "60a0ac51fbb7ae75c5bcfacaf24e74807f97fb2ff8a319bbf5b22b479ad88dd3",
+      "why": "Take the prefix off the map's name.",
+      "edits": [
+        "@ 2  chars 12-20 delete"
+      ]
+    }
+  ]
+}

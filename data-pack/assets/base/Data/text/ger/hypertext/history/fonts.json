@@ -1,0 +1,9 @@
+{
+  "steps": [
+    {
+      "take": "data/maps/campaign_02_01/text/eng/briefings/fonts/**",
+      "from": "northland-en",
+      "to": "fonts/"
+    }
+  ]
+}

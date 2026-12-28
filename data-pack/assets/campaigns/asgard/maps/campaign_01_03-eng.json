@@ -1,0 +1,83 @@
+{
+  "steps": [
+    {
+      "take": [
+        "data/maps/campaign_01_03/sfx/eng/0005.wav",
+        "data/maps/campaign_01_03/sfx/eng/0006.wav"
+      ],
+      "from": "asgard-en",
+      "to": "campaign_01_03/locales/eng/sfx/eng/"
+    },
+    {
+      "take": "data/maps/campaign_01_03/text/eng/strings.cif",
+      "from": "asgard-en",
+      "to": "campaign_01_03/locales/eng/text/eng/"
+    },
+    {
+      "take": [
+        "data/maps/campaign_01_03/text/eng/briefings/0000.hlt",
+        "data/maps/campaign_01_03/text/eng/briefings/0001.hlt",
+        "data/maps/campaign_01_03/text/eng/briefings/0002.hlt",
+        "data/maps/campaign_01_03/text/eng/briefings/0003.hlt",
+        "data/maps/campaign_01_03/text/eng/briefings/0004.hlt",
+        "data/maps/campaign_01_03/text/eng/briefings/0005.hlt",
+        "data/maps/campaign_01_03/text/eng/briefings/0006.hlt",
+        "data/maps/campaign_01_03/text/eng/briefings/0007.hlt",
+        "data/maps/campaign_01_03/text/eng/briefings/0008.hlt",
+        "data/maps/campaign_01_03/text/eng/briefings/0009.hlt",
+        "data/maps/campaign_01_03/text/eng/briefings/0010.hlt",
+        "data/maps/campaign_01_03/text/eng/briefings/0011.hlt",
+        "data/maps/campaign_01_03/text/eng/briefings/0012.hlt",
+        "data/maps/campaign_01_03/text/eng/briefings/0013.hlt",
+        "data/maps/campaign_01_03/text/eng/briefings/0014.hlt",
+        "data/maps/campaign_01_03/text/eng/briefings/0015.hlt",
+        "data/maps/campaign_01_03/text/eng/briefings/0016.hlt",
+        "data/maps/campaign_01_03/text/eng/briefings/0017.hlt",
+        "data/maps/campaign_01_03/text/eng/briefings/0018.hlt",
+        "data/maps/campaign_01_03/text/eng/briefings/0019.hlt",
+        "data/maps/campaign_01_03/text/eng/briefings/0020.hlt",
+        "data/maps/campaign_01_03/text/eng/briefings/0021.hlt",
+        "data/maps/campaign_01_03/text/eng/briefings/0022.hlt",
+        "data/maps/campaign_01_03/text/eng/briefings/0023.hlt",
+        "data/maps/campaign_01_03/text/eng/briefings/0024.hlt",
+        "data/maps/campaign_01_03/text/eng/briefings/0025.hlt",
+        "data/maps/campaign_01_03/text/eng/briefings/0026.hlt",
+        "data/maps/campaign_01_03/text/eng/briefings/0027.hlt",
+        "data/maps/campaign_01_03/text/eng/briefings/0028.hlt",
+        "data/maps/campaign_01_03/text/eng/briefings/0029.hlt",
+        "data/maps/campaign_01_03/text/eng/briefings/0030.hlt",
+        "data/maps/campaign_01_03/text/eng/briefings/briefings.txt"
+      ],
+      "from": "asgard-en",
+      "to": "campaign_01_03/locales/eng/text/eng/briefings/"
+    },
+    {
+      "take": [
+        "data/maps/campaign_01_03/text/eng/briefings/fonts/font10.fnt",
+        "data/maps/campaign_01_03/text/eng/briefings/fonts/font12.fnt",
+        "data/maps/campaign_01_03/text/eng/briefings/fonts/font_10.fnt",
+        "data/maps/campaign_01_03/text/eng/briefings/fonts/fonthead16bld.fnt"
+      ],
+      "from": "asgard-en",
+      "to": "campaign_01_03/locales/eng/text/eng/briefings/fonts/"
+    },
+    {
+      "take": [
+        "data/maps/campaign_01_03/text/pol/briefings/graphics/03_01.pcx",
+        "data/maps/campaign_01_03/text/pol/briefings/graphics/03_02.pcx",
+        "data/maps/campaign_01_03/text/pol/briefings/graphics/hero_dead_f.pcx",
+        "data/maps/campaign_01_03/text/pol/briefings/graphics/people_dead_f.pcx"
+      ],
+      "from": "asgard-pl",
+      "to": "campaign_01_03/locales/eng/text/eng/briefings/graphics/"
+    },
+    {
+      "take": [
+        "data/maps/campaign_01_03/text/pol/briefings/palettes/font_dark.pcx",
+        "data/maps/campaign_01_03/text/pol/briefings/palettes/pal_white.bmp"
+      ],
+      "from": "asgard-pl",
+      "to": "campaign_01_03/locales/eng/text/eng/briefings/palettes/"
+    }
+  ]
+}

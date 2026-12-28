@@ -1,0 +1,8 @@
+{
+  "steps": [
+    {
+      "take": "DataCnmd/tribetypes12/tribetypes - info.txt",
+      "from": "cnmod-1.3.2"
+    }
+  ]
+}

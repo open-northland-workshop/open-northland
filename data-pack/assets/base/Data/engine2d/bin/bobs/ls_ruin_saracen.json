@@ -1,0 +1,11 @@
+{
+  "steps": [
+    {
+      "take": [
+        "data/engine2d/bin/bobs/ls_ruin_saracen.bmd",
+        "data/engine2d/bin/bobs/ls_ruin_saracen_s.bmd"
+      ],
+      "from": "wonder-pl"
+    }
+  ]
+}

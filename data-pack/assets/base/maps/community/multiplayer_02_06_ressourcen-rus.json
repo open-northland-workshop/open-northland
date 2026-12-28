@@ -1,0 +1,24 @@
+{
+  "steps": [
+    {
+      "take": "data/maps/campaign_02_01/text/eng/briefings/fonts/**",
+      "from": "northland-en",
+      "to": "multiplayer_02_06_ressourcen/text/rus/briefings/fonts/"
+    },
+    {
+      "take": "data/maps/campaign_02_01/text/eng/briefings/palettes/**",
+      "from": "northland-en",
+      "to": "multiplayer_02_06_ressourcen/text/rus/briefings/palettes/"
+    },
+    {
+      "take": "data/maps/multiplayer_02_06_ressourcen/text/pol/briefings/0000.hlt",
+      "from": "wonder-pl",
+      "to": "multiplayer_02_06_ressourcen/text/rus/briefings/"
+    },
+    {
+      "take": "translations/maps/community/multiplayer_02_06_ressourcen/**",
+      "from": "open-northland-restricted-assets",
+      "to": "multiplayer_02_06_ressourcen/"
+    }
+  ]
+}

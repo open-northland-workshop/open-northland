@@ -1,0 +1,78 @@
+{
+  "steps": [
+    {
+      "take": "data/maps/campaign_02_04-sub2/text/pol/strings.cif",
+      "from": "northland-pl",
+      "to": "campaign_02_04_sub2/locales/pol/text/pol/"
+    },
+    {
+      "take": [
+        "data/maps/campaign_02_04-sub2/text/pol/briefings/0000.hlt",
+        "data/maps/campaign_02_04-sub2/text/pol/briefings/0001.hlt",
+        "data/maps/campaign_02_04-sub2/text/pol/briefings/0002.hlt",
+        "data/maps/campaign_02_04-sub2/text/pol/briefings/0003.hlt",
+        "data/maps/campaign_02_04-sub2/text/pol/briefings/0004.hlt",
+        "data/maps/campaign_02_04-sub2/text/pol/briefings/0005.hlt",
+        "data/maps/campaign_02_04-sub2/text/pol/briefings/0006.hlt",
+        "data/maps/campaign_02_04-sub2/text/pol/briefings/0007.hlt",
+        "data/maps/campaign_02_04-sub2/text/pol/briefings/0008.hlt",
+        "data/maps/campaign_02_04-sub2/text/pol/briefings/0009.hlt",
+        "data/maps/campaign_02_04-sub2/text/pol/briefings/0010.hlt",
+        "data/maps/campaign_02_04-sub2/text/pol/briefings/0011.hlt",
+        "data/maps/campaign_02_04-sub2/text/pol/briefings/0050.hlt",
+        "data/maps/campaign_02_04-sub2/text/pol/briefings/briefings.txt"
+      ],
+      "from": "northland-pl",
+      "to": "campaign_02_04_sub2/locales/pol/text/pol/briefings/"
+    },
+    {
+      "take": [
+        "data/maps/campaign_02_04-sub2/text/eng/briefings/graphics/4-3-00.pcx",
+        "data/maps/campaign_02_04-sub2/text/eng/briefings/graphics/4-3-01.pcx"
+      ],
+      "from": "northland-en",
+      "to": "campaign_02_04_sub2/locales/pol/text/pol/briefings/graphics/"
+    },
+    {
+      "take": [
+        "data/maps/campaign_03_01/text/pol/briefings/0100.hlt",
+        "data/maps/campaign_03_01/text/pol/briefings/0200.hlt",
+        "data/maps/campaign_03_01/text/pol/briefings/0300.hlt",
+        "data/maps/campaign_03_01/text/pol/briefings/0400.hlt"
+      ],
+      "from": "wonder-pl",
+      "to": "campaign_02_04_sub2/locales/pol/text/pol/briefings/"
+    },
+    {
+      "take": "data/maps/campaign_03_01/text/pol/briefings/fonts/fonthead16bld.fnt",
+      "from": "wonder-pl",
+      "to": "campaign_02_04_sub2/locales/pol/text/pol/briefings/fonts/"
+    },
+    {
+      "take": [
+        "data/maps/campaign_03_01/text/pol/briefings/graphics/hero_dead_f.pcx",
+        "data/maps/campaign_03_01/text/pol/briefings/graphics/people_dead_f.pcx"
+      ],
+      "from": "wonder-pl",
+      "to": "campaign_02_04_sub2/locales/pol/text/pol/briefings/graphics/"
+    },
+    {
+      "take": "data/maps/campaign_03_01/text/pol/briefings/palettes/**",
+      "from": "wonder-pl",
+      "to": "campaign_02_04_sub2/locales/pol/text/pol/briefings/palettes/"
+    },
+    {
+      "take": [
+        "data/gui/fonts/font10.fnt",
+        "data/gui/fonts/font12.fnt"
+      ],
+      "from": "wonder-pl",
+      "to": "campaign_02_04_sub2/locales/pol/text/pol/briefings/fonts/"
+    },
+    {
+      "take": "data/maps/campaign_03_02/text/pol/briefings/0500.hlt",
+      "from": "wonder-pl",
+      "to": "campaign_02_04_sub2/locales/pol/text/pol/briefings/"
+    }
+  ]
+}

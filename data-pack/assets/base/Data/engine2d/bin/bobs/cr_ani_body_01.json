@@ -1,0 +1,11 @@
+{
+  "steps": [
+    {
+      "take": [
+        "data/engine2d/bin/bobs/cr_ani_body_01.bmd",
+        "data/engine2d/bin/bobs/cr_ani_body_01_s.bmd"
+      ],
+      "from": "wonder-pl"
+    }
+  ]
+}

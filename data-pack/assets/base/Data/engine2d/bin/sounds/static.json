@@ -1,0 +1,9 @@
+{
+  "steps": [
+    {
+      "take": "data/engine2d/bin/sounds/static/**",
+      "from": "wonder-pl",
+      "to": "static/"
+    }
+  ]
+}

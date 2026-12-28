@@ -1,0 +1,14 @@
+{
+  "steps": [
+    {
+      "take": "CnModMaps/Burza Piaskowa/**",
+      "from": "cnmod-1.3.2",
+      "to": "Burza Piaskowa/"
+    },
+    {
+      "take": "maps/Burza Piaskowa/opennorthland.json",
+      "from": "open-northland",
+      "to": "Burza Piaskowa/"
+    }
+  ]
+}

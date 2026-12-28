@@ -1,0 +1,8 @@
+{
+  "steps": [
+    {
+      "take": "data/logic/atomicanimations/atomicanimations.cif",
+      "from": "wonder-pl"
+    }
+  ]
+}

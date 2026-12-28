@@ -1,0 +1,9 @@
+{
+  "steps": [
+    {
+      "take": "data/engine2d/bin/sounds/gui/**",
+      "from": "wonder-pl",
+      "to": "gui/"
+    }
+  ]
+}

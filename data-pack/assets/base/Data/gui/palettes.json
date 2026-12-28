@@ -1,0 +1,9 @@
+{
+  "steps": [
+    {
+      "take": "data/gui/palettes/**",
+      "from": "wonder-pl",
+      "to": "palettes/"
+    }
+  ]
+}

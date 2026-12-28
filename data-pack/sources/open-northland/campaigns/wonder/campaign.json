@@ -1,0 +1,168 @@
+{
+  "version": 2,
+  "id": "wonder",
+  "campaignId": 3,
+  "order": 3,
+  "title": {
+    "pol": "Ósmy Cud Świata",
+    "eng": "8th Wonder of the World",
+    "ger": "Das Achte Weltwunder",
+    "rus": "Восьмое чудо света"
+  },
+  "languages": [
+    "pol",
+    "eng",
+    "ger",
+    "rus"
+  ],
+  "background": "presentation/map.png",
+  "logo": {
+    "pol": "presentation/logo-pol.png",
+    "eng": "presentation/logo-eng.png",
+    "ger": "presentation/logo-ger.png"
+  },
+  "stages": [
+    {
+      "missionId": 10,
+      "x": 0.5954198473282443,
+      "y": 0.6111111111111112
+    },
+    {
+      "missionId": 20,
+      "x": 0.8129770992366412,
+      "y": 0.503584229390681,
+      "route": {
+        "file": "presentation/route-02.png",
+        "x": 0.5858778625954199,
+        "y": 0.507168458781362,
+        "width": 0.22137404580152673,
+        "height": 0.0913978494623656
+      }
+    },
+    {
+      "missionId": 30,
+      "x": 0.6087786259541985,
+      "y": 0.489247311827957,
+      "route": {
+        "file": "presentation/route-03.png",
+        "x": 0.6240458015267175,
+        "y": 0.4390681003584229,
+        "width": 0.17748091603053434,
+        "height": 0.05913978494623656
+      }
+    },
+    {
+      "missionId": 40,
+      "x": 0.5706106870229007,
+      "y": 0.44623655913978494,
+      "route": {
+        "file": "presentation/route-04.png",
+        "x": 0.5744274809160306,
+        "y": 0.43727598566308246,
+        "width": 0.07824427480916031,
+        "height": 0.2060931899641577
+      }
+    },
+    {
+      "missionId": 50,
+      "x": 0.5687022900763359,
+      "y": 0.3870967741935484,
+      "route": {
+        "file": "presentation/route-05.png",
+        "x": 0.5534351145038168,
+        "y": 0.3978494623655914,
+        "width": 0.019083969465648856,
+        "height": 0.03942652329749104
+      }
+    },
+    {
+      "missionId": 60,
+      "x": 0.43320610687022904,
+      "y": 0.3978494623655914,
+      "route": {
+        "file": "presentation/route-06.png",
+        "x": 0.4312977099236641,
+        "y": 0.3817204301075269,
+        "width": 0.12595419847328243,
+        "height": 0.06451612903225806
+      }
+    },
+    {
+      "missionId": 70,
+      "x": 0.6603053435114504,
+      "y": 0.6379928315412187,
+      "route": {
+        "file": "presentation/route-07.png",
+        "x": 0.38549618320610685,
+        "y": 0.4050179211469534,
+        "width": 0.2633587786259542,
+        "height": 0.24014336917562723
+      }
+    },
+    {
+      "missionId": 80,
+      "x": 0.43702290076335876,
+      "y": 0.546594982078853,
+      "route": {
+        "file": "presentation/route-08.png",
+        "x": 0.4484732824427481,
+        "y": 0.553763440860215,
+        "width": 0.20610687022900764,
+        "height": 0.11469534050179211
+      }
+    }
+  ],
+  "movies": {
+    "pol": {
+      "intro": {
+        "video": "films/video/intro.webm",
+        "audio": "films/pol/intro.webm",
+        "width": 640,
+        "height": 480
+      },
+      "videos": [
+        {
+          "sequence": 0,
+          "video": "films/video/seq_0000.webm",
+          "audio": "films/pol/seq_0000.webm",
+          "width": 640,
+          "height": 480
+        }
+      ]
+    },
+    "eng": {
+      "intro": {
+        "video": "films/video/intro.webm",
+        "audio": "films/eng/intro.webm",
+        "width": 640,
+        "height": 480
+      },
+      "videos": [
+        {
+          "sequence": 0,
+          "video": "films/video/seq_0000.webm",
+          "audio": "films/eng/seq_0000.webm",
+          "width": 640,
+          "height": 480
+        }
+      ]
+    },
+    "ger": {
+      "intro": {
+        "video": "films/video/intro.webm",
+        "audio": "films/ger/intro.webm",
+        "width": 640,
+        "height": 480
+      },
+      "videos": [
+        {
+          "sequence": 0,
+          "video": "films/video/seq_0000.webm",
+          "audio": "films/ger/seq_0000.webm",
+          "width": 640,
+          "height": 480
+        }
+      ]
+    }
+  }
+}

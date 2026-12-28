@@ -1,0 +1,29 @@
+{
+  "steps": [
+    {
+      "take": "data/engine2d/bin/bobs/cr_hum_head_43.bmd",
+      "from": "wonder-pl",
+      "to": "cr_hum_head_43_variant35.bmd"
+    },
+    {
+      "frames": "cr_hum_head_43_variant35.bmd",
+      "take": "sprites/saracen/cr_hum_head_43_variant35.bmd",
+      "from": "open-northland",
+      "map": [
+        "0-333 = 0-333",
+        "357-555 = 334-532",
+        "556 = 437",
+        "557-631 = 533-607"
+      ]
+    },
+    {
+      "frames": "cr_hum_head_43_variant35.bmd",
+      "take": "graphics/sprites/saracen/cr_hum_head_43_variant35.bmd",
+      "from": "open-northland-restricted-assets",
+      "map": [
+        "334-342 = 0-8",
+        "344-356 = 9-21"
+      ]
+    }
+  ]
+}

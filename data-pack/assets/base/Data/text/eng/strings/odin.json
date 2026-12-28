@@ -1,0 +1,9 @@
+{
+  "steps": [
+    {
+      "take": "Data/text/eng/strings/odin/odin001.cif",
+      "from": "cnmod-1.3.2",
+      "to": "odin/"
+    }
+  ]
+}

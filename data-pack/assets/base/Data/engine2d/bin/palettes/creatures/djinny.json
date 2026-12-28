@@ -1,0 +1,8 @@
+{
+  "steps": [
+    {
+      "take": "data/engine2d/bin/palettes/creatures/djinny.pcx",
+      "from": "wonder-pl"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "steps": [
+    {
+      "take": [
+        "graphics/grounds/text_cracked_clay_00.pcx",
+        "graphics/grounds/text_cracked_clay_01.pcx",
+        "graphics/grounds/text_cracked_clay_10.pcx",
+        "graphics/grounds/text_cracked_clay_11.pcx",
+        "graphics/grounds/tran_cracked_clay.pcx",
+        "graphics/grounds/tran_cracked_clay_a.pcx"
+      ],
+      "from": "open-northland-restricted-assets"
+    }
+  ]
+}

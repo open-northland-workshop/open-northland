@@ -1,0 +1,45 @@
+{
+  "steps": [
+    {
+      "take": "data/maps/multiplayer_02_06_ressourcen/map.dat",
+      "from": "wonder-pl",
+      "to": "multiplayer_02_06_ressourcen/"
+    },
+    {
+      "take": "data/maps/multiplayer_02_06_ressourcen/minimap/minimap.pcx",
+      "from": "wonder-pl",
+      "to": "multiplayer_02_06_ressourcen/minimap/"
+    },
+    {
+      "take": "data/maps/multiplayer_02_06_ressourcen/text/pol/briefings/**",
+      "from": "wonder-pl",
+      "to": "multiplayer_02_06_ressourcen/text/pol/briefings/"
+    },
+    {
+      "run": "map-text",
+      "take": "data/maps/multiplayer_02_06_ressourcen/map.cif",
+      "from": "wonder-pl",
+      "to": "multiplayer_02_06_ressourcen/"
+    },
+    {
+      "run": "strings-text",
+      "take": "data/maps/multiplayer_02_06_ressourcen/text/pol/strings.cif",
+      "from": "wonder-pl",
+      "to": "multiplayer_02_06_ressourcen/text/pol/"
+    },
+    {
+      "take": "maps/multiplayer_02_06_ressourcen/opennorthland.json",
+      "from": "open-northland",
+      "to": "multiplayer_02_06_ressourcen/"
+    },
+    {
+      "patch": "multiplayer_02_06_ressourcen/text/pol/strings.ini",
+      "sha256": "fec8bf061a7009f1e31579fc6cb8564a5953ccb4579374f84a82183f9ee80b8b",
+      "why": "Take the prefix off the map's name.",
+      "encoding": "cp1250",
+      "edits": [
+        "@ 2  chars 12-21 delete"
+      ]
+    }
+  ]
+}

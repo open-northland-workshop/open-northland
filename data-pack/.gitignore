@@ -1,0 +1,11 @@
+# Original games and mods are supplied by each user and never committed.
+/sources/*
+!/sources/open-northland/
+/sources.local.json
+/data/
+/data.open.json
+/data.state.json
+/data.tmp
+/dist/
+/.cache/
+/work/

@@ -1,0 +1,24 @@
+{
+  "steps": [
+    {
+      "run": "film",
+      "take": "DataX/FMV/Pol/Intro.bik",
+      "from": "asgard-pl",
+      "to": "films/pol/",
+      "with": {
+        "name": "intro",
+        "sound": 206.2
+      }
+    },
+    {
+      "run": "film",
+      "take": "DataX/FMV/Pol/Seq_0000.bik",
+      "from": "asgard-pl",
+      "to": "films/pol/",
+      "with": {
+        "name": "seq_0000",
+        "sound": 183.44
+      }
+    }
+  ]
+}

@@ -1,0 +1,150 @@
+{
+  "steps": [
+    {
+      "take": "data/maps/campaign_02_01/text/ger/briefings/fonts/**",
+      "from": "saga-de",
+      "to": "campaign_04_05_sub1/locales/eng/text/eng/briefings/fonts/"
+    },
+    {
+      "take": "data/maps/campaign_02_01/text/ger/briefings/graphics/hero_dead_f.pcx",
+      "from": "saga-de",
+      "to": "campaign_04_05_sub1/locales/eng/text/eng/briefings/graphics/"
+    },
+    {
+      "take": "data/maps/campaign_02_01/text/ger/briefings/palettes/**",
+      "from": "saga-de",
+      "to": "campaign_04_05_sub1/locales/eng/text/eng/briefings/palettes/"
+    },
+    {
+      "take": "data/maps/campaign_02_01/text/ger/briefings/fonts/**",
+      "from": "saga-de",
+      "to": "campaign_04_05_sub1/locales/ger/text/ger/briefings/fonts/"
+    },
+    {
+      "take": "data/maps/campaign_02_01/text/ger/briefings/graphics/hero_dead_f.pcx",
+      "from": "saga-de",
+      "to": "campaign_04_05_sub1/locales/ger/text/ger/briefings/graphics/"
+    },
+    {
+      "take": "data/maps/campaign_02_01/text/ger/briefings/palettes/**",
+      "from": "saga-de",
+      "to": "campaign_04_05_sub1/locales/ger/text/ger/briefings/palettes/"
+    },
+    {
+      "take": "data/maps/campaign_02_01/text/ger/briefings/fonts/**",
+      "from": "saga-de",
+      "to": "campaign_04_05_sub1/locales/pol/text/pol/briefings/fonts/"
+    },
+    {
+      "take": "data/maps/campaign_02_01/text/ger/briefings/graphics/hero_dead_f.pcx",
+      "from": "saga-de",
+      "to": "campaign_04_05_sub1/locales/pol/text/pol/briefings/graphics/"
+    },
+    {
+      "take": "data/maps/campaign_02_01/text/ger/briefings/palettes/**",
+      "from": "saga-de",
+      "to": "campaign_04_05_sub1/locales/pol/text/pol/briefings/palettes/"
+    },
+    {
+      "take": "data/maps/campaign_02_01/text/ger/briefings/fonts/**",
+      "from": "saga-de",
+      "to": "campaign_04_05_sub1/locales/rus/text/rus/briefings/fonts/"
+    },
+    {
+      "take": "data/maps/campaign_02_01/text/ger/briefings/graphics/hero_dead_f.pcx",
+      "from": "saga-de",
+      "to": "campaign_04_05_sub1/locales/rus/text/rus/briefings/graphics/"
+    },
+    {
+      "take": "data/maps/campaign_02_01/text/ger/briefings/palettes/**",
+      "from": "saga-de",
+      "to": "campaign_04_05_sub1/locales/rus/text/rus/briefings/palettes/"
+    },
+    {
+      "take": "data/maps/_campaign_04_05_sub1/text/ger/strings.cif",
+      "from": "saga-de",
+      "to": "campaign_04_05_sub1/locales/ger/text/ger/"
+    },
+    {
+      "take": [
+        "data/maps/_campaign_04_05_sub1/text/ger/briefings/0000.hlt",
+        "data/maps/_campaign_04_05_sub1/text/ger/briefings/briefings.txt"
+      ],
+      "from": "saga-de",
+      "to": "campaign_04_05_sub1/locales/ger/text/ger/briefings/"
+    },
+    {
+      "take": "data/maps/_campaign_04_05_sub1/text/ger/briefings/graphics/5_3.pcx",
+      "from": "saga-de",
+      "to": "campaign_04_05_sub1/locales/ger/text/ger/briefings/graphics/"
+    },
+    {
+      "take": [
+        "data/maps/_campaign_04_05_sub1/text/ger/briefings/0000.hlt",
+        "data/maps/_campaign_04_05_sub1/text/ger/briefings/briefings.txt"
+      ],
+      "from": "saga-de",
+      "to": "campaign_04_05_sub1/locales/eng/text/eng/briefings/"
+    },
+    {
+      "take": "data/maps/_campaign_04_05_sub1/text/ger/briefings/graphics/5_3.pcx",
+      "from": "saga-de",
+      "to": "campaign_04_05_sub1/locales/eng/text/eng/briefings/graphics/"
+    },
+    {
+      "take": [
+        "data/maps/_campaign_04_05_sub1/text/ger/briefings/0000.hlt",
+        "data/maps/_campaign_04_05_sub1/text/ger/briefings/briefings.txt"
+      ],
+      "from": "saga-de",
+      "to": "campaign_04_05_sub1/locales/pol/text/pol/briefings/"
+    },
+    {
+      "take": "data/maps/_campaign_04_05_sub1/text/ger/briefings/graphics/5_3.pcx",
+      "from": "saga-de",
+      "to": "campaign_04_05_sub1/locales/pol/text/pol/briefings/graphics/"
+    },
+    {
+      "take": [
+        "data/maps/_campaign_04_05_sub1/text/ger/briefings/0000.hlt"
+      ],
+      "from": "saga-de",
+      "to": "campaign_04_05_sub1/locales/rus/text/rus/briefings/"
+    },
+    {
+      "take": "data/maps/_campaign_04_05_sub1/text/ger/briefings/graphics/5_3.pcx",
+      "from": "saga-de",
+      "to": "campaign_04_05_sub1/locales/rus/text/rus/briefings/graphics/"
+    },
+    {
+      "take": [
+        "data/maps/_campaign_04_05_sub1/map.cif",
+        "data/maps/_campaign_04_05_sub1/map.dat"
+      ],
+      "from": "saga-de",
+      "to": "campaign_04_05_sub1/world/"
+    },
+    {
+      "patch": "campaign_04_05_sub1/locales/eng/text/eng/briefings/briefings.txt",
+      "sha256": "564d794e4c68ff565248b67d9b5106a717c7fcdbc0b4e1a467489357fb971727",
+      "why": "Translate it into English.",
+      "encoding": "cp1252",
+      "edits": [
+        "@ 2  line: BENEATH THE SEA",
+        "@ 6  line: \"\\\"What? Things are that bad up on the surface? Take 10 of my best dragons while I train more,\\\" said Aquarom.\\r\"",
+        "@ 9  line: \"\\\"With you to lead us, we stand a chance!\\\"\\r\""
+      ]
+    },
+    {
+      "patch": "campaign_04_05_sub1/locales/pol/text/pol/briefings/briefings.txt",
+      "sha256": "564d794e4c68ff565248b67d9b5106a717c7fcdbc0b4e1a467489357fb971727",
+      "why": "Translate it into Polish.",
+      "encoding": "cp1250",
+      "edits": [
+        "@ 2  line: POD MORZEM",
+        "@ 6  line: „Co? Na powierzchni jest aż tak źle? Weźcie 10 moich najlepszych smoków, a ja w tym czasie wyszkolę następne” - rzekł Aquarom.",
+        "@ 9  line: „Pod waszym dowództwem mamy szansę!”"
+      ]
+    }
+  ]
+}

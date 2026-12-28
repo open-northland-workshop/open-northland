@@ -1,0 +1,38 @@
+{
+  "steps": [
+    {
+      "take": "data/maps/campaign_02_01/text/eng/briefings/fonts/**",
+      "from": "northland-en",
+      "to": "multiplayer_103_special_militar/text/eng/briefings/fonts/"
+    },
+    {
+      "take": "data/maps/campaign_02_01/text/eng/briefings/palettes/**",
+      "from": "northland-en",
+      "to": "multiplayer_103_special_militar/text/eng/briefings/palettes/"
+    },
+    {
+      "take": "data/maps/multiplayer_103_special_militär/text/eng/briefings/briefings.txt",
+      "from": "northland-en",
+      "to": "multiplayer_103_special_militar/text/eng/briefings/"
+    },
+    {
+      "take": "data/maps/multiplayer_02_06_ressourcen/text/eng/briefings/0000.hlt",
+      "from": "wonder-en",
+      "to": "multiplayer_103_special_militar/text/eng/briefings/"
+    },
+    {
+      "run": "strings-text",
+      "take": "data/maps/multiplayer_103_special_militär/text/eng/strings.cif",
+      "from": "northland-en",
+      "to": "multiplayer_103_special_militar/text/eng/"
+    },
+    {
+      "patch": "multiplayer_103_special_militar/text/eng/strings.ini",
+      "sha256": "2721e9caf6c718ca475373d83e676c43ea2ed334a87114b7b2ba473928299b21",
+      "why": "Take the prefix off the map's name.",
+      "edits": [
+        "@ 2  chars 12-20 delete"
+      ]
+    }
+  ]
+}

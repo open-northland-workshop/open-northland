@@ -1,0 +1,14 @@
+{
+  "steps": [
+    {
+      "take": "CnModMaps/Zdradziecka mielizna/**",
+      "from": "cnmod-1.3.2",
+      "to": "Zdradziecka mielizna/"
+    },
+    {
+      "take": "maps/Zdradziecka mielizna/opennorthland.json",
+      "from": "open-northland",
+      "to": "Zdradziecka mielizna/"
+    }
+  ]
+}

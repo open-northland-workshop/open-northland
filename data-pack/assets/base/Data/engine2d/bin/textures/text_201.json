@@ -1,0 +1,8 @@
+{
+  "steps": [
+    {
+      "take": "Data/engine2d/bin/textures/text_201.pcx",
+      "from": "cnmod-1.3.2"
+    }
+  ]
+}

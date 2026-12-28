@@ -1,0 +1,9 @@
+{
+  "steps": [
+    {
+      "take": "CnModMaps/Zgielk2/**",
+      "from": "cnmod-1.3.2",
+      "to": "Zgielk2/"
+    }
+  ]
+}

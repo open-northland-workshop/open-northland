@@ -1,0 +1,17 @@
+{
+  "steps": [
+    {
+      "take": "data/engine2d/bin/bobs/cr_hum_head_42.bmd",
+      "from": "wonder-pl",
+      "to": "cr_hum_head_42_variant40.bmd"
+    },
+    {
+      "frames": "cr_hum_head_42_variant40.bmd",
+      "take": "sprites/saracen/cr_hum_head_42_variant40.bmd",
+      "from": "open-northland",
+      "map": [
+        "1950-1965 = 0-15"
+      ]
+    }
+  ]
+}

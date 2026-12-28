@@ -1,0 +1,22 @@
+{
+  "steps": [
+    {
+      "run": "film",
+      "take": "DataX/Fmv/Eng/intro.mpg",
+      "from": "wonder-en",
+      "to": "films/video/",
+      "with": {
+        "name": "intro"
+      }
+    },
+    {
+      "run": "film",
+      "take": "DataX/Fmv/Eng/Seq_0000.mpg",
+      "from": "wonder-en",
+      "to": "films/video/",
+      "with": {
+        "name": "seq_0000"
+      }
+    }
+  ]
+}

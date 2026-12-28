@@ -1,0 +1,12 @@
+{
+  "steps": [
+    {
+      "take": [
+        "data/maps/campaign_02_07-sub/map.cif",
+        "data/maps/campaign_02_07-sub/map.dat"
+      ],
+      "from": "northland-en",
+      "to": "campaign_02_07_sub/world/"
+    }
+  ]
+}

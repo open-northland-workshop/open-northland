@@ -1,0 +1,21 @@
+{
+  "steps": [
+    {
+      "take": "data/maps/campaign_03_03_sub3/**",
+      "from": "wonder-pl",
+      "to": "campaign_03_03_sub3/locales/pol/",
+      "except": [
+        "map.cif",
+        "map.dat"
+      ]
+    },
+    {
+      "take": [
+        "data/maps/campaign_03_03_sub3/map.cif",
+        "data/maps/campaign_03_03_sub3/map.dat"
+      ],
+      "from": "wonder-pl",
+      "to": "campaign_03_03_sub3/world/"
+    }
+  ]
+}

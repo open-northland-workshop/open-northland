@@ -1,0 +1,30 @@
+{
+  "steps": [
+    {
+      "take": "data/engine2d/inis/houses/houses.cif",
+      "from": "wonder-pl"
+    },
+    {
+      "patch": "houses.cif",
+      "sha256": "f3f31ed43411c3a48c2636506aef93fa4312ed130f50de0a1061c19bb90e606d",
+      "why": "Name the pack's own house records.",
+      "encoding": "cp1252",
+      "edits": [
+        "@ 2582  word 3: tailor",
+        "@ 11895  char 27 insert: i",
+        "@ 14155  char 25 insert: u"
+      ]
+    },
+    {
+      "patch": "houses.cif",
+      "sha256": "7982ffd7b6134f0565caf633a46e1468bf031d507dcf410ec5138fd399e9b62a",
+      "why": "Keep the game's own viking pottery instead of the mod's.",
+      "encoding": "cp1252",
+      "edits": [
+        "@ 2819  word 3: 30000",
+        "@ 2820  word 3: 45000",
+        "@ 2821  word 3: 45000"
+      ]
+    }
+  ]
+}

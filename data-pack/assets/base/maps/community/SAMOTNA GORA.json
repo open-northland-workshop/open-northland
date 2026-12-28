@@ -1,0 +1,14 @@
+{
+  "steps": [
+    {
+      "take": "CnModMaps/SAMOTNA GORA/**",
+      "from": "cnmod-1.3.2",
+      "to": "SAMOTNA GORA/"
+    },
+    {
+      "take": "maps/SAMOTNA GORA/opennorthland.json",
+      "from": "open-northland",
+      "to": "SAMOTNA GORA/"
+    }
+  ]
+}

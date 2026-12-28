@@ -1,0 +1,9 @@
+{
+  "steps": [
+    {
+      "take": "CnModMaps/multiplayer_104_militar/**",
+      "from": "cnmod-1.3.2",
+      "to": "multiplayer_104_militar/"
+    }
+  ]
+}

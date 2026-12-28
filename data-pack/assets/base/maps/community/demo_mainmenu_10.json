@@ -1,0 +1,9 @@
+{
+  "steps": [
+    {
+      "take": "CnModMaps/demo_mainmenu_10/**",
+      "from": "cnmod-1.3.2",
+      "to": "demo_mainmenu_10/"
+    }
+  ]
+}

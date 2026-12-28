@@ -1,0 +1,9 @@
+{
+  "steps": [
+    {
+      "take": "voices/campaigns/asgard/maps/**",
+      "from": "open-northland-restricted-assets",
+      "to": "maps/"
+    }
+  ]
+}

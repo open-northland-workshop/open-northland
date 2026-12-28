@@ -1,0 +1,90 @@
+{
+  "steps": [
+    {
+      "run": "strings-text",
+      "take": "data/maps/campaign_02_05/text/eng/strings.cif",
+      "from": "northland-it",
+      "to": "campaign_02_05/locales/ita/text/ita/"
+    },
+    {
+      "patch": "campaign_02_05/locales/ita/text/ita/strings.ini",
+      "sha256": "4e89bf27b533d0ec63d65569be3c05c3111f02da5438ef24fe5c86e31b11dc61",
+      "why": "Write the accents the original spells with an apostrophe, correct its errors and use the names of the game's Italian texts.",
+      "encoding": "cp1252",
+      "edits": [
+        "@ 4  chars 22-27: tribù",
+        "@ 4  chars 53-58: unità",
+        "@ 5  chars 22-27: tribù",
+        "@ 5  chars 65-69: così",
+        "@ 7  chars 22-27: tribù",
+        "@ 7  chars 53-58: unità",
+        "@ 8  chars 22-27: tribù",
+        "@ 8  chars 53-58: unità",
+        "@ 9  chars 22-27: tribù",
+        "@ 9  chars 53-58: unità",
+        "@ 10  chars 22-27: tribù",
+        "@ 10  chars 53-58: unità",
+        "@ 11  chars 23-28: tribù",
+        "@ 11  chars 54-59: unità",
+        "@ 12  chars 41-46: unità",
+        "@ 13  chars 41-46: unità",
+        "@ 14  chars 41-46: unità",
+        "@ 15  chars 41-46: unità",
+        "@ 16  chars 42-46: così",
+        "@ 19  chars 13-18: Tribù"
+      ]
+    },
+    {
+      "take": "data/maps/campaign_02_05/text/eng/**",
+      "from": "northland-en",
+      "to": "campaign_02_05/locales/ita/text/ita/",
+      "except": [
+        "briefings/briefings.txt",
+        "strings.cif"
+      ]
+    },
+    {
+      "take": "data/maps/campaign_02_05/text/eng/briefings/briefings.txt",
+      "from": "northland-it",
+      "to": "campaign_02_05/locales/ita/text/ita/briefings/"
+    },
+    {
+      "patch": "campaign_02_05/locales/ita/text/ita/briefings/briefings.txt",
+      "sha256": "c68bc14301a80b1ad352040c58c20190b09d60263453ab759ab5ba90dc8bbc06",
+      "why": "Write the accents the original spells with an apostrophe, and correct its spelling.",
+      "encoding": "cp1252",
+      "edits": [
+        "@ 20  chars 9-10: è",
+        "@ 22  chars 2-8: PERCHÉ",
+        "@ 22  chars 73-76: più",
+        "@ 27  chars 31-34: ciò",
+        "@ 27  chars 133-134: è",
+        "@ 29  chars 23-24: è",
+        "@ 39  chars 36-39: più",
+        "@ 39  chars 170-173: più",
+        "@ 46  word 3: esploratori",
+        "@ 52  chars 184-187: più",
+        "@ 60  chars 59-63: sarà",
+        "@ 62  chars 18-19: è",
+        "@ 69  chars 28-36: riuscirà",
+        "@ 74  chars 9-10: è",
+        "@ 74  chars 43-51: Riuscirà",
+        "@ 78  chars 36-39: più",
+        "@ 96  chars 37-38: è",
+        "@ 96  chars 120-127: rimarrà",
+        "@ 104  chars 40-41: è",
+        "@ 104  chars 108-109: è",
+        "@ 104  chars 199-206: rimarrà",
+        "@ 112  chars 40-41: è",
+        "@ 112  chars 118-119: è",
+        "@ 112  chars 205-212: rimarrà",
+        "@ 120  chars 40-41: è",
+        "@ 120  chars 117-118: è",
+        "@ 120  chars 204-211: rimarrà",
+        "@ 128  chars 40-41: è",
+        "@ 128  chars 92-93: è",
+        "@ 128  chars 179-186: rimarrà"
+      ]
+    }
+  ]
+}

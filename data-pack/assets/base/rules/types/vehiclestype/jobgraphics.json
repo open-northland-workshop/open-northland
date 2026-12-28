@@ -1,0 +1,29 @@
+{
+  "steps": [
+    {
+      "take": "DataCnmd/types/vehiclestype/jobgraphics.ini",
+      "from": "cnmod-1.3.2"
+    },
+    {
+      "patch": "jobgraphics.ini",
+      "sha256": "b5cad694efedbbc51b57113b67f7d65092333f310c4c600c6dc449e3e6aee80e",
+      "why": "Let every nation build the viking trade ship.",
+      "edits": [
+        "@ 64  word 6: ve_test_ship",
+        "@ 64  word 12: ve_test_ship_s",
+        "@ 99  copy 27",
+        "@ 99  copy 28",
+        "@ 99  copy 23",
+        "@ 99  insert: \"\\r\"",
+        "@ 99  copy 1",
+        "@ 99  copy 74",
+        "@ 125  copy 23",
+        "@ 125  insert: \"\\r\"",
+        "@ 125  copy 1",
+        "@ 125  copy 104",
+        "@ 125  copy 27",
+        "@ 125  copy 28"
+      ]
+    }
+  ]
+}

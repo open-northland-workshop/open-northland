@@ -1,0 +1,14 @@
+{
+  "steps": [
+    {
+      "take": "CnModMaps/WYSPY POLNOCY/**",
+      "from": "cnmod-1.3.2",
+      "to": "WYSPY POLNOCY/"
+    },
+    {
+      "take": "maps/WYSPY POLNOCY/opennorthland.json",
+      "from": "open-northland",
+      "to": "WYSPY POLNOCY/"
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "steps": [
+    {
+      "take": "data/engine2d/bin/textures/tran_water_coast.pcx",
+      "from": "wonder-pl"
+    }
+  ]
+}

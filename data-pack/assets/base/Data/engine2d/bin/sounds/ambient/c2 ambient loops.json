@@ -1,0 +1,8 @@
+{
+  "steps": [
+    {
+      "take": "data/engine2d/bin/sounds/ambient/c2 ambient loops.txt",
+      "from": "wonder-pl"
+    }
+  ]
+}

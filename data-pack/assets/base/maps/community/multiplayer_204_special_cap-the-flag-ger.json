@@ -1,0 +1,41 @@
+{
+  "steps": [
+    {
+      "take": "data/maps/multiplayer_204_special_cap-the-flag/text/pol/**",
+      "from": "wonder-pl",
+      "to": "multiplayer_204_special_cap-the-flag/text/ger/",
+      "except": [
+        "briefings/fonts/font10.fnt",
+        "briefings/fonts/font12.fnt",
+        "briefings/fonts/fonthead16bld.fnt",
+        "strings.cif",
+        "briefings/briefings.txt"
+      ]
+    },
+    {
+      "take": "data/maps/campaign_02_01/text/ger/briefings/fonts/**",
+      "from": "saga-de",
+      "to": "multiplayer_204_special_cap-the-flag/text/ger/briefings/fonts/"
+    },
+    {
+      "take": "data/maps/multiplayer_204_special_cap-the-flag/text/ger/briefings/briefings.txt",
+      "from": "saga-de",
+      "to": "multiplayer_204_special_cap-the-flag/text/ger/briefings/"
+    },
+    {
+      "run": "strings-text",
+      "take": "data/maps/multiplayer_204_special_cap-the-flag/text/ger/strings.cif",
+      "from": "saga-de",
+      "to": "multiplayer_204_special_cap-the-flag/text/ger/"
+    },
+    {
+      "patch": "multiplayer_204_special_cap-the-flag/text/ger/strings.ini",
+      "sha256": "368a7349594525acda6c294c5a668931d8ba0d7e5e9fef6bcaba0be52d0e84a7",
+      "why": "Take the prefix off the map's name.",
+      "encoding": "cp1252",
+      "edits": [
+        "@ 2  chars 12-24 delete"
+      ]
+    }
+  ]
+}

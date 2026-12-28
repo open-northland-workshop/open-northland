@@ -1,0 +1,9 @@
+{
+  "steps": [
+    {
+      "take": "data/gui/fonts/**",
+      "from": "wonder-pl",
+      "to": "fonts/"
+    }
+  ]
+}

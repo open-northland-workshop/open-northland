@@ -1,0 +1,19 @@
+{
+  "steps": [
+    {
+      "take": "data/engine2d/bin/bobs/cr_hum_body_79.bmd",
+      "from": "wonder-pl",
+      "to": "cr_hum_body_79_variant735.bmd"
+    },
+    {
+      "frames": "cr_hum_body_79_variant735.bmd",
+      "take": "sprites/egypt/cr_hum_body_79_variant735.bmd",
+      "from": "open-northland",
+      "map": [
+        "0-149 = 0-149",
+        "306-439 = 150-283",
+        "536-631 = 284-379"
+      ]
+    }
+  ]
+}

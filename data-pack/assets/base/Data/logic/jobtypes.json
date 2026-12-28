@@ -1,0 +1,17 @@
+{
+  "steps": [
+    {
+      "take": "Data/logic/jobtypes.ini",
+      "from": "cnmod-1.3.2"
+    },
+    {
+      "patch": "jobtypes.ini",
+      "sha256": "c9dc4950e9477c78497cca775c1e603ea699fb0114ca0bfa98d8938d8e436618",
+      "why": "Drop the saber and axe trades, with their passenger slots in vehicles.",
+      "edits": [
+        "@ 454-493  delete",
+        "@ 550-560  delete"
+      ]
+    }
+  ]
+}

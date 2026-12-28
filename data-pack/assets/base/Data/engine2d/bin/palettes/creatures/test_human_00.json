@@ -1,0 +1,8 @@
+{
+  "steps": [
+    {
+      "take": "data/engine2d/bin/palettes/creatures/test_human_00.pcx",
+      "from": "wonder-pl"
+    }
+  ]
+}

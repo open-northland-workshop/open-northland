@@ -1,0 +1,11 @@
+{
+  "steps": [
+    {
+      "take": [
+        "Data/engine2d/bin/bobs/ls_menu_logos.bmd",
+        "Data/engine2d/bin/bobs/ls_menu_logos_s.bmd"
+      ],
+      "from": "cnmod-1.3.2"
+    }
+  ]
+}

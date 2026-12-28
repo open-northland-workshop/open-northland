@@ -1,0 +1,30 @@
+{
+  "steps": [
+    {
+      "take": "data/maps/tutorial_001/text/eng/**",
+      "from": "northland-en",
+      "to": "tutorial_001/text/ita/",
+      "except": [
+        "briefings/0006.hlt",
+        "briefings/briefings.txt",
+        "strings.cif"
+      ]
+    },
+    {
+      "run": "strings-text",
+      "take": "data/maps/tutorial_001/text/eng/strings.cif",
+      "from": "northland-it",
+      "to": "tutorial_001/text/ita/"
+    },
+    {
+      "patch": "tutorial_001/text/ita/strings.ini",
+      "sha256": "8db7b50431efffcb9db43d7ecf15ef7c3d9905b40e20804ca7b6ef2e616aa97b",
+      "why": "Write the accents the original spells with an apostrophe, correct its errors and use the names of the game's Italian texts.",
+      "encoding": "cp1252",
+      "edits": [
+        "@ 7  insert: stringn 5 \"Fai sposare Knut e Ulla e falli vivere nella stessa casa.\"",
+        "@ 15  chars 32-36: darà"
+      ]
+    }
+  ]
+}

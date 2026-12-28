@@ -1,0 +1,1917 @@
+{
+  "version": 1,
+  "sets": [
+    {
+      "id": "viking",
+      "nation": "viking",
+      "looks": [
+        {
+          "houseType": "work_well_00",
+          "record": {
+            "tribe": "viking",
+            "house": "viking well"
+          }
+        },
+        {
+          "houseType": "work_hive_00",
+          "record": {
+            "tribe": "viking",
+            "house": "viking hive"
+          }
+        },
+        {
+          "houseType": "stock_00",
+          "record": {
+            "tribe": "viking",
+            "house": "viking stock"
+          }
+        },
+        {
+          "houseType": "stock_01",
+          "record": {
+            "tribe": "viking",
+            "house": "viking stock"
+          }
+        },
+        {
+          "houseType": "stock_02",
+          "record": {
+            "tribe": "viking",
+            "house": "viking stock"
+          }
+        },
+        {
+          "houseType": "home_level_00",
+          "record": {
+            "tribe": "viking",
+            "house": "viking home"
+          }
+        },
+        {
+          "houseType": "home_level_01",
+          "record": {
+            "tribe": "viking",
+            "house": "viking home"
+          }
+        },
+        {
+          "houseType": "home_level_02",
+          "record": {
+            "tribe": "viking",
+            "house": "viking home"
+          }
+        },
+        {
+          "houseType": "home_level_03",
+          "record": {
+            "tribe": "viking",
+            "house": "viking home"
+          }
+        },
+        {
+          "houseType": "home_level_04",
+          "record": {
+            "tribe": "viking",
+            "house": "viking home"
+          }
+        },
+        {
+          "houseType": "work_farm_00",
+          "record": {
+            "tribe": "viking",
+            "house": "viking farm"
+          }
+        },
+        {
+          "houseType": "work_mill_00",
+          "record": {
+            "tribe": "viking",
+            "house": "viking mill"
+          }
+        },
+        {
+          "houseType": "work_bakery_00",
+          "record": {
+            "tribe": "viking",
+            "house": "viking bakery"
+          }
+        },
+        {
+          "houseType": "work_bakery_01",
+          "record": {
+            "tribe": "viking",
+            "house": "viking bakery"
+          }
+        },
+        {
+          "houseType": "work_brewery",
+          "record": {
+            "tribe": "viking",
+            "house": "viking brewery"
+          }
+        },
+        {
+          "houseType": "work_joinery_00",
+          "record": {
+            "tribe": "viking",
+            "house": "viking joinery"
+          }
+        },
+        {
+          "houseType": "work_joinery_01",
+          "record": {
+            "tribe": "viking",
+            "house": "viking joinery"
+          }
+        },
+        {
+          "houseType": "work_joinery_02",
+          "record": {
+            "tribe": "viking",
+            "house": "viking joinery"
+          }
+        },
+        {
+          "houseType": "work_joinery_03",
+          "record": {
+            "tribe": "viking",
+            "house": "viking joinery"
+          }
+        },
+        {
+          "houseType": "work_armory_00",
+          "record": {
+            "tribe": "viking",
+            "house": "viking armory"
+          }
+        },
+        {
+          "houseType": "work_armory_01",
+          "record": {
+            "tribe": "viking",
+            "house": "viking armory"
+          }
+        },
+        {
+          "houseType": "work_animal_farm",
+          "record": {
+            "tribe": "viking",
+            "house": "viking animal farm"
+          }
+        },
+        {
+          "houseType": "work_tailor_00",
+          "record": {
+            "tribe": "viking",
+            "house": "viking tailor"
+          }
+        },
+        {
+          "houseType": "work_tailor_01",
+          "record": {
+            "tribe": "viking",
+            "house": "viking tailor"
+          }
+        },
+        {
+          "houseType": "work_herb_hut",
+          "record": {
+            "tribe": "viking",
+            "house": "viking herb hut"
+          }
+        },
+        {
+          "houseType": "work_druid_00",
+          "record": {
+            "tribe": "viking",
+            "house": "viking druid hut"
+          }
+        },
+        {
+          "houseType": "work_druid_01",
+          "record": {
+            "tribe": "viking",
+            "house": "viking druid hut"
+          }
+        },
+        {
+          "houseType": "work_smithy_00",
+          "record": {
+            "tribe": "viking",
+            "house": "viking smithy"
+          }
+        },
+        {
+          "houseType": "work_smithy_01",
+          "record": {
+            "tribe": "viking",
+            "house": "viking smithy"
+          }
+        },
+        {
+          "houseType": "work_coin_mint",
+          "record": {
+            "tribe": "viking",
+            "house": "viking coin mint"
+          }
+        },
+        {
+          "houseType": "work_mason_hut_00",
+          "record": {
+            "tribe": "viking",
+            "house": "viking mason hut"
+          }
+        },
+        {
+          "houseType": "work_mason_hut_01",
+          "record": {
+            "tribe": "viking",
+            "house": "viking mason hut"
+          }
+        },
+        {
+          "houseType": "school",
+          "record": {
+            "tribe": "viking",
+            "house": "viking school"
+          }
+        },
+        {
+          "houseType": "barracks",
+          "record": {
+            "tribe": "viking",
+            "house": "viking barracks"
+          }
+        },
+        {
+          "houseType": "tower_00",
+          "record": {
+            "tribe": "viking",
+            "house": "viking tower"
+          }
+        },
+        {
+          "houseType": "tower_01",
+          "record": {
+            "tribe": "viking",
+            "house": "viking tower"
+          }
+        },
+        {
+          "houseType": "headquarters",
+          "variant": "ship",
+          "record": {
+            "tribe": "viking",
+            "house": "viking headquarters"
+          }
+        },
+        {
+          "houseType": "headquarters",
+          "variant": "hall",
+          "record": {
+            "tribe": "viking",
+            "house": "viking headquarters house"
+          }
+        },
+        {
+          "houseType": "work_temple",
+          "record": {
+            "tribe": "viking",
+            "house": "viking temple"
+          }
+        },
+        {
+          "houseType": "handcart",
+          "record": {
+            "tribe": "viking",
+            "house": "viking handcart"
+          }
+        },
+        {
+          "houseType": "oxcart",
+          "record": {
+            "tribe": "viking",
+            "house": "viking oxcart"
+          }
+        },
+        {
+          "houseType": "catapult",
+          "record": {
+            "tribe": "viking",
+            "house": "viking catapult"
+          }
+        },
+        {
+          "houseType": "ship_small",
+          "record": {
+            "tribe": "viking",
+            "house": "viking ship small"
+          }
+        },
+        {
+          "houseType": "ship_big",
+          "record": {
+            "tribe": "viking",
+            "house": "viking ship big"
+          }
+        },
+        {
+          "houseType": "work_pottery_00",
+          "record": {
+            "tribe": "viking",
+            "house": "viking pottery"
+          }
+        },
+        {
+          "houseType": "work_pottery_01",
+          "record": {
+            "tribe": "viking",
+            "house": "viking pottery"
+          }
+        },
+        {
+          "houseType": "work_pottery_02",
+          "record": {
+            "tribe": "viking",
+            "house": "viking pottery"
+          }
+        }
+      ]
+    },
+    {
+      "id": "frank",
+      "nation": "frank",
+      "looks": [
+        {
+          "houseType": "oxcart",
+          "record": {
+            "tribe": "frank",
+            "house": "frank oxcart"
+          }
+        },
+        {
+          "houseType": "catapult",
+          "record": {
+            "tribe": "frank",
+            "house": "frank catapult"
+          }
+        },
+        {
+          "houseType": "work_animal_farm",
+          "record": {
+            "tribe": "frank",
+            "house": "frank farmhouse"
+          }
+        },
+        {
+          "houseType": "barracks",
+          "record": {
+            "tribe": "frank",
+            "house": "frank castle"
+          }
+        },
+        {
+          "houseType": "work_smithy_00",
+          "record": {
+            "tribe": "frank",
+            "house": "frank workhouse 01"
+          }
+        },
+        {
+          "houseType": "work_smithy_01",
+          "record": {
+            "tribe": "frank",
+            "house": "frank workhouse 01"
+          }
+        },
+        {
+          "houseType": "work_bakery_00",
+          "record": {
+            "tribe": "frank",
+            "house": "frank workhouse 02"
+          }
+        },
+        {
+          "houseType": "work_bakery_01",
+          "record": {
+            "tribe": "frank",
+            "house": "frank workhouse 02"
+          }
+        },
+        {
+          "houseType": "home_level_00",
+          "variant": "timber",
+          "record": {
+            "tribe": "frank",
+            "house": "frank home"
+          }
+        },
+        {
+          "houseType": "home_level_01",
+          "variant": "stone",
+          "record": {
+            "tribe": "frank",
+            "house": "frank home"
+          }
+        },
+        {
+          "houseType": "home_level_02",
+          "variant": "gabled",
+          "record": {
+            "tribe": "frank",
+            "house": "frank home"
+          }
+        },
+        {
+          "houseType": "home_level_03",
+          "record": {
+            "tribe": "frank",
+            "house": "frank home"
+          }
+        },
+        {
+          "houseType": "home_level_04",
+          "record": {
+            "tribe": "frank",
+            "house": "frank home"
+          }
+        },
+        {
+          "houseType": "work_pottery_00",
+          "record": {
+            "tribe": "frank",
+            "house": "frank pottery"
+          }
+        },
+        {
+          "houseType": "work_pottery_01",
+          "record": {
+            "tribe": "frank",
+            "house": "frank pottery"
+          }
+        },
+        {
+          "houseType": "work_pottery_02",
+          "record": {
+            "tribe": "frank",
+            "house": "frank pottery"
+          }
+        },
+        {
+          "houseType": "stock_00",
+          "record": {
+            "tribe": "frank",
+            "house": "frank barn"
+          }
+        },
+        {
+          "houseType": "stock_01",
+          "record": {
+            "tribe": "frank",
+            "house": "frank barn"
+          }
+        },
+        {
+          "houseType": "stock_02",
+          "record": {
+            "tribe": "frank",
+            "house": "frank barn"
+          }
+        },
+        {
+          "houseType": "tower_00",
+          "record": {
+            "tribe": "frank",
+            "house": "frank tower"
+          }
+        },
+        {
+          "houseType": "tower_01",
+          "record": {
+            "tribe": "frank",
+            "house": "frank tower"
+          }
+        },
+        {
+          "houseType": "work_well_00",
+          "record": {
+            "tribe": "frank",
+            "house": "frank well"
+          }
+        },
+        {
+          "houseType": "work_hive_00",
+          "record": {
+            "tribe": "frank",
+            "house": "frank hive"
+          }
+        },
+        {
+          "houseType": "work_farm_00",
+          "record": {
+            "tribe": "frank",
+            "house": "frank farm"
+          }
+        },
+        {
+          "houseType": "work_mill_00",
+          "record": {
+            "tribe": "frank",
+            "house": "frank mill"
+          }
+        },
+        {
+          "houseType": "work_mason_hut_00",
+          "record": {
+            "tribe": "frank",
+            "house": "frank mason hut"
+          }
+        },
+        {
+          "houseType": "work_mason_hut_01",
+          "record": {
+            "tribe": "frank",
+            "house": "frank mason hut"
+          }
+        },
+        {
+          "houseType": "work_brewery",
+          "record": {
+            "tribe": "frank",
+            "house": "frank brewery"
+          }
+        },
+        {
+          "houseType": "work_joinery_00",
+          "record": {
+            "tribe": "frank",
+            "house": "frank joinery"
+          }
+        },
+        {
+          "houseType": "work_joinery_01",
+          "record": {
+            "tribe": "frank",
+            "house": "frank joinery"
+          }
+        },
+        {
+          "houseType": "work_joinery_02",
+          "record": {
+            "tribe": "frank",
+            "house": "frank joinery"
+          }
+        },
+        {
+          "houseType": "work_joinery_03",
+          "record": {
+            "tribe": "frank",
+            "house": "frank joinery"
+          }
+        },
+        {
+          "houseType": "work_armory_00",
+          "record": {
+            "tribe": "frank",
+            "house": "frank armory"
+          }
+        },
+        {
+          "houseType": "work_armory_01",
+          "record": {
+            "tribe": "frank",
+            "house": "frank armory"
+          }
+        },
+        {
+          "houseType": "work_tailor_00",
+          "record": {
+            "tribe": "frank",
+            "house": "frank workhouse 03"
+          }
+        },
+        {
+          "houseType": "work_tailor_01",
+          "record": {
+            "tribe": "frank",
+            "house": "frank workhouse 03"
+          }
+        },
+        {
+          "houseType": "headquarters",
+          "record": {
+            "tribe": "frank",
+            "house": "frank headquarters"
+          }
+        },
+        {
+          "houseType": "work_temple",
+          "record": {
+            "tribe": "frank",
+            "house": "frank church"
+          }
+        },
+        {
+          "houseType": "work_herb_hut",
+          "record": {
+            "tribe": "frank",
+            "house": "frank herb hut"
+          }
+        },
+        {
+          "houseType": "work_druid_00",
+          "record": {
+            "tribe": "frank",
+            "house": "frank druid hut"
+          }
+        },
+        {
+          "houseType": "work_druid_01",
+          "record": {
+            "tribe": "frank",
+            "house": "frank druid hut"
+          }
+        },
+        {
+          "houseType": "school",
+          "record": {
+            "tribe": "frank",
+            "house": "frank school"
+          }
+        },
+        {
+          "houseType": "handcart",
+          "record": {
+            "tribe": "frank",
+            "house": "frank handcart"
+          }
+        },
+        {
+          "houseType": "work_coin_mint",
+          "record": {
+            "tribe": "frank",
+            "house": "frank townhall"
+          }
+        },
+        {
+          "houseType": "ship_small",
+          "record": {
+            "tribe": "frank",
+            "house": "frank ship small"
+          }
+        },
+        {
+          "houseType": "ship_big",
+          "record": {
+            "tribe": "frank",
+            "house": "frank ship big"
+          }
+        },
+        {
+          "houseType": "home_level_00",
+          "variant": "stone",
+          "record": {
+            "tribe": "frank",
+            "house": "frank patricianhouse 01"
+          },
+          "mapOnly": true
+        },
+        {
+          "houseType": "home_level_01",
+          "variant": "patrician",
+          "record": {
+            "tribe": "frank",
+            "house": "frank patricianhouse 02"
+          },
+          "mapOnly": true
+        },
+        {
+          "houseType": "home_level_02",
+          "variant": "patrician",
+          "record": {
+            "tribe": "frank",
+            "house": "frank patricianhouse 03"
+          },
+          "mapOnly": true
+        }
+      ]
+    },
+    {
+      "id": "byzantine",
+      "nation": "byzantine",
+      "looks": [
+        {
+          "houseType": "handcart",
+          "record": {
+            "tribe": "byzantine",
+            "house": "byzantine handcart"
+          }
+        },
+        {
+          "houseType": "oxcart",
+          "record": {
+            "tribe": "byzantine",
+            "house": "byzantine oxcart"
+          }
+        },
+        {
+          "houseType": "catapult",
+          "record": {
+            "tribe": "byzantine",
+            "house": "byzantine catapult"
+          }
+        },
+        {
+          "houseType": "ship_small",
+          "record": {
+            "tribe": "byzantine",
+            "house": "byzantine ship small"
+          }
+        },
+        {
+          "houseType": "ship_big",
+          "record": {
+            "tribe": "byzantine",
+            "house": "byzantine ship big"
+          }
+        },
+        {
+          "houseType": "work_temple",
+          "record": {
+            "tribe": "byzantine",
+            "house": "byzantine library"
+          }
+        },
+        {
+          "houseType": "work_coin_mint",
+          "record": {
+            "tribe": "byzantine",
+            "house": "byzantine coin mint"
+          }
+        },
+        {
+          "houseType": "stock_00",
+          "record": {
+            "tribe": "byzantine",
+            "house": "byzantine harbour01"
+          }
+        },
+        {
+          "houseType": "stock_01",
+          "record": {
+            "tribe": "byzantine",
+            "house": "byzantine harbour01"
+          }
+        },
+        {
+          "houseType": "stock_02",
+          "record": {
+            "tribe": "byzantine",
+            "house": "byzantine harbour01"
+          }
+        },
+        {
+          "houseType": "school",
+          "record": {
+            "tribe": "byzantine",
+            "house": "byzantine school"
+          }
+        },
+        {
+          "houseType": "work_animal_farm",
+          "record": {
+            "tribe": "byzantine",
+            "house": "byzantine animal farm"
+          }
+        },
+        {
+          "houseType": "work_smithy_00",
+          "record": {
+            "tribe": "byzantine",
+            "house": "byzantine chapel"
+          }
+        },
+        {
+          "houseType": "work_smithy_01",
+          "record": {
+            "tribe": "byzantine",
+            "house": "byzantine chapel"
+          }
+        },
+        {
+          "houseType": "headquarters",
+          "record": {
+            "tribe": "byzantine",
+            "house": "byzantine cathedral"
+          }
+        },
+        {
+          "houseType": "work_farm_00",
+          "record": {
+            "tribe": "byzantine",
+            "house": "byzantine harbour02"
+          }
+        },
+        {
+          "houseType": "work_mill_00",
+          "record": {
+            "tribe": "byzantine",
+            "house": "byzantine mill"
+          }
+        },
+        {
+          "houseType": "work_armory_00",
+          "record": {
+            "tribe": "byzantine",
+            "house": "byzantine mansion"
+          }
+        },
+        {
+          "houseType": "work_armory_01",
+          "record": {
+            "tribe": "byzantine",
+            "house": "byzantine mansion"
+          }
+        },
+        {
+          "houseType": "work_bakery_00",
+          "record": {
+            "tribe": "byzantine",
+            "house": "byzantine market"
+          }
+        },
+        {
+          "houseType": "work_bakery_01",
+          "record": {
+            "tribe": "byzantine",
+            "house": "byzantine market"
+          }
+        },
+        {
+          "houseType": "home_level_00",
+          "record": {
+            "tribe": "byzantine",
+            "house": "byzantine home"
+          }
+        },
+        {
+          "houseType": "home_level_01",
+          "variant": "slate",
+          "record": {
+            "tribe": "byzantine",
+            "house": "byzantine home"
+          }
+        },
+        {
+          "houseType": "home_level_02",
+          "variant": "slate",
+          "record": {
+            "tribe": "byzantine",
+            "house": "byzantine home"
+          }
+        },
+        {
+          "houseType": "home_level_03",
+          "variant": "slate",
+          "record": {
+            "tribe": "byzantine",
+            "house": "byzantine home"
+          }
+        },
+        {
+          "houseType": "home_level_04",
+          "record": {
+            "tribe": "byzantine",
+            "house": "byzantine home"
+          }
+        },
+        {
+          "houseType": "work_mason_hut_00",
+          "record": {
+            "tribe": "byzantine",
+            "house": "byzantine doorhouse"
+          }
+        },
+        {
+          "houseType": "work_mason_hut_01",
+          "record": {
+            "tribe": "byzantine",
+            "house": "byzantine doorhouse"
+          }
+        },
+        {
+          "houseType": "work_druid_00",
+          "record": {
+            "tribe": "byzantine",
+            "house": "byzantine druid hut"
+          }
+        },
+        {
+          "houseType": "work_druid_01",
+          "record": {
+            "tribe": "byzantine",
+            "house": "byzantine druid hut"
+          }
+        },
+        {
+          "houseType": "work_herb_hut",
+          "record": {
+            "tribe": "byzantine",
+            "house": "byzantine herb hut"
+          }
+        },
+        {
+          "houseType": "tower_00",
+          "record": {
+            "tribe": "byzantine",
+            "house": "byzantine tower"
+          }
+        },
+        {
+          "houseType": "tower_01",
+          "record": {
+            "tribe": "byzantine",
+            "house": "byzantine tower"
+          }
+        },
+        {
+          "houseType": "work_tailor_00",
+          "record": {
+            "tribe": "byzantine",
+            "house": "byzantine work01"
+          }
+        },
+        {
+          "houseType": "work_tailor_01",
+          "record": {
+            "tribe": "byzantine",
+            "house": "byzantine work01"
+          }
+        },
+        {
+          "houseType": "work_joinery_00",
+          "record": {
+            "tribe": "byzantine",
+            "house": "byzantine work03"
+          }
+        },
+        {
+          "houseType": "work_joinery_01",
+          "record": {
+            "tribe": "byzantine",
+            "house": "byzantine work03"
+          }
+        },
+        {
+          "houseType": "work_joinery_02",
+          "record": {
+            "tribe": "byzantine",
+            "house": "byzantine work03"
+          }
+        },
+        {
+          "houseType": "work_joinery_03",
+          "record": {
+            "tribe": "byzantine",
+            "house": "byzantine work03"
+          }
+        },
+        {
+          "houseType": "work_brewery",
+          "record": {
+            "tribe": "byzantine",
+            "house": "byzantine work02"
+          }
+        },
+        {
+          "houseType": "barracks",
+          "record": {
+            "tribe": "byzantine",
+            "house": "byzantine kaserne"
+          }
+        },
+        {
+          "houseType": "work_hive_00",
+          "record": {
+            "tribe": "byzantine",
+            "house": "byzantine hive"
+          }
+        },
+        {
+          "houseType": "work_well_00",
+          "record": {
+            "tribe": "byzantine",
+            "house": "byzantine well"
+          }
+        },
+        {
+          "houseType": "work_pottery_00",
+          "record": {
+            "tribe": "byzantine",
+            "house": "byzantine palace"
+          }
+        },
+        {
+          "houseType": "work_pottery_01",
+          "record": {
+            "tribe": "byzantine",
+            "house": "byzantine palace"
+          }
+        },
+        {
+          "houseType": "work_pottery_02",
+          "record": {
+            "tribe": "byzantine",
+            "house": "byzantine palace"
+          }
+        },
+        {
+          "houseType": "home_level_03",
+          "variant": "terracotta",
+          "record": {
+            "tribe": "byzantine",
+            "house": "byzantine home01"
+          },
+          "mapOnly": true
+        },
+        {
+          "houseType": "home_level_02",
+          "variant": "terracotta",
+          "record": {
+            "tribe": "byzantine",
+            "house": "byzantine home02"
+          },
+          "mapOnly": true
+        },
+        {
+          "houseType": "home_level_01",
+          "variant": "terracotta",
+          "record": {
+            "tribe": "byzantine",
+            "house": "byzantine home03"
+          },
+          "mapOnly": true
+        }
+      ]
+    },
+    {
+      "id": "saracen",
+      "nation": "saracen",
+      "looks": [
+        {
+          "houseType": "handcart",
+          "record": {
+            "tribe": "saracen",
+            "house": "saracen handcart"
+          }
+        },
+        {
+          "houseType": "oxcart",
+          "record": {
+            "tribe": "saracen",
+            "house": "saracen oxcart"
+          }
+        },
+        {
+          "houseType": "catapult",
+          "record": {
+            "tribe": "saracen",
+            "house": "saracen catapult"
+          }
+        },
+        {
+          "houseType": "ship_small",
+          "record": {
+            "tribe": "saracen",
+            "house": "saracen ship small"
+          }
+        },
+        {
+          "houseType": "ship_big",
+          "record": {
+            "tribe": "saracen",
+            "house": "saracen ship big"
+          }
+        },
+        {
+          "houseType": "barracks",
+          "record": {
+            "tribe": "saracen",
+            "house": "saracen fortress"
+          }
+        },
+        {
+          "houseType": "stock_00",
+          "variant": "tower_house",
+          "record": {
+            "tribe": "saracen",
+            "house": "saracen market"
+          }
+        },
+        {
+          "houseType": "stock_01",
+          "record": {
+            "tribe": "saracen",
+            "house": "saracen market"
+          }
+        },
+        {
+          "houseType": "stock_02",
+          "record": {
+            "tribe": "saracen",
+            "house": "saracen market"
+          }
+        },
+        {
+          "houseType": "work_animal_farm",
+          "record": {
+            "tribe": "saracen",
+            "house": "saracen tent 05"
+          }
+        },
+        {
+          "houseType": "work_farm_00",
+          "record": {
+            "tribe": "saracen",
+            "house": "saracen farm"
+          }
+        },
+        {
+          "houseType": "work_mill_00",
+          "record": {
+            "tribe": "saracen",
+            "house": "saracen mill"
+          }
+        },
+        {
+          "houseType": "work_pottery_00",
+          "variant": "large_tent",
+          "record": {
+            "tribe": "saracen",
+            "house": "saracen pottery"
+          }
+        },
+        {
+          "houseType": "work_pottery_01",
+          "record": {
+            "tribe": "saracen",
+            "house": "saracen pottery"
+          }
+        },
+        {
+          "houseType": "work_pottery_02",
+          "record": {
+            "tribe": "saracen",
+            "house": "saracen pottery"
+          }
+        },
+        {
+          "houseType": "work_bakery_00",
+          "variant": "bakery",
+          "record": {
+            "tribe": "saracen",
+            "house": "saracen bakery"
+          }
+        },
+        {
+          "houseType": "work_bakery_01",
+          "record": {
+            "tribe": "saracen",
+            "house": "saracen bakery"
+          }
+        },
+        {
+          "houseType": "work_well_00",
+          "record": {
+            "tribe": "saracen",
+            "house": "saracen well"
+          }
+        },
+        {
+          "houseType": "work_hive_00",
+          "record": {
+            "tribe": "saracen",
+            "house": "saracen hive"
+          }
+        },
+        {
+          "houseType": "work_brewery",
+          "record": {
+            "tribe": "saracen",
+            "house": "saracen brewery"
+          }
+        },
+        {
+          "houseType": "work_joinery_00",
+          "record": {
+            "tribe": "saracen",
+            "house": "saracen joinery"
+          }
+        },
+        {
+          "houseType": "work_joinery_01",
+          "record": {
+            "tribe": "saracen",
+            "house": "saracen joinery"
+          }
+        },
+        {
+          "houseType": "work_joinery_02",
+          "record": {
+            "tribe": "saracen",
+            "house": "saracen joinery"
+          }
+        },
+        {
+          "houseType": "work_joinery_03",
+          "record": {
+            "tribe": "saracen",
+            "house": "saracen joinery"
+          }
+        },
+        {
+          "houseType": "work_armory_00",
+          "record": {
+            "tribe": "saracen",
+            "house": "saracen armory"
+          }
+        },
+        {
+          "houseType": "work_armory_01",
+          "record": {
+            "tribe": "saracen",
+            "house": "saracen armory"
+          }
+        },
+        {
+          "houseType": "work_tailor_00",
+          "variant": "house",
+          "record": {
+            "tribe": "saracen",
+            "house": "saracen tailor"
+          }
+        },
+        {
+          "houseType": "work_tailor_01",
+          "record": {
+            "tribe": "saracen",
+            "house": "saracen tailor"
+          }
+        },
+        {
+          "houseType": "work_herb_hut",
+          "record": {
+            "tribe": "saracen",
+            "house": "saracen herb hut"
+          }
+        },
+        {
+          "houseType": "work_druid_00",
+          "record": {
+            "tribe": "saracen",
+            "house": "saracen druid hut"
+          }
+        },
+        {
+          "houseType": "work_druid_01",
+          "record": {
+            "tribe": "saracen",
+            "house": "saracen druid hut"
+          }
+        },
+        {
+          "houseType": "work_smithy_00",
+          "variant": "workshop",
+          "record": {
+            "tribe": "saracen",
+            "house": "saracen smithy"
+          }
+        },
+        {
+          "houseType": "work_smithy_01",
+          "record": {
+            "tribe": "saracen",
+            "house": "saracen smithy"
+          }
+        },
+        {
+          "houseType": "work_coin_mint",
+          "record": {
+            "tribe": "saracen",
+            "house": "saracen coin mint"
+          }
+        },
+        {
+          "houseType": "work_mason_hut_00",
+          "record": {
+            "tribe": "saracen",
+            "house": "saracen mason hut"
+          }
+        },
+        {
+          "houseType": "work_mason_hut_01",
+          "record": {
+            "tribe": "saracen",
+            "house": "saracen mason hut"
+          }
+        },
+        {
+          "houseType": "work_temple",
+          "record": {
+            "tribe": "saracen",
+            "house": "saracen temple"
+          }
+        },
+        {
+          "houseType": "school",
+          "record": {
+            "tribe": "saracen",
+            "house": "saracen school"
+          }
+        },
+        {
+          "houseType": "tower_00",
+          "record": {
+            "tribe": "saracen",
+            "house": "saracen tower"
+          }
+        },
+        {
+          "houseType": "tower_01",
+          "record": {
+            "tribe": "saracen",
+            "house": "saracen tower"
+          }
+        },
+        {
+          "houseType": "headquarters",
+          "record": {
+            "tribe": "saracen",
+            "house": "saracen headquarters"
+          }
+        },
+        {
+          "houseType": "home_level_00",
+          "variant": "tent",
+          "record": {
+            "tribe": "saracen",
+            "house": "saracen tent 01"
+          }
+        },
+        {
+          "houseType": "home_level_01",
+          "variant": "small_tent",
+          "record": {
+            "tribe": "saracen",
+            "house": "saracen residence 02"
+          }
+        },
+        {
+          "houseType": "home_level_02",
+          "record": {
+            "tribe": "saracen",
+            "house": "saracen residence 04"
+          }
+        },
+        {
+          "houseType": "home_level_03",
+          "record": {
+            "tribe": "saracen",
+            "house": "saracen residence 05"
+          }
+        },
+        {
+          "houseType": "home_level_04",
+          "record": {
+            "tribe": "saracen",
+            "house": "saracen residence 06"
+          }
+        },
+        {
+          "houseType": "work_smithy_00",
+          "variant": "mosque",
+          "record": {
+            "tribe": "saracen",
+            "house": "saracen mosque"
+          },
+          "mapOnly": true
+        },
+        {
+          "houseType": "stock_00",
+          "variant": "palace",
+          "record": {
+            "tribe": "saracen",
+            "house": "saracen palace"
+          },
+          "mapOnly": true
+        },
+        {
+          "houseType": "home_level_00",
+          "variant": "tower_house",
+          "record": {
+            "tribe": "saracen",
+            "house": "saracen residence 01"
+          },
+          "mapOnly": true
+        },
+        {
+          "houseType": "work_bakery_00",
+          "variant": "house",
+          "record": {
+            "tribe": "saracen",
+            "house": "saracen residence 03"
+          },
+          "mapOnly": true
+        },
+        {
+          "houseType": "home_level_01",
+          "variant": "large_tent",
+          "record": {
+            "tribe": "saracen",
+            "house": "saracen tent 02"
+          },
+          "mapOnly": true
+        },
+        {
+          "houseType": "work_tailor_00",
+          "variant": "tent",
+          "record": {
+            "tribe": "saracen",
+            "house": "saracen tent 03"
+          },
+          "mapOnly": true
+        },
+        {
+          "houseType": "work_pottery_00",
+          "variant": "small_tent",
+          "record": {
+            "tribe": "saracen",
+            "house": "saracen tent 04"
+          },
+          "mapOnly": true
+        }
+      ]
+    },
+    {
+      "id": "egypt",
+      "nation": "egypt",
+      "looks": [
+        {
+          "houseType": "handcart",
+          "record": {
+            "tribe": "egypt",
+            "house": "egypt handcart"
+          }
+        },
+        {
+          "houseType": "oxcart",
+          "record": {
+            "tribe": "egypt",
+            "house": "egypt oxcart"
+          }
+        },
+        {
+          "houseType": "catapult",
+          "record": {
+            "tribe": "egypt",
+            "house": "egypt catapult"
+          }
+        },
+        {
+          "houseType": "ship_small",
+          "record": {
+            "tribe": "egypt",
+            "house": "egypt ship small"
+          }
+        },
+        {
+          "houseType": "ship_big",
+          "record": {
+            "tribe": "egypt",
+            "house": "egypt ship big"
+          }
+        },
+        {
+          "houseType": "work_armory_00",
+          "record": {
+            "tribe": "egypt",
+            "house": "egypt armory"
+          }
+        },
+        {
+          "houseType": "work_armory_01",
+          "record": {
+            "tribe": "egypt",
+            "house": "egypt armory"
+          }
+        },
+        {
+          "houseType": "work_farm_00",
+          "record": {
+            "tribe": "egypt",
+            "house": "egypt farm"
+          }
+        },
+        {
+          "houseType": "work_mill_00",
+          "record": {
+            "tribe": "egypt",
+            "house": "egypt mill"
+          }
+        },
+        {
+          "houseType": "work_bakery_00",
+          "record": {
+            "tribe": "egypt",
+            "house": "egypt bakery"
+          }
+        },
+        {
+          "houseType": "work_bakery_01",
+          "record": {
+            "tribe": "egypt",
+            "house": "egypt bakery"
+          }
+        },
+        {
+          "houseType": "work_well_00",
+          "record": {
+            "tribe": "egypt",
+            "house": "egypt well"
+          }
+        },
+        {
+          "houseType": "work_hive_00",
+          "record": {
+            "tribe": "egypt",
+            "house": "egypt hive"
+          }
+        },
+        {
+          "houseType": "work_brewery",
+          "record": {
+            "tribe": "egypt",
+            "house": "egypt brewery"
+          }
+        },
+        {
+          "houseType": "work_joinery_00",
+          "record": {
+            "tribe": "egypt",
+            "house": "egypt joinery"
+          }
+        },
+        {
+          "houseType": "work_joinery_01",
+          "record": {
+            "tribe": "egypt",
+            "house": "egypt joinery"
+          }
+        },
+        {
+          "houseType": "work_joinery_02",
+          "record": {
+            "tribe": "egypt",
+            "house": "egypt joinery"
+          }
+        },
+        {
+          "houseType": "work_joinery_03",
+          "record": {
+            "tribe": "egypt",
+            "house": "egypt joinery"
+          }
+        },
+        {
+          "houseType": "work_animal_farm",
+          "record": {
+            "tribe": "egypt",
+            "house": "egypt tent 05"
+          }
+        },
+        {
+          "houseType": "work_tailor_00",
+          "record": {
+            "tribe": "egypt",
+            "house": "egypt tailor"
+          }
+        },
+        {
+          "houseType": "work_tailor_01",
+          "record": {
+            "tribe": "egypt",
+            "house": "egypt tailor"
+          }
+        },
+        {
+          "houseType": "work_smithy_00",
+          "record": {
+            "tribe": "egypt",
+            "house": "egypt smithy"
+          }
+        },
+        {
+          "houseType": "work_smithy_01",
+          "record": {
+            "tribe": "egypt",
+            "house": "egypt smithy"
+          }
+        },
+        {
+          "houseType": "work_temple",
+          "record": {
+            "tribe": "egypt",
+            "house": "egypt temple"
+          }
+        },
+        {
+          "houseType": "work_druid_00",
+          "record": {
+            "tribe": "egypt",
+            "house": "egypt druid hut"
+          }
+        },
+        {
+          "houseType": "work_druid_01",
+          "record": {
+            "tribe": "egypt",
+            "house": "egypt druid hut"
+          }
+        },
+        {
+          "houseType": "work_herb_hut",
+          "record": {
+            "tribe": "egypt",
+            "house": "egypt herb hut"
+          }
+        },
+        {
+          "houseType": "work_coin_mint",
+          "record": {
+            "tribe": "egypt",
+            "house": "egypt coin mint"
+          }
+        },
+        {
+          "houseType": "school",
+          "record": {
+            "tribe": "egypt",
+            "house": "egypt school"
+          }
+        },
+        {
+          "houseType": "headquarters",
+          "record": {
+            "tribe": "egypt",
+            "house": "egypt headquarters"
+          }
+        },
+        {
+          "houseType": "work_pottery_00",
+          "record": {
+            "tribe": "egypt",
+            "house": "egypt pottery"
+          }
+        },
+        {
+          "houseType": "work_pottery_01",
+          "record": {
+            "tribe": "egypt",
+            "house": "egypt pottery"
+          }
+        },
+        {
+          "houseType": "work_pottery_02",
+          "record": {
+            "tribe": "egypt",
+            "house": "egypt pottery"
+          }
+        },
+        {
+          "houseType": "work_mason_hut_00",
+          "record": {
+            "tribe": "egypt",
+            "house": "egypt mason hut"
+          }
+        },
+        {
+          "houseType": "work_mason_hut_01",
+          "record": {
+            "tribe": "egypt",
+            "house": "egypt mason hut"
+          }
+        },
+        {
+          "houseType": "stock_00",
+          "record": {
+            "tribe": "egypt",
+            "house": "egypt market"
+          }
+        },
+        {
+          "houseType": "stock_01",
+          "record": {
+            "tribe": "egypt",
+            "house": "egypt market"
+          }
+        },
+        {
+          "houseType": "stock_02",
+          "variant": "tower_house",
+          "record": {
+            "tribe": "egypt",
+            "house": "egypt market"
+          }
+        },
+        {
+          "houseType": "barracks",
+          "record": {
+            "tribe": "egypt",
+            "house": "Egypt Barrack"
+          }
+        },
+        {
+          "houseType": "tower_00",
+          "record": {
+            "tribe": "egypt",
+            "house": "Egypt Tower"
+          }
+        },
+        {
+          "houseType": "tower_01",
+          "record": {
+            "tribe": "egypt",
+            "house": "Egypt Tower"
+          }
+        },
+        {
+          "houseType": "home_level_00",
+          "variant": "stairs",
+          "record": {
+            "tribe": "egypt",
+            "house": "Egypt Residence 01"
+          }
+        },
+        {
+          "houseType": "home_level_01",
+          "record": {
+            "tribe": "egypt",
+            "house": "Egypt Residence 02"
+          }
+        },
+        {
+          "houseType": "home_level_02",
+          "record": {
+            "tribe": "egypt",
+            "house": "Egypt Residence 03"
+          }
+        },
+        {
+          "houseType": "home_level_03",
+          "record": {
+            "tribe": "egypt",
+            "house": "Egypt Residence 05"
+          }
+        },
+        {
+          "houseType": "home_level_04",
+          "record": {
+            "tribe": "egypt",
+            "house": "Egypt Residence 06"
+          }
+        },
+        {
+          "houseType": "stock_02",
+          "variant": "statue",
+          "record": {
+            "tribe": "egypt",
+            "house": "Egypt MainHouse"
+          },
+          "mapOnly": true
+        },
+        {
+          "houseType": "home_level_00",
+          "variant": "awning",
+          "record": {
+            "tribe": "egypt",
+            "house": "Egypt Residence 04"
+          },
+          "mapOnly": true
+        }
+      ]
+    },
+    {
+      "id": "walls",
+      "looks": [
+        {
+          "houseType": "defence_wall",
+          "variant": "horizontal",
+          "record": {
+            "tribe": "viking",
+            "house": "Mur h"
+          }
+        },
+        {
+          "houseType": "defence_wall",
+          "variant": "vertical",
+          "record": {
+            "tribe": "viking",
+            "house": "Mur V"
+          }
+        }
+      ]
+    },
+    {
+      "id": "wonders",
+      "looks": [
+        {
+          "houseType": "wonder_pyramid_of_gizeh",
+          "record": {
+            "tribe": "weresnake",
+            "house": "wonder pyramid"
+          }
+        },
+        {
+          "houseType": "wonder_lighthouse_of_alexandria",
+          "record": {
+            "tribe": "weresnake",
+            "house": "wonder leuchtturm"
+          }
+        },
+        {
+          "houseType": "wonder_gardens_of_semiramis",
+          "variant": "diagonal",
+          "record": {
+            "tribe": "weresnake",
+            "house": "wonder semiramis"
+          }
+        },
+        {
+          "houseType": "wonder_gardens_of_semiramis",
+          "variant": "front",
+          "record": {
+            "tribe": "weresnake",
+            "house": "wonder semiramis front"
+          }
+        },
+        {
+          "houseType": "wonder_artemis_temple",
+          "record": {
+            "tribe": "weresnake",
+            "house": "wonder artemis"
+          }
+        },
+        {
+          "houseType": "wonder_rhodos",
+          "record": {
+            "tribe": "weresnake",
+            "house": "wonder koloss"
+          }
+        },
+        {
+          "houseType": "wonder_mausolos",
+          "record": {
+            "tribe": "weresnake",
+            "house": "wonder mausoleum"
+          }
+        },
+        {
+          "houseType": "wonder_zeus_statue",
+          "record": {
+            "tribe": "weresnake",
+            "house": "wonder zeus"
+          }
+        },
+        {
+          "houseType": "wonder_8th_wonder",
+          "record": {
+            "tribe": "weresnake",
+            "house": "wonder 8th"
+          }
+        }
+      ]
+    }
+  ],
+  "tribes": [
+    {
+      "tribe": "viking",
+      "set": "viking"
+    },
+    {
+      "tribe": "frank",
+      "set": "frank"
+    },
+    {
+      "tribe": "byzantine",
+      "set": "byzantine"
+    },
+    {
+      "tribe": "saracen",
+      "set": "saracen"
+    },
+    {
+      "tribe": "egypt",
+      "set": "egypt"
+    }
+  ]
+}

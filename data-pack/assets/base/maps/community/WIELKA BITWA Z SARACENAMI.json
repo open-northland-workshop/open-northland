@@ -1,0 +1,18 @@
+{
+  "steps": [
+    {
+      "take": "CnModMaps/WIELKA BITWA Z SARACENAMI/**",
+      "from": "cnmod-1.3.2",
+      "to": "WIELKA BITWA Z SARACENAMI/"
+    },
+    {
+      "take": "CnModMaps/WIELKA BITWA Z SARACENAMI/text/eng/**",
+      "from": "cnmod-1.3.2",
+      "to": "WIELKA BITWA Z SARACENAMI/text/ita/",
+      "except": [
+        "briefings/briefings.txt",
+        "strings.cif"
+      ]
+    }
+  ]
+}

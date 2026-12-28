@@ -1,0 +1,14 @@
+{
+  "steps": [
+    {
+      "take": "CnModMaps/Ciezka_Wspolpraca/**",
+      "from": "cnmod-1.3.2",
+      "to": "Ciezka_Wspolpraca/"
+    },
+    {
+      "take": "maps/Ciezka_Wspolpraca/opennorthland.json",
+      "from": "open-northland",
+      "to": "Ciezka_Wspolpraca/"
+    }
+  ]
+}

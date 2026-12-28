@@ -1,0 +1,8 @@
+{
+  "steps": [
+    {
+      "take": "data/logic/housetypes.cif",
+      "from": "wonder-pl"
+    }
+  ]
+}

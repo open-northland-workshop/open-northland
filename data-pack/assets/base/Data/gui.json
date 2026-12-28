@@ -1,0 +1,12 @@
+{
+  "steps": [
+    {
+      "take": [
+        "Data/gui/bg_normal.pcx",
+        "Data/gui/menubgg.bmp"
+      ],
+      "from": "cnmod-1.3.2",
+      "to": "gui/"
+    }
+  ]
+}

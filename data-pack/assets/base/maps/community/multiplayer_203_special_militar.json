@@ -1,0 +1,80 @@
+{
+  "steps": [
+    {
+      "take": "data/maps/multiplayer_203_special_militär/map.dat",
+      "from": "wonder-pl",
+      "to": "multiplayer_203_special_militar/"
+    },
+    {
+      "take": "data/maps/multiplayer_203_special_militär/minimap/minimap.pcx",
+      "from": "wonder-pl",
+      "to": "multiplayer_203_special_militar/minimap/"
+    },
+    {
+      "take": [
+        "data/maps/multiplayer_203_special_militär/text/pol/briefings/0001.hlt",
+        "data/maps/multiplayer_203_special_militär/text/pol/briefings/briefings.txt"
+      ],
+      "from": "wonder-pl",
+      "to": "multiplayer_203_special_militar/text/pol/briefings/"
+    },
+    {
+      "take": "data/maps/campaign_03_01/text/pol/briefings/fonts/fonthead16bld.fnt",
+      "from": "wonder-pl",
+      "to": "multiplayer_203_special_militar/text/pol/briefings/fonts/"
+    },
+    {
+      "take": "data/maps/campaign_03_01/text/pol/briefings/palettes/**",
+      "from": "wonder-pl",
+      "to": "multiplayer_203_special_militar/text/pol/briefings/palettes/"
+    },
+    {
+      "take": [
+        "data/gui/fonts/font10.fnt",
+        "data/gui/fonts/font12.fnt"
+      ],
+      "from": "wonder-pl",
+      "to": "multiplayer_203_special_militar/text/pol/briefings/fonts/"
+    },
+    {
+      "take": "data/maps/multiplayer_02_06_ressourcen/text/pol/briefings/0000.hlt",
+      "from": "wonder-pl",
+      "to": "multiplayer_203_special_militar/text/pol/briefings/"
+    },
+    {
+      "run": "map-text",
+      "take": "data/maps/multiplayer_203_special_militär/map.cif",
+      "from": "wonder-pl",
+      "to": "multiplayer_203_special_militar/"
+    },
+    {
+      "run": "strings-text",
+      "take": "data/maps/multiplayer_203_special_militär/text/pol/strings.cif",
+      "from": "wonder-pl",
+      "to": "multiplayer_203_special_militar/text/pol/"
+    },
+    {
+      "take": "maps/multiplayer_203_special_militar/opennorthland.json",
+      "from": "open-northland",
+      "to": "multiplayer_203_special_militar/"
+    },
+    {
+      "patch": "multiplayer_203_special_militar/mission.inc",
+      "sha256": "e3c0256beaf02be0f4999c93c944af85a88c88031760664781c49c69a946bac4",
+      "why": "Drop seat 0's removal of the houses of group 0.",
+      "encoding": "cp1250",
+      "edits": [
+        "@ 373  delete"
+      ]
+    },
+    {
+      "patch": "multiplayer_203_special_militar/text/pol/strings.ini",
+      "sha256": "eb9b7eedf35bedbd0fa063a0163a7c5149b6ac2f8d6de00d392ef992375f4249",
+      "why": "Take the prefix off the map's name.",
+      "encoding": "cp1250",
+      "edits": [
+        "@ 2  chars 12-22 delete"
+      ]
+    }
+  ]
+}

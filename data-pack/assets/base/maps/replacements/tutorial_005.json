@@ -1,0 +1,8 @@
+{
+  "steps": [
+    {
+      "take": "maps/maps/replacements/tutorial_005.zip",
+      "from": "open-northland-restricted-assets"
+    }
+  ]
+}

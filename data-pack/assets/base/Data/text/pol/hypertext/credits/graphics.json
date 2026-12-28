@@ -1,0 +1,9 @@
+{
+  "steps": [
+    {
+      "take": "data/text/pol/hypertext/credits/graphics/**",
+      "from": "wonder-pl",
+      "to": "graphics/"
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "steps": [
+    {
+      "take": "data/engine2d/inis/particel/particeleffects.cif",
+      "from": "wonder-pl"
+    }
+  ]
+}

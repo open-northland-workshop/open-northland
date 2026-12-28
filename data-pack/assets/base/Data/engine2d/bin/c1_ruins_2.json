@@ -1,0 +1,20 @@
+{
+  "steps": [
+    {
+      "run": "cultures1-sprites",
+      "take": "data_v/**",
+      "from": "cultures-1",
+      "with": {
+        "name": "c1_ruins_2",
+        "frames": [
+          "ruins 7 haus_Zelt -90 -82",
+          "ruins 4 haus3 -90 -164",
+          "ruins 2 haus2 -78 -152",
+          "ruins 1 haus4 -106 -157",
+          "ruins 0 haus2 -71 -57",
+          "missioncd 60 data_v/gg_system/palette.pcx -82 -137"
+        ]
+      }
+    }
+  ]
+}

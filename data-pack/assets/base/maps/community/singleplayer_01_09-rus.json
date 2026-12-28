@@ -1,0 +1,39 @@
+{
+  "steps": [
+    {
+      "take": [
+        "data/maps/singleplayer_01_09/text/pol/briefings/0000.hlt",
+        "data/maps/singleplayer_01_09/text/pol/briefings/0001.hlt",
+        "data/maps/singleplayer_01_09/text/pol/briefings/0002.hlt",
+        "data/maps/singleplayer_01_09/text/pol/briefings/0003.hlt",
+        "data/maps/singleplayer_01_09/text/pol/briefings/0004.hlt",
+        "data/maps/singleplayer_01_09/text/pol/briefings/0005.hlt",
+        "data/maps/singleplayer_01_09/text/pol/briefings/0006.hlt",
+        "data/maps/singleplayer_01_09/text/pol/briefings/0007.hlt",
+        "data/maps/singleplayer_01_09/text/pol/briefings/0008.hlt",
+        "data/maps/singleplayer_01_09/text/pol/briefings/0009.hlt"
+      ],
+      "from": "asgard-pl",
+      "to": "singleplayer_01_09/text/rus/briefings/"
+    },
+    {
+      "take": "data/maps/singleplayer_01_09/text/pol/briefings/palettes/**",
+      "from": "asgard-pl",
+      "to": "singleplayer_01_09/text/rus/briefings/palettes/"
+    },
+    {
+      "take": [
+        "data/maps/campaign_01_01/text/eng/briefings/fonts/font12.fnt",
+        "data/maps/campaign_01_01/text/eng/briefings/fonts/font_10.fnt",
+        "data/maps/campaign_01_01/text/eng/briefings/fonts/fonthead16bld.fnt"
+      ],
+      "from": "asgard-en",
+      "to": "singleplayer_01_09/text/rus/briefings/fonts/"
+    },
+    {
+      "take": "translations/maps/community/singleplayer_01_09/**",
+      "from": "open-northland-restricted-assets",
+      "to": "singleplayer_01_09/"
+    }
+  ]
+}

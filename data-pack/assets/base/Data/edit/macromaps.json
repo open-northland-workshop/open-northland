@@ -1,0 +1,9 @@
+{
+  "steps": [
+    {
+      "take": "data/edit/macromaps/**",
+      "from": "wonder-pl",
+      "to": "macromaps/"
+    }
+  ]
+}

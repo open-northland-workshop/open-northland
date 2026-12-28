@@ -1,0 +1,34 @@
+{
+  "steps": [
+    {
+      "take": "data/maps/campaign_02_01/text/eng/briefings/fonts/**",
+      "from": "northland-en",
+      "to": "multiplayer_202_special_millitar/text/rus/briefings/fonts/"
+    },
+    {
+      "take": "data/maps/campaign_02_01/text/eng/briefings/palettes/**",
+      "from": "northland-en",
+      "to": "multiplayer_202_special_millitar/text/rus/briefings/palettes/"
+    },
+    {
+      "take": [
+        "data/maps/multiplayer_202_special_millitär/text/pol/briefings/0001.hlt",
+        "data/maps/multiplayer_202_special_millitär/text/pol/briefings/0002.hlt",
+        "data/maps/multiplayer_202_special_millitär/text/pol/briefings/0003.hlt",
+        "data/maps/multiplayer_202_special_millitär/text/pol/briefings/0004.hlt"
+      ],
+      "from": "wonder-pl",
+      "to": "multiplayer_202_special_millitar/text/rus/briefings/"
+    },
+    {
+      "take": "data/maps/multiplayer_02_06_ressourcen/text/pol/briefings/0000.hlt",
+      "from": "wonder-pl",
+      "to": "multiplayer_202_special_millitar/text/rus/briefings/"
+    },
+    {
+      "take": "translations/maps/community/multiplayer_202_special_millitar/**",
+      "from": "open-northland-restricted-assets",
+      "to": "multiplayer_202_special_millitar/"
+    }
+  ]
+}

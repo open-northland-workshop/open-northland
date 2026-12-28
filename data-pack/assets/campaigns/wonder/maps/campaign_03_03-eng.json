@@ -1,0 +1,129 @@
+{
+  "steps": [
+    {
+      "take": "data/maps/campaign_03_03/text/eng/strings.cif",
+      "from": "wonder-en",
+      "to": "campaign_03_03/locales/eng/text/eng/"
+    },
+    {
+      "take": [
+        "data/maps/campaign_03_03/text/eng/briefings/0001.hlt",
+        "data/maps/campaign_03_03/text/eng/briefings/0010.hlt",
+        "data/maps/campaign_03_03/text/eng/briefings/0011.hlt",
+        "data/maps/campaign_03_03/text/eng/briefings/0020.hlt",
+        "data/maps/campaign_03_03/text/eng/briefings/0021.hlt",
+        "data/maps/campaign_03_03/text/eng/briefings/0030.hlt",
+        "data/maps/campaign_03_03/text/eng/briefings/0031.hlt",
+        "data/maps/campaign_03_03/text/eng/briefings/0040.hlt",
+        "data/maps/campaign_03_03/text/eng/briefings/0041.hlt",
+        "data/maps/campaign_03_03/text/eng/briefings/0050.hlt",
+        "data/maps/campaign_03_03/text/eng/briefings/0055.hlt",
+        "data/maps/campaign_03_03/text/eng/briefings/0060.hlt",
+        "data/maps/campaign_03_03/text/eng/briefings/0061.hlt",
+        "data/maps/campaign_03_03/text/eng/briefings/0065.hlt",
+        "data/maps/campaign_03_03/text/eng/briefings/0070.hlt",
+        "data/maps/campaign_03_03/text/eng/briefings/0075.hlt",
+        "data/maps/campaign_03_03/text/eng/briefings/0100.hlt",
+        "data/maps/campaign_03_03/text/eng/briefings/0200.hlt",
+        "data/maps/campaign_03_03/text/eng/briefings/0201.hlt",
+        "data/maps/campaign_03_03/text/eng/briefings/0210.hlt",
+        "data/maps/campaign_03_03/text/eng/briefings/0220.hlt",
+        "data/maps/campaign_03_03/text/eng/briefings/0230.hlt",
+        "data/maps/campaign_03_03/text/eng/briefings/0240.hlt",
+        "data/maps/campaign_03_03/text/eng/briefings/0241.hlt",
+        "data/maps/campaign_03_03/text/eng/briefings/0250.hlt",
+        "data/maps/campaign_03_03/text/eng/briefings/0260.hlt",
+        "data/maps/campaign_03_03/text/eng/briefings/0270.hlt",
+        "data/maps/campaign_03_03/text/eng/briefings/0271.hlt",
+        "data/maps/campaign_03_03/text/eng/briefings/0272.hlt",
+        "data/maps/campaign_03_03/text/eng/briefings/0273.hlt",
+        "data/maps/campaign_03_03/text/eng/briefings/0274.hlt",
+        "data/maps/campaign_03_03/text/eng/briefings/0275.hlt",
+        "data/maps/campaign_03_03/text/eng/briefings/0280.hlt",
+        "data/maps/campaign_03_03/text/eng/briefings/0285.hlt",
+        "data/maps/campaign_03_03/text/eng/briefings/0290.hlt",
+        "data/maps/campaign_03_03/text/eng/briefings/0295.hlt",
+        "data/maps/campaign_03_03/text/eng/briefings/0300.hlt",
+        "data/maps/campaign_03_03/text/eng/briefings/0310.hlt",
+        "data/maps/campaign_03_03/text/eng/briefings/0315.hlt",
+        "data/maps/campaign_03_03/text/eng/briefings/0320.hlt",
+        "data/maps/campaign_03_03/text/eng/briefings/0330.hlt",
+        "data/maps/campaign_03_03/text/eng/briefings/0340.hlt",
+        "data/maps/campaign_03_03/text/eng/briefings/0341.hlt",
+        "data/maps/campaign_03_03/text/eng/briefings/0350.hlt",
+        "data/maps/campaign_03_03/text/eng/briefings/0360.hlt",
+        "data/maps/campaign_03_03/text/eng/briefings/0370.hlt",
+        "data/maps/campaign_03_03/text/eng/briefings/0380.hlt",
+        "data/maps/campaign_03_03/text/eng/briefings/0390.hlt",
+        "data/maps/campaign_03_03/text/eng/briefings/0391.hlt",
+        "data/maps/campaign_03_03/text/eng/briefings/0400.hlt",
+        "data/maps/campaign_03_03/text/eng/briefings/0401.hlt",
+        "data/maps/campaign_03_03/text/eng/briefings/0410.hlt",
+        "data/maps/campaign_03_03/text/eng/briefings/0420.hlt",
+        "data/maps/campaign_03_03/text/eng/briefings/0421.hlt",
+        "data/maps/campaign_03_03/text/eng/briefings/0422.hlt",
+        "data/maps/campaign_03_03/text/eng/briefings/0423.hlt",
+        "data/maps/campaign_03_03/text/eng/briefings/0424.hlt",
+        "data/maps/campaign_03_03/text/eng/briefings/0430.hlt",
+        "data/maps/campaign_03_03/text/eng/briefings/0440.hlt",
+        "data/maps/campaign_03_03/text/eng/briefings/0450.hlt",
+        "data/maps/campaign_03_03/text/eng/briefings/0455.hlt",
+        "data/maps/campaign_03_03/text/eng/briefings/0460.hlt",
+        "data/maps/campaign_03_03/text/eng/briefings/0465.hlt",
+        "data/maps/campaign_03_03/text/eng/briefings/0470.hlt",
+        "data/maps/campaign_03_03/text/eng/briefings/0480.hlt",
+        "data/maps/campaign_03_03/text/eng/briefings/0500.hlt",
+        "data/maps/campaign_03_03/text/eng/briefings/0600.hlt",
+        "data/maps/campaign_03_03/text/eng/briefings/0700.hlt",
+        "data/maps/campaign_03_03/text/eng/briefings/briefings.txt",
+        "data/maps/campaign_03_03/text/eng/briefings/0000.hlt",
+        "data/maps/campaign_03_03/text/eng/briefings/0009.hlt"
+      ],
+      "from": "wonder-en",
+      "to": "campaign_03_03/locales/eng/text/eng/briefings/"
+    },
+    {
+      "take": [
+        "data/maps/campaign_03_03/text/eng/briefings/fonts/font10.fnt",
+        "data/maps/campaign_03_03/text/eng/briefings/fonts/font12.fnt",
+        "data/maps/campaign_03_03/text/eng/briefings/fonts/fonthead16bld.fnt"
+      ],
+      "from": "wonder-en",
+      "to": "campaign_03_03/locales/eng/text/eng/briefings/fonts/"
+    },
+    {
+      "take": [
+        "data/maps/campaign_03_03/text/pol/briefings/graphics/03_00.pcx",
+        "data/maps/campaign_03_03/text/pol/briefings/graphics/03_01.pcx",
+        "data/maps/campaign_03_03/text/pol/briefings/graphics/hero_dead_f.pcx",
+        "data/maps/campaign_03_03/text/pol/briefings/graphics/people_dead_f.pcx"
+      ],
+      "from": "wonder-pl",
+      "to": "campaign_03_03/locales/eng/text/eng/briefings/graphics/"
+    },
+    {
+      "take": [
+        "data/maps/campaign_03_03/text/pol/briefings/palettes/font_dark.pcx",
+        "data/maps/campaign_03_03/text/pol/briefings/palettes/pal_white.bmp"
+      ],
+      "from": "wonder-pl",
+      "to": "campaign_03_03/locales/eng/text/eng/briefings/palettes/"
+    },
+    {
+      "patch": "campaign_03_03/locales/eng/text/eng/briefings/0000.hlt",
+      "sha256": "1ef2088a91ea8645f393e00513e0a8f37232952ecb3ea791f43e53207065091a",
+      "why": "Speak a page the original leaves silent.",
+      "edits": [
+        "@ 9  insert: <onscreencallback:2000,9000,0>"
+      ]
+    },
+    {
+      "patch": "campaign_03_03/locales/eng/text/eng/briefings/0009.hlt",
+      "sha256": "d2125b845c80096b68317fce6b16de0de95a1457aa2d30f04074fe3e542cca03",
+      "why": "Speak a page the original leaves silent.",
+      "edits": [
+        "@ 9  insert: <onscreencallback:2000,9009,0>"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "steps": [
+    {
+      "take": "CnModMaps/PLYTKIE_BRODY 1.1/**",
+      "from": "cnmod-1.3.2",
+      "to": "PLYTKIE_BRODY 1.1/"
+    },
+    {
+      "take": "maps/PLYTKIE_BRODY 1.1/opennorthland.json",
+      "from": "open-northland",
+      "to": "PLYTKIE_BRODY 1.1/"
+    }
+  ]
+}

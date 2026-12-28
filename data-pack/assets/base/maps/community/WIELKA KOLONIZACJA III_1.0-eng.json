@@ -1,0 +1,152 @@
+{
+  "steps": [
+    {
+      "take": [
+        "CnModMaps/BLEKINY_NURT/text/eng/briefings/0000.hlt",
+        "CnModMaps/BLEKINY_NURT/text/eng/briefings/0001.hlt",
+        "CnModMaps/BLEKINY_NURT/text/eng/briefings/0002.hlt",
+        "CnModMaps/BLEKINY_NURT/text/eng/briefings/0003.hlt",
+        "CnModMaps/BLEKINY_NURT/text/eng/briefings/0004.hlt",
+        "CnModMaps/BLEKINY_NURT/text/eng/briefings/0005.hlt",
+        "CnModMaps/BLEKINY_NURT/text/eng/briefings/0006.hlt",
+        "CnModMaps/BLEKINY_NURT/text/eng/briefings/0007.hlt",
+        "CnModMaps/BLEKINY_NURT/text/eng/briefings/0008.hlt",
+        "CnModMaps/BLEKINY_NURT/text/eng/briefings/0009.hlt",
+        "CnModMaps/BLEKINY_NURT/text/eng/briefings/0010.hlt",
+        "CnModMaps/BLEKINY_NURT/text/eng/briefings/0011.hlt",
+        "CnModMaps/BLEKINY_NURT/text/eng/briefings/0012.hlt",
+        "CnModMaps/BLEKINY_NURT/text/eng/briefings/0013.hlt",
+        "CnModMaps/BLEKINY_NURT/text/eng/briefings/0014.hlt",
+        "CnModMaps/BLEKINY_NURT/text/eng/briefings/0538.hlt",
+        "CnModMaps/BLEKINY_NURT/text/eng/briefings/0539.hlt",
+        "CnModMaps/BLEKINY_NURT/text/eng/briefings/0540.hlt",
+        "CnModMaps/BLEKINY_NURT/text/eng/briefings/0541.hlt",
+        "CnModMaps/BLEKINY_NURT/text/eng/briefings/0542.hlt",
+        "CnModMaps/BLEKINY_NURT/text/eng/briefings/0543.hlt",
+        "CnModMaps/BLEKINY_NURT/text/eng/briefings/0544.hlt",
+        "CnModMaps/BLEKINY_NURT/text/eng/briefings/0545.hlt",
+        "CnModMaps/BLEKINY_NURT/text/eng/briefings/0546.hlt",
+        "CnModMaps/BLEKINY_NURT/text/eng/briefings/0547.hlt",
+        "CnModMaps/BLEKINY_NURT/text/eng/briefings/0548.hlt",
+        "CnModMaps/BLEKINY_NURT/text/eng/briefings/0549.hlt",
+        "CnModMaps/BLEKINY_NURT/text/eng/briefings/0550.hlt",
+        "CnModMaps/BLEKINY_NURT/text/eng/briefings/0551.hlt",
+        "CnModMaps/BLEKINY_NURT/text/eng/briefings/0552.hlt",
+        "CnModMaps/BLEKINY_NURT/text/eng/briefings/0553.hlt",
+        "CnModMaps/BLEKINY_NURT/text/eng/briefings/0554.hlt",
+        "CnModMaps/BLEKINY_NURT/text/eng/briefings/0555.hlt",
+        "CnModMaps/BLEKINY_NURT/text/eng/briefings/0556.hlt",
+        "CnModMaps/BLEKINY_NURT/text/eng/briefings/0557.hlt",
+        "CnModMaps/BLEKINY_NURT/text/eng/briefings/0558.hlt",
+        "CnModMaps/BLEKINY_NURT/text/eng/briefings/0559.hlt",
+        "CnModMaps/BLEKINY_NURT/text/eng/briefings/0560.hlt",
+        "CnModMaps/BLEKINY_NURT/text/eng/briefings/0561.hlt",
+        "CnModMaps/BLEKINY_NURT/text/eng/briefings/0562.hlt",
+        "CnModMaps/BLEKINY_NURT/text/eng/briefings/0563.hlt",
+        "CnModMaps/BLEKINY_NURT/text/eng/briefings/0564.hlt",
+        "CnModMaps/BLEKINY_NURT/text/eng/briefings/0565.hlt",
+        "CnModMaps/BLEKINY_NURT/text/eng/briefings/0566.hlt",
+        "CnModMaps/BLEKINY_NURT/text/eng/briefings/0569.hlt"
+      ],
+      "from": "cnmod-1.3.2",
+      "to": "WIELKA KOLONIZACJA III_1.0/Text/Eng/briefings/"
+    },
+    {
+      "take": [
+        "CnModMaps/Battle_for_the_Four_Hills_MULTIPLAYER/text/eng/briefings/0100.hlt",
+        "CnModMaps/Battle_for_the_Four_Hills_MULTIPLAYER/text/eng/briefings/0101.hlt",
+        "CnModMaps/Battle_for_the_Four_Hills_MULTIPLAYER/text/eng/briefings/0200.hlt",
+        "CnModMaps/Battle_for_the_Four_Hills_MULTIPLAYER/text/eng/briefings/0201.hlt",
+        "CnModMaps/Battle_for_the_Four_Hills_MULTIPLAYER/text/eng/briefings/0300.hlt",
+        "CnModMaps/Battle_for_the_Four_Hills_MULTIPLAYER/text/eng/briefings/0301.hlt",
+        "CnModMaps/Battle_for_the_Four_Hills_MULTIPLAYER/text/eng/briefings/0400.hlt",
+        "CnModMaps/Battle_for_the_Four_Hills_MULTIPLAYER/text/eng/briefings/0401.hlt",
+        "CnModMaps/Battle_for_the_Four_Hills_MULTIPLAYER/text/eng/briefings/0501.hlt",
+        "CnModMaps/Battle_for_the_Four_Hills_MULTIPLAYER/text/eng/briefings/0502.hlt",
+        "CnModMaps/Battle_for_the_Four_Hills_MULTIPLAYER/text/eng/briefings/0503.hlt",
+        "CnModMaps/Battle_for_the_Four_Hills_MULTIPLAYER/text/eng/briefings/0504.hlt",
+        "CnModMaps/Battle_for_the_Four_Hills_MULTIPLAYER/text/eng/briefings/0505.hlt",
+        "CnModMaps/Battle_for_the_Four_Hills_MULTIPLAYER/text/eng/briefings/0506.hlt",
+        "CnModMaps/Battle_for_the_Four_Hills_MULTIPLAYER/text/eng/briefings/0507.hlt",
+        "CnModMaps/Battle_for_the_Four_Hills_MULTIPLAYER/text/eng/briefings/0508.hlt",
+        "CnModMaps/Battle_for_the_Four_Hills_MULTIPLAYER/text/eng/briefings/0509.hlt",
+        "CnModMaps/Battle_for_the_Four_Hills_MULTIPLAYER/text/eng/briefings/0510.hlt",
+        "CnModMaps/Battle_for_the_Four_Hills_MULTIPLAYER/text/eng/briefings/0511.hlt",
+        "CnModMaps/Battle_for_the_Four_Hills_MULTIPLAYER/text/eng/briefings/0512.hlt",
+        "CnModMaps/Battle_for_the_Four_Hills_MULTIPLAYER/text/eng/briefings/0513.hlt",
+        "CnModMaps/Battle_for_the_Four_Hills_MULTIPLAYER/text/eng/briefings/0514.hlt",
+        "CnModMaps/Battle_for_the_Four_Hills_MULTIPLAYER/text/eng/briefings/0515.hlt",
+        "CnModMaps/Battle_for_the_Four_Hills_MULTIPLAYER/text/eng/briefings/0516.hlt",
+        "CnModMaps/Battle_for_the_Four_Hills_MULTIPLAYER/text/eng/briefings/0517.hlt",
+        "CnModMaps/Battle_for_the_Four_Hills_MULTIPLAYER/text/eng/briefings/0518.hlt",
+        "CnModMaps/Battle_for_the_Four_Hills_MULTIPLAYER/text/eng/briefings/0519.hlt",
+        "CnModMaps/Battle_for_the_Four_Hills_MULTIPLAYER/text/eng/briefings/0520.hlt",
+        "CnModMaps/Battle_for_the_Four_Hills_MULTIPLAYER/text/eng/briefings/0521.hlt",
+        "CnModMaps/Battle_for_the_Four_Hills_MULTIPLAYER/text/eng/briefings/0522.hlt",
+        "CnModMaps/Battle_for_the_Four_Hills_MULTIPLAYER/text/eng/briefings/0523.hlt",
+        "CnModMaps/Battle_for_the_Four_Hills_MULTIPLAYER/text/eng/briefings/0524.hlt",
+        "CnModMaps/Battle_for_the_Four_Hills_MULTIPLAYER/text/eng/briefings/0525.hlt",
+        "CnModMaps/Battle_for_the_Four_Hills_MULTIPLAYER/text/eng/briefings/0526.hlt",
+        "CnModMaps/Battle_for_the_Four_Hills_MULTIPLAYER/text/eng/briefings/0527.hlt",
+        "CnModMaps/Battle_for_the_Four_Hills_MULTIPLAYER/text/eng/briefings/0528.hlt",
+        "CnModMaps/Battle_for_the_Four_Hills_MULTIPLAYER/text/eng/briefings/0529.hlt",
+        "CnModMaps/Battle_for_the_Four_Hills_MULTIPLAYER/text/eng/briefings/0530.hlt",
+        "CnModMaps/Battle_for_the_Four_Hills_MULTIPLAYER/text/eng/briefings/0531.hlt",
+        "CnModMaps/Battle_for_the_Four_Hills_MULTIPLAYER/text/eng/briefings/0532.hlt",
+        "CnModMaps/Battle_for_the_Four_Hills_MULTIPLAYER/text/eng/briefings/0533.hlt",
+        "CnModMaps/Battle_for_the_Four_Hills_MULTIPLAYER/text/eng/briefings/0534.hlt",
+        "CnModMaps/Battle_for_the_Four_Hills_MULTIPLAYER/text/eng/briefings/0535.hlt",
+        "CnModMaps/Battle_for_the_Four_Hills_MULTIPLAYER/text/eng/briefings/0536.hlt",
+        "CnModMaps/Battle_for_the_Four_Hills_MULTIPLAYER/text/eng/briefings/0537.hlt"
+      ],
+      "from": "cnmod-1.3.2",
+      "to": "WIELKA KOLONIZACJA III_1.0/Text/Eng/briefings/"
+    },
+    {
+      "take": [
+        "data/maps/campaign_02_01/text/ger/briefings/fonts/font12.fnt",
+        "data/maps/campaign_02_01/text/ger/briefings/fonts/fonthead16bld.fnt"
+      ],
+      "from": "saga-de",
+      "to": "WIELKA KOLONIZACJA III_1.0/Text/Eng/briefings/fonts/"
+    },
+    {
+      "take": "data/maps/campaign_02_01/text/ger/briefings/palettes/font_dark.pcx",
+      "from": "saga-de",
+      "to": "WIELKA KOLONIZACJA III_1.0/Text/Eng/briefings/palettes/"
+    },
+    {
+      "take": [
+        "CnModMaps/BURZA PRZYBZEZNA 1.2/Text/eng/Briefings/0567.hlt",
+        "CnModMaps/BURZA PRZYBZEZNA 1.2/Text/eng/Briefings/0568.hlt"
+      ],
+      "from": "cnmod-1.3.2",
+      "to": "WIELKA KOLONIZACJA III_1.0/Text/Eng/briefings/"
+    },
+    {
+      "take": "data/maps/campaign_03_03/text/ger/briefings/graphics/03_00.pcx",
+      "from": "saga-de",
+      "to": "WIELKA KOLONIZACJA III_1.0/Text/Eng/briefings/graphics/"
+    },
+    {
+      "take": "CnModMaps/Arabskie Wyspy - wolna gra mieszana/text/eng/briefings/0500.hlt",
+      "from": "cnmod-1.3.2",
+      "to": "WIELKA KOLONIZACJA III_1.0/Text/Eng/briefings/"
+    },
+    {
+      "take": "CnModMaps/BLEKINY_NURT/text/eng/briefings/Graphics/Hero_Dead_F.pcx",
+      "from": "cnmod-1.3.2",
+      "to": "WIELKA KOLONIZACJA III_1.0/Text/Eng/briefings/graphics/"
+    },
+    {
+      "take": "CnModMaps/oasis_o_plenty/text/eng/briefings/palettes/font_dark2.pcx",
+      "from": "cnmod-1.3.2",
+      "to": "WIELKA KOLONIZACJA III_1.0/Text/Eng/briefings/palettes/"
+    },
+    {
+      "take": "data/maps/campaign_03_03/text/ger/briefings/graphics/03_01.pcx",
+      "from": "saga-de",
+      "to": "WIELKA KOLONIZACJA III_1.0/Text/Eng/briefings/graphics/Kolos1.pcx"
+    }
+  ]
+}

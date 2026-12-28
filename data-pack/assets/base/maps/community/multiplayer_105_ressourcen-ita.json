@@ -1,0 +1,40 @@
+{
+  "steps": [
+    {
+      "take": "data/maps/multiplayer_105_ressourcen/text/eng/briefings/0000.hlt",
+      "from": "northland-en",
+      "to": "multiplayer_105_ressourcen/text/ita/briefings/"
+    },
+    {
+      "take": "data/maps/multiplayer_105_ressourcen/text/eng/briefings/fonts/**",
+      "from": "northland-en",
+      "to": "multiplayer_105_ressourcen/text/ita/briefings/fonts/"
+    },
+    {
+      "take": "data/maps/multiplayer_105_ressourcen/text/eng/briefings/palettes/**",
+      "from": "northland-en",
+      "to": "multiplayer_105_ressourcen/text/ita/briefings/palettes/"
+    },
+    {
+      "take": "data/maps/multiplayer_105_ressourcen/text/eng/briefings/briefings.txt",
+      "from": "northland-it",
+      "to": "multiplayer_105_ressourcen/text/ita/briefings/"
+    },
+    {
+      "run": "strings-text",
+      "take": "data/maps/multiplayer_105_ressourcen/text/eng/strings.cif",
+      "from": "northland-it",
+      "to": "multiplayer_105_ressourcen/text/ita/"
+    },
+    {
+      "patch": "multiplayer_105_ressourcen/text/ita/strings.ini",
+      "sha256": "0b06ce1e0a25d34ad7bf0fe01b753c48732b52004b3e1ea8be4d8de8608b0882",
+      "why": "Name the map's mode instead of putting it before the map's name.",
+      "encoding": "cp1252",
+      "edits": [
+        "@ 11  chars 13-22 delete",
+        "@ 13  insert: stringn 90100 \"Economia\""
+      ]
+    }
+  ]
+}

@@ -1,0 +1,5080 @@
+@ 21623  copy 1
+@ 21623  insert: "\t\tEditName \"c1 viking bakery\""
+@ 21623  insert: "\t\tEditGroups \"c1 buildings viking\""
+@ 21623  copy 4
+@ 21623  copy 5
+@ 21623  copy 6
+@ 21623  copy 7
+@ 21623  copy 19267
+@ 21623  copy 15783
+@ 21623  copy 12107
+@ 21623  copy 11505
+@ 21623  copy 9784
+@ 21623  copy 11223
+@ 21623  copy 9828
+@ 21623  copy 15876
+@ 21623  copy 10057
+@ 21623  copy 6884
+@ 21623  copy 6763
+@ 21623  copy 9794
+@ 21623  copy 9795
+@ 21623  copy 9796
+@ 21623  copy 9797
+@ 21623  copy 12180
+@ 21623  copy 8
+    word 6: ls_c1_viking_1
+    word 12: ls_c1_viking_1_s
+@ 21623  insert: "\t\tGfxPalette \"c1_viking_1\""
+@ 21623  copy 2781
+@ 21623  copy 11
+@ 21623  copy 12
+@ 21623  copy 13
+@ 21623  copy 14
+@ 21623  copy 15
+@ 21623  copy 16
+@ 21623  copy 1
+@ 21623  insert: "\t\tEditName \"c1 viking barracks\""
+@ 21623  insert: "\t\tEditGroups \"c1 buildings viking\""
+@ 21623  copy 4
+@ 21623  copy 5
+@ 21623  copy 6
+@ 21623  copy 7
+@ 21623  copy 10810
+@ 21623  copy 15566
+@ 21623  copy 10504
+    char 27 insert: -
+    word 5: 10
+@ 21623  copy 15611
+    char 24 insert: -
+    word 5: 10
+@ 21623  copy 15522
+@ 21623  copy 10817
+@ 21623  copy 12109
+@ 21623  copy 10503
+    word 5: 8
+@ 21623  copy 19215
+@ 21623  copy 7669
+    word 5: 3
+@ 21623  copy 12120
+@ 21623  copy 4675
+    char 28 insert: -
+    word 5: 9
+@ 21623  copy 11271
+    word 5: 10
+@ 21623  copy 15580
+@ 21623  copy 18624
+@ 21623  copy 18625
+@ 21623  copy 11377
+@ 21623  copy 10542
+@ 21623  copy 10510
+@ 21623  copy 12129
+@ 21623  copy 16478
+@ 21623  copy 12131
+@ 21623  copy 10140
+    char 28 delete
+    word 5: 5
+@ 21623  copy 9917
+@ 21623  copy 8
+    word 6: ls_c1_viking_1
+    word 12: ls_c1_viking_1_s
+@ 21623  insert: "\t\tGfxPalette \"c1_viking_1\""
+@ 21623  copy 6598
+@ 21623  copy 11
+@ 21623  copy 12
+@ 21623  copy 13
+@ 21623  copy 14
+@ 21623  copy 15
+@ 21623  copy 16
+@ 21623  copy 1
+@ 21623  insert: "\t\tEditName \"c1 viking berry collector house\""
+@ 21623  insert: "\t\tEditGroups \"c1 buildings viking\""
+@ 21623  copy 4
+@ 21623  copy 5
+@ 21623  copy 6
+@ 21623  copy 7
+@ 21623  copy 10564
+@ 21623  copy 15783
+@ 21623  copy 10012
+@ 21623  copy 11505
+@ 21623  copy 9784
+@ 21623  copy 9785
+@ 21623  copy 9786
+@ 21623  copy 11913
+@ 21623  copy 15876
+@ 21623  copy 12124
+@ 21623  copy 10020
+@ 21623  copy 9793
+@ 21623  copy 9794
+@ 21623  copy 9795
+@ 21623  copy 9796
+@ 21623  copy 9797
+@ 21623  copy 9798
+@ 21623  copy 16575
+@ 21623  copy 8
+    word 6: ls_c1_viking_1
+    word 12: ls_c1_viking_1_s
+@ 21623  insert: "\t\tGfxPalette \"c1_viking_1\""
+@ 21623  copy 506
+@ 21623  copy 11
+@ 21623  copy 12
+@ 21623  copy 13
+@ 21623  copy 14
+@ 21623  copy 15
+@ 21623  copy 16
+@ 21623  copy 1
+@ 21623  insert: "\t\tEditName \"c1 viking brewery\""
+@ 21623  insert: "\t\tEditGroups \"c1 buildings viking\""
+@ 21623  copy 4
+@ 21623  copy 5
+@ 21623  copy 6
+@ 21623  copy 7
+@ 21623  copy 19267
+@ 21623  copy 11261
+@ 21623  copy 12107
+@ 21623  copy 11505
+@ 21623  copy 16465
+@ 21623  copy 6755
+    char 27 delete
+    word 5: 6
+@ 21623  copy 10245
+@ 21623  copy 9828
+@ 21623  copy 12172
+@ 21623  copy 12124
+@ 21623  copy 10020
+@ 21623  copy 6763
+@ 21623  copy 9794
+@ 21623  copy 9947
+@ 21623  copy 6762
+    char 28 delete
+    word 5: 8
+@ 21623  copy 6828
+    word 5: 7
+@ 21623  copy 6829
+    word 5: 6
+@ 21623  copy 10043
+    word 1: LogicBuildBlockArea
+    char 26 delete
+@ 21623  copy 8
+    word 6: ls_c1_viking_1
+    word 12: ls_c1_viking_1_s
+@ 21623  insert: "\t\tGfxPalette \"c1_viking_1\""
+@ 21623  copy 6662
+@ 21623  copy 11
+@ 21623  copy 12
+@ 21623  copy 13
+@ 21623  copy 14
+@ 21623  copy 15
+@ 21623  copy 16
+@ 21623  copy 1
+@ 21623  insert: "\t\tEditName \"c1 viking cabinetmaker house\""
+@ 21623  insert: "\t\tEditGroups \"c1 buildings viking\""
+@ 21623  copy 4
+@ 21623  copy 5
+@ 21623  copy 6
+@ 21623  copy 7
+@ 21623  copy 10564
+@ 21623  copy 16423
+@ 21623  copy 12163
+@ 21623  copy 11505
+@ 21623  copy 9784
+@ 21623  copy 6759
+@ 21623  copy 11913
+@ 21623  copy 9829
+@ 21623  copy 12124
+@ 21623  copy 10020
+@ 21623  copy 12175
+@ 21623  copy 9794
+@ 21623  copy 9795
+@ 21623  copy 6762
+    char 28 delete
+    word 5: 8
+@ 21623  copy 6828
+    word 5: 7
+@ 21623  copy 6829
+    char 25 delete
+@ 21623  copy 8
+    word 6: ls_c1_viking_1
+    word 12: ls_c1_viking_1_s
+@ 21623  insert: "\t\tGfxPalette \"c1_viking_1\""
+@ 21623  copy 6678
+@ 21623  copy 11
+@ 21623  copy 12
+@ 21623  copy 13
+@ 21623  copy 14
+@ 21623  copy 15
+@ 21623  copy 16
+@ 21623  copy 1
+@ 21623  insert: "\t\tEditName \"c1 viking clay digger tent\""
+@ 21623  insert: "\t\tEditGroups \"c1 buildings viking\""
+@ 21623  copy 4
+@ 21623  copy 5
+@ 21623  copy 6
+@ 21623  copy 7
+@ 21623  copy 7141
+@ 21623  copy 15783
+@ 21623  copy 12107
+@ 21623  copy 7203
+@ 21623  copy 7204
+@ 21623  copy 6909
+@ 21623  copy 16669
+@ 21623  copy 15876
+@ 21623  copy 10057
+@ 21623  copy 6884
+@ 21623  copy 6763
+@ 21623  copy 4513
+@ 21623  copy 4514
+@ 21623  copy 10579
+@ 21623  copy 10063
+@ 21623  copy 10255
+@ 21623  copy 8
+    word 6: ls_c1_viking_1
+    word 12: ls_c1_viking_1_s
+@ 21623  insert: "\t\tGfxPalette \"c1_viking_1\""
+@ 21623  copy 3025
+@ 21623  copy 11
+@ 21623  copy 12
+@ 21623  copy 13
+@ 21623  copy 14
+@ 21623  copy 15
+@ 21623  copy 16
+@ 21623  copy 1
+@ 21623  insert: "\t\tEditName \"c1 viking leather armorer house\""
+@ 21623  insert: "\t\tEditGroups \"c1 buildings viking\""
+@ 21623  copy 4
+@ 21623  copy 5
+@ 21623  copy 6
+@ 21623  copy 7
+@ 21623  copy 19267
+@ 21623  copy 15783
+@ 21623  copy 12107
+@ 21623  copy 17463
+@ 21623  copy 11506
+@ 21623  copy 11223
+@ 21623  copy 9828
+@ 21623  copy 15876
+@ 21623  copy 10057
+@ 21623  copy 6884
+@ 21623  copy 6763
+@ 21623  copy 11276
+@ 21623  copy 17467
+@ 21623  copy 9796
+@ 21623  copy 9797
+@ 21623  copy 12180
+@ 21623  copy 8
+    word 6: ls_c1_viking_4
+    word 12: ls_c1_viking_4_s
+@ 21623  insert: "\t\tGfxPalette \"c1_viking_4\""
+@ 21623  copy 2781
+@ 21623  copy 11
+@ 21623  copy 12
+@ 21623  copy 13
+@ 21623  copy 14
+@ 21623  copy 15
+@ 21623  copy 16
+@ 21623  copy 1
+@ 21623  insert: "\t\tEditName \"c1 figure darth maul\""
+@ 21623  insert: "\t\tEditGroups \"c1 figures\""
+@ 21623  copy 4
+@ 21623  copy 5
+@ 21623  copy 6
+@ 21623  copy 7
+@ 21623  copy 4322
+@ 21623  copy 4323
+@ 21623  copy 4324
+@ 21623  copy 4325
+@ 21623  copy 8
+    word 6: ls_c1_props_1
+    word 12: ls_c1_props_1_s
+@ 21623  insert: "\t\tGfxPalette \"c1_props_1\""
+@ 21623  copy 15026
+    char 17 insert: "0 "
+    char 24 insert: " 5"
+    char 38 insert: "10 "
+    char 49 insert: " 15"
+    char 68 insert: "20 "
+    char 79 insert: " 25"
+    char 98 insert: "30 "
+    char 113 insert: "35 "
+    chars 124-150 delete
+@ 21623  copy 11
+@ 21623  copy 812
+@ 21623  copy 13
+@ 21623  copy 14
+@ 21623  copy 15
+@ 21623  copy 16
+@ 21623  copy 1
+@ 21623  insert: "\t\tEditName \"c1 statue dragon\""
+@ 21623  insert: "\t\tEditGroups \"c1 statues\""
+@ 21623  copy 4
+@ 21623  copy 5
+@ 21623  copy 6
+@ 21623  copy 7
+@ 21623  copy 12160
+@ 21623  copy 15649
+@ 21623  copy 15568
+@ 21623  copy 11504
+@ 21623  copy 10533
+@ 21623  copy 17410
+@ 21623  copy 7667
+@ 21623  copy 6820
+    word 5: 2
+@ 21623  copy 12170
+@ 21623  copy 12171
+@ 21623  copy 10017
+    word 5: 8
+@ 21623  copy 11273
+@ 21623  copy 12129
+    char 28 insert: -
+@ 21623  copy 10610
+@ 21623  copy 10611
+@ 21623  copy 15495
+@ 21623  copy 10828
+@ 21623  copy 7678
+@ 21623  copy 9915
+@ 21623  copy 9904
+    word 1: LogicBuildBlockArea
+@ 21623  copy 8
+    word 6: ls_c1_statues_1
+    word 12: ls_c1_statues_1_s
+@ 21623  insert: "\t\tGfxPalette \"c1_statues_1\""
+@ 21623  copy 2781
+@ 21623  copy 11
+@ 21623  copy 12
+@ 21623  copy 13
+@ 21623  copy 14
+@ 21623  copy 15
+@ 21623  copy 16
+@ 21623  copy 1
+@ 21623  insert: "\t\tEditName \"c1 figure hermit\""
+@ 21623  insert: "\t\tEditGroups \"c1 figures\""
+@ 21623  copy 4
+@ 21623  copy 5
+@ 21623  copy 6
+@ 21623  copy 7
+@ 21623  copy 4322
+@ 21623  copy 4323
+@ 21623  copy 4324
+@ 21623  copy 4325
+@ 21623  copy 8
+    word 6: ls_c1_props_1
+    word 12: ls_c1_props_1_s
+@ 21623  insert: "\t\tGfxPalette \"c1_props_1\""
+@ 21623  copy 15217
+    words 3-38: 40
+    char 135 insert: "45 "
+    char 137 insert: " 47 48 49 50 50 51 52 53 54 55 55 56 57 58 59 60 60 61 62 63 40 41 41 42 43 44 45 46 46 47 48 49 50 51 51 52 53 54 55 56 56 57 58 59 60 61 61 62 63 40 41 42 42 43 44 45 46 47"
+    char 156 insert: "52 "
+    char 158 insert: " 54 55 56 57 57 58 59 60 61 62 62 63 40 41 42 43 43 44 45 46 47 48 48 49 50 51 52 53 53 54 55 56 57 58 58 59 60 61 62 63 63 40 41 42 43 44 44 45 46 47 48 49 49 50 51 52 53 54"
+    char 177 insert: "59 "
+    chars 188-190 delete
+@ 21623  copy 11
+@ 21623  copy 812
+@ 21623  copy 13
+@ 21623  copy 14
+@ 21623  copy 15
+@ 21623  copy 16
+@ 21623  copy 1
+@ 21623  insert: "\t\tEditName \"c1 statue eskimo\""
+@ 21623  insert: "\t\tEditGroups \"c1 statues\""
+@ 21623  copy 4
+@ 21623  copy 5
+@ 21623  copy 6
+@ 21623  copy 7
+@ 21623  copy 4591
+@ 21623  copy 4484
+@ 21623  copy 11635
+@ 21623  copy 4485
+@ 21623  copy 4593
+@ 21623  copy 4594
+@ 21623  copy 4488
+@ 21623  copy 4489
+@ 21623  copy 6888
+@ 21623  copy 4485
+    char 28 delete
+    word 5: 1
+@ 21623  copy 8
+    word 6: ls_c1_statues_1
+    word 12: ls_c1_statues_1_s
+@ 21623  insert: "\t\tGfxPalette \"c1_statues_1\""
+@ 21623  copy 6598
+@ 21623  copy 11
+@ 21623  copy 12
+@ 21623  copy 13
+@ 21623  copy 14
+@ 21623  copy 15
+@ 21623  copy 16
+@ 21623  copy 1
+@ 21623  insert: "\t\tEditName \"c1 viking farmer tent\""
+@ 21623  insert: "\t\tEditGroups \"c1 buildings viking\""
+@ 21623  copy 4
+@ 21623  copy 5
+@ 21623  copy 6
+@ 21623  copy 7
+@ 21623  copy 4506
+@ 21623  copy 4483
+@ 21623  copy 7203
+@ 21623  copy 7204
+@ 21623  copy 7147
+@ 21623  copy 4510
+@ 21623  copy 4486
+@ 21623  copy 4487
+@ 21623  copy 4513
+@ 21623  copy 4514
+@ 21623  copy 7211
+@ 21623  copy 7240
+@ 21623  copy 8
+    word 6: ls_c1_viking_1
+    word 12: ls_c1_viking_1_s
+@ 21623  insert: "\t\tGfxPalette \"c1_viking_1\""
+@ 21623  copy 6951
+@ 21623  copy 11
+@ 21623  copy 12
+@ 21623  copy 13
+@ 21623  copy 14
+@ 21623  copy 15
+@ 21623  copy 16
+@ 21623  copy 1
+@ 21623  insert: "\t\tEditName \"c1 viking fisher tent\""
+@ 21623  insert: "\t\tEditGroups \"c1 buildings viking\""
+@ 21623  copy 4
+@ 21623  copy 5
+@ 21623  copy 6
+@ 21623  copy 7
+@ 21623  copy 10046
+@ 21623  copy 12107
+@ 21623  copy 9859
+@ 21623  copy 11315
+@ 21623  copy 7233
+@ 21623  copy 10573
+@ 21623  copy 10057
+@ 21623  copy 6884
+@ 21623  copy 6763
+@ 21623  copy 6764
+@ 21623  copy 11331
+@ 21623  copy 10579
+@ 21623  copy 10063
+@ 21623  copy 10026
+@ 21623  copy 8
+    word 6: ls_c1_viking_1
+    word 12: ls_c1_viking_1_s
+@ 21623  insert: "\t\tGfxPalette \"c1_viking_1\""
+@ 21623  copy 6983
+@ 21623  copy 11
+@ 21623  copy 12
+@ 21623  copy 13
+@ 21623  copy 14
+@ 21623  copy 15
+@ 21623  copy 16
+@ 21623  copy 1
+@ 21623  insert: "\t\tEditName \"c1 viking well\""
+@ 21623  insert: "\t\tEditGroups \"c1 buildings viking\""
+@ 21623  copy 4
+@ 21623  copy 5
+@ 21623  copy 6
+@ 21623  copy 7
+@ 21623  copy 4506
+@ 21623  copy 4483
+@ 21623  copy 4484
+@ 21623  copy 6908
+@ 21623  copy 7147
+@ 21623  copy 4510
+@ 21623  copy 4486
+@ 21623  copy 4487
+@ 21623  copy 4488
+@ 21623  copy 6914
+@ 21623  copy 7183
+@ 21623  copy 7184
+@ 21623  copy 8
+    word 6: ls_c1_viking_6
+    word 12: ls_c1_viking_6_s
+@ 21623  insert: "\t\tGfxPalette \"c1_viking_6\""
+@ 21623  copy 2781
+@ 21623  copy 11
+@ 21623  copy 12
+@ 21623  copy 13
+@ 21623  copy 14
+@ 21623  copy 15
+@ 21623  copy 16
+@ 21623  copy 1
+@ 21623  insert: "\t\tEditName \"c1 viking furrier house\""
+@ 21623  insert: "\t\tEditGroups \"c1 buildings viking\""
+@ 21623  copy 4
+@ 21623  copy 5
+@ 21623  copy 6
+@ 21623  copy 7
+@ 21623  copy 9817
+@ 21623  copy 19267
+@ 21623  copy 15783
+@ 21623  copy 12163
+@ 21623  copy 11505
+@ 21623  copy 10012
+    char 27 delete
+@ 21623  copy 6789
+    char 24 insert: -
+    word 5: 6
+@ 21623  copy 10640
+@ 21623  copy 9827
+@ 21623  copy 9828
+@ 21623  copy 15876
+@ 21623  copy 12173
+@ 21623  copy 12125
+@ 21623  copy 12175
+@ 21623  copy 9794
+@ 21623  copy 10612
+@ 21623  copy 9948
+@ 21623  copy 16441
+@ 21623  copy 6760
+    char 28 delete
+    word 5: 6
+@ 21623  copy 7670
+    char 27 delete
+    word 5: 2
+@ 21623  copy 8
+    word 6: ls_c1_viking_2
+    word 12: ls_c1_viking_2_s
+@ 21623  insert: "\t\tGfxPalette \"c1_viking_2\""
+@ 21623  copy 2781
+@ 21623  copy 11
+@ 21623  copy 12
+@ 21623  copy 13
+@ 21623  copy 14
+@ 21623  copy 15
+@ 21623  copy 16
+@ 21623  copy 1
+@ 21623  insert: "\t\tEditName \"c1 viking gold mine\""
+@ 21623  insert: "\t\tEditGroups \"c1 buildings viking\""
+@ 21623  copy 4
+@ 21623  copy 5
+@ 21623  copy 6
+@ 21623  copy 7
+@ 21623  copy 19267
+@ 21623  copy 15783
+@ 21623  copy 12107
+@ 21623  copy 9859
+@ 21623  copy 9784
+@ 21623  copy 9785
+@ 21623  copy 9828
+@ 21623  copy 15876
+@ 21623  copy 10057
+@ 21623  copy 6884
+@ 21623  copy 6763
+@ 21623  copy 6764
+@ 21623  copy 9795
+@ 21623  copy 9796
+@ 21623  copy 9797
+@ 21623  copy 9798
+@ 21623  copy 8
+    word 6: ls_c1_viking_2
+    word 12: ls_c1_viking_2_s
+@ 21623  insert: "\t\tGfxPalette \"c1_viking_2\""
+@ 21623  copy 6598
+@ 21623  copy 11
+@ 21623  copy 12
+@ 21623  copy 13
+@ 21623  copy 14
+@ 21623  copy 15
+@ 21623  copy 16
+@ 21623  copy 1
+@ 21623  insert: "\t\tEditName \"c1 viking goldsmith house\""
+@ 21623  insert: "\t\tEditGroups \"c1 buildings viking\""
+@ 21623  copy 4
+@ 21623  copy 5
+@ 21623  copy 6
+@ 21623  copy 7
+@ 21623  copy 19267
+@ 21623  copy 11261
+@ 21623  copy 11504
+@ 21623  copy 11505
+@ 21623  copy 9784
+@ 21623  copy 6789
+    char 24 insert: -
+    word 5: 6
+@ 21623  copy 10245
+@ 21623  copy 9828
+@ 21623  copy 12172
+@ 21623  copy 12124
+@ 21623  copy 10020
+@ 21623  copy 10610
+@ 21623  copy 9794
+@ 21623  copy 9795
+@ 21623  copy 10828
+@ 21623  copy 11279
+@ 21623  copy 6760
+    char 28 delete
+    word 5: 6
+@ 21623  copy 10043
+    word 1: LogicBuildBlockArea
+    char 26 delete
+@ 21623  copy 8
+    word 6: ls_c1_viking_2
+    word 12: ls_c1_viking_2_s
+@ 21623  insert: "\t\tGfxPalette \"c1_viking_2\""
+@ 21623  copy 506
+@ 21623  copy 11
+@ 21623  copy 12
+@ 21623  copy 13
+@ 21623  copy 14
+@ 21623  copy 15
+@ 21623  copy 16
+@ 21623  copy 1
+@ 21623  insert: "\t\tEditName \"c1 viking headquarters house\""
+@ 21623  insert: "\t\tEditGroups \"c1 buildings viking\""
+@ 21623  copy 4
+@ 21623  copy 5
+@ 21623  copy 6
+@ 21623  copy 7
+@ 21623  copy 7141
+@ 21623  copy 15783
+@ 21623  copy 7143
+@ 21623  copy 17463
+@ 21623  copy 11315
+@ 21623  copy 11223
+@ 21623  copy 16669
+@ 21623  copy 15876
+@ 21623  copy 10057
+@ 21623  copy 6884
+@ 21623  copy 6763
+@ 21623  copy 11276
+@ 21623  copy 9795
+@ 21623  copy 9796
+@ 21623  copy 10063
+@ 21623  copy 12180
+@ 21623  copy 8
+    word 6: ls_c1_viking_2
+    word 12: ls_c1_viking_2_s
+@ 21623  insert: "\t\tGfxPalette \"c1_viking_2\""
+@ 21623  copy 6662
+@ 21623  copy 11
+@ 21623  copy 12
+@ 21623  copy 13
+@ 21623  copy 14
+@ 21623  copy 15
+@ 21623  copy 16
+@ 21623  copy 1
+@ 21623  insert: "\t\tEditName \"c1 viking headquarters ship\""
+@ 21623  insert: "\t\tEditGroups \"c1 buildings viking\""
+@ 21623  copy 4
+@ 21623  copy 5
+@ 21623  copy 6
+@ 21623  copy 7
+@ 21623  copy 9816
+@ 21623  copy 11259
+@ 21623  copy 10009
+    word 5: 8
+@ 21623  copy 11261
+@ 21623  copy 12163
+@ 21623  copy 11505
+@ 21623  copy 16465
+@ 21623  copy 6755
+    char 27 delete
+    word 5: 6
+@ 21623  copy 6754
+    char 27 delete
+    word 5: 6
+@ 21623  copy 9787
+@ 21623  copy 12169
+@ 21623  copy 10820
+@ 21623  copy 10821
+@ 21623  copy 10822
+@ 21623  copy 10823
+@ 21623  copy 10020
+@ 21623  copy 12175
+@ 21623  copy 9794
+@ 21623  copy 9947
+@ 21623  copy 6762
+    char 28 delete
+    word 5: 8
+@ 21623  copy 16441
+@ 21623  copy 6760
+    char 28 delete
+    word 5: 7
+@ 21623  copy 12171
+    char 28 delete
+@ 21623  copy 9839
+    word 5: 1
+@ 21623  copy 8
+    word 6: ls_c1_viking_2
+    word 12: ls_c1_viking_2_s
+@ 21623  insert: "\t\tGfxPalette \"c1_viking_2\""
+@ 21623  copy 6678
+@ 21623  copy 11
+@ 21623  copy 12
+@ 21623  copy 13
+@ 21623  copy 14
+@ 21623  copy 15
+@ 21623  copy 16
+@ 21623  copy 1
+@ 21623  insert: "\t\tEditName \"c1 viking headquarters tent\""
+@ 21623  insert: "\t\tEditGroups \"c1 buildings viking\""
+@ 21623  copy 4
+@ 21623  copy 5
+@ 21623  copy 6
+@ 21623  copy 7
+@ 21623  copy 19267
+@ 21623  copy 15783
+@ 21623  copy 12107
+@ 21623  copy 9859
+@ 21623  copy 11506
+@ 21623  copy 16108
+@ 21623  copy 9828
+@ 21623  copy 15876
+@ 21623  copy 10057
+@ 21623  copy 6884
+@ 21623  copy 6763
+@ 21623  copy 6764
+@ 21623  copy 9795
+@ 21623  copy 9796
+@ 21623  copy 9914
+@ 21623  copy 2852
+    char 25 delete
+    char 28 insert: "4 "
+    chars 29-30 delete
+@ 21623  copy 8
+    word 6: ls_c1_viking_2
+    word 12: ls_c1_viking_2_s
+@ 21623  insert: "\t\tGfxPalette \"c1_viking_2\""
+@ 21623  copy 3025
+@ 21623  copy 11
+@ 21623  copy 12
+@ 21623  copy 13
+@ 21623  copy 14
+@ 21623  copy 15
+@ 21623  copy 16
+@ 21623  copy 1
+@ 21623  insert: "\t\tEditName \"c1 viking herbalist hut\""
+@ 21623  insert: "\t\tEditGroups \"c1 buildings viking\""
+@ 21623  copy 4
+@ 21623  copy 5
+@ 21623  copy 6
+@ 21623  copy 7
+@ 21623  copy 7141
+@ 21623  copy 15783
+@ 21623  copy 7143
+@ 21623  copy 7203
+@ 21623  copy 7204
+@ 21623  copy 7233
+@ 21623  copy 16669
+@ 21623  copy 15876
+@ 21623  copy 10057
+@ 21623  copy 6884
+@ 21623  copy 6942
+@ 21623  copy 4513
+@ 21623  copy 4514
+@ 21623  copy 7211
+@ 21623  copy 7240
+@ 21623  copy 10026
+@ 21623  copy 8
+    word 6: ls_c1_viking_2
+    word 12: ls_c1_viking_2_s
+@ 21623  insert: "\t\tGfxPalette \"c1_viking_2\""
+@ 21623  copy 6951
+@ 21623  copy 11
+@ 21623  copy 12
+@ 21623  copy 13
+@ 21623  copy 14
+@ 21623  copy 15
+@ 21623  copy 16
+@ 21623  copy 1
+@ 21623  insert: "\t\tEditName \"c1 sign hollywood\""
+@ 21623  insert: "\t\tEditGroups \"c1 props\""
+@ 21623  copy 4
+@ 21623  copy 5
+@ 21623  copy 6
+@ 21623  copy 7
+@ 21623  copy 9779
+@ 21623  copy 10533
+    word 5: 5
+@ 21623  copy 10012
+    char 27 delete
+@ 21623  copy 10535
+@ 21623  copy 10134
+@ 21623  copy 6761
+    word 5: 2
+@ 21623  copy 9791
+    word 5: 5
+@ 21623  copy 10610
+@ 21623  copy 10611
+@ 21623  copy 10612
+@ 21623  copy 10544
+@ 21623  copy 6761
+    char 28 delete
+    word 5: 9
+@ 21623  copy 2852
+    words 4-5: 4 6
+@ 21623  copy 9816
+    word 1: LogicBuildBlockArea
+    char 24 delete
+    char 27 delete
+@ 21623  copy 8
+    word 6: ls_c1_props_2
+    word 12: ls_c1_props_2_s
+@ 21623  insert: "\t\tGfxPalette \"c1_props_2\""
+@ 21623  copy 2781
+@ 21623  copy 11
+@ 21623  copy 12
+@ 21623  copy 13
+@ 21623  copy 14
+@ 21623  copy 15
+@ 21623  copy 16
+@ 21623  copy 1
+@ 21623  insert: "\t\tEditName \"c1 viking home big\""
+@ 21623  insert: "\t\tEditGroups \"c1 buildings viking\""
+@ 21623  copy 4
+@ 21623  copy 5
+@ 21623  copy 6
+@ 21623  copy 7
+@ 21623  copy 9817
+@ 21623  copy 15649
+@ 21623  copy 11261
+@ 21623  copy 10012
+@ 21623  copy 11505
+@ 21623  copy 10012
+    char 27 delete
+@ 21623  copy 6755
+    char 27 delete
+    word 5: 6
+@ 21623  copy 11317
+@ 21623  copy 9827
+@ 21623  copy 12171
+@ 21623  copy 12172
+@ 21623  copy 12124
+@ 21623  copy 10020
+@ 21623  copy 9793
+@ 21623  copy 9794
+@ 21623  copy 10612
+@ 21623  copy 9948
+@ 21623  copy 16441
+@ 21623  copy 6829
+    word 5: 6
+@ 21623  copy 10065
+@ 21623  copy 8
+    word 6: ls_c1_viking_2
+    word 12: ls_c1_viking_2_s
+@ 21623  insert: "\t\tGfxPalette \"c1_viking_2\""
+@ 21623  copy 6983
+@ 21623  copy 11
+@ 21623  copy 12
+@ 21623  copy 13
+@ 21623  copy 14
+@ 21623  copy 15
+@ 21623  copy 16
+@ 21623  copy 1
+@ 21623  insert: "\t\tEditName \"c1 viking home small\""
+@ 21623  insert: "\t\tEditGroups \"c1 buildings viking\""
+@ 21623  copy 4
+@ 21623  copy 5
+@ 21623  copy 6
+@ 21623  copy 7
+@ 21623  copy 19267
+@ 21623  copy 15783
+@ 21623  copy 12107
+@ 21623  copy 11505
+@ 21623  copy 9784
+@ 21623  copy 9785
+@ 21623  copy 9828
+@ 21623  copy 15876
+@ 21623  copy 10057
+@ 21623  copy 6884
+@ 21623  copy 6763
+@ 21623  copy 9794
+@ 21623  copy 9795
+@ 21623  copy 9796
+@ 21623  copy 9797
+@ 21623  copy 9798
+@ 21623  copy 8
+    word 6: ls_c1_viking_3
+    word 12: ls_c1_viking_3_s
+@ 21623  insert: "\t\tGfxPalette \"c1_viking_3\""
+@ 21623  copy 2781
+@ 21623  copy 11
+@ 21623  copy 12
+@ 21623  copy 13
+@ 21623  copy 14
+@ 21623  copy 15
+@ 21623  copy 16
+@ 21623  copy 1
+@ 21623  insert: "\t\tEditName \"c1 viking hunter tent\""
+@ 21623  insert: "\t\tEditGroups \"c1 buildings viking\""
+@ 21623  copy 4
+@ 21623  copy 5
+@ 21623  copy 6
+@ 21623  copy 7
+@ 21623  copy 19267
+@ 21623  copy 15783
+@ 21623  copy 12107
+@ 21623  copy 11505
+@ 21623  copy 9784
+@ 21623  copy 6909
+@ 21623  copy 9828
+@ 21623  copy 15876
+@ 21623  copy 10057
+@ 21623  copy 6884
+@ 21623  copy 6763
+@ 21623  copy 9794
+@ 21623  copy 9795
+@ 21623  copy 9796
+@ 21623  copy 9797
+@ 21623  copy 10255
+@ 21623  copy 8
+    word 6: ls_c1_viking_3
+    word 12: ls_c1_viking_3_s
+@ 21623  insert: "\t\tGfxPalette \"c1_viking_3\""
+@ 21623  copy 6598
+@ 21623  copy 11
+@ 21623  copy 12
+@ 21623  copy 13
+@ 21623  copy 14
+@ 21623  copy 15
+@ 21623  copy 16
+@ 21623  copy 1
+@ 21623  insert: "\t\tEditName \"c1 cave entrance\""
+@ 21623  insert: "\t\tEditGroups \"c1 props\""
+@ 21623  copy 4
+@ 21623  copy 5
+@ 21623  copy 6
+@ 21623  copy 7
+@ 21623  copy 15649
+@ 21623  copy 11261
+@ 21623  copy 10012
+@ 21623  copy 11505
+@ 21623  copy 4591
+    char 27 delete
+    word 5: 5
+@ 21623  copy 6759
+@ 21623  copy 6820
+    char 24 delete
+@ 21623  copy 12171
+@ 21623  copy 12172
+@ 21623  copy 12124
+@ 21623  copy 10020
+@ 21623  copy 9793
+@ 21623  copy 9794
+@ 21623  copy 9947
+@ 21623  copy 6762
+    char 28 delete
+    word 5: 8
+@ 21623  copy 10099
+    char 28 delete
+@ 21623  copy 6829
+    char 25 delete
+@ 21623  copy 9894
+    word 1: LogicBuildBlockArea
+    char 24 delete
+    char 27 delete
+@ 21623  copy 8
+    word 6: ls_c1_props_1
+    word 12: ls_c1_props_1_s
+@ 21623  insert: "\t\tGfxPalette \"c1_props_1\""
+@ 21623  copy 11135
+    chars 17-61 delete
+@ 21623  copy 11
+@ 21623  copy 12
+@ 21623  copy 13
+@ 21623  copy 14
+@ 21623  copy 15
+@ 21623  copy 16
+@ 21623  copy 1
+@ 21623  insert: "\t\tEditName \"c1 indian berry collector tent\""
+@ 21623  insert: "\t\tEditGroups \"c1 buildings indian\""
+@ 21623  copy 4
+@ 21623  copy 5
+@ 21623  copy 6
+@ 21623  copy 7
+@ 21623  copy 10046
+@ 21623  copy 9858
+@ 21623  copy 7203
+@ 21623  copy 9784
+@ 21623  copy 10569
+@ 21623  copy 10573
+@ 21623  copy 6973
+@ 21623  copy 7002
+@ 21623  copy 6763
+    word 5: 7
+@ 21623  copy 4513
+@ 21623  copy 9795
+@ 21623  copy 9796
+@ 21623  copy 9797
+@ 21623  copy 9837
+@ 21623  copy 8
+    word 6: ls_c1_indian_1
+    word 12: ls_c1_indian_1_s
+@ 21623  insert: "\t\tGfxPalette \"c1_indian_1\""
+@ 21623  copy 2781
+@ 21623  copy 11
+@ 21623  copy 12
+@ 21623  copy 13
+@ 21623  copy 14
+@ 21623  copy 15
+@ 21623  copy 16
+@ 21623  copy 1
+@ 21623  insert: "\t\tEditName \"c1 indian fisher tent\""
+@ 21623  insert: "\t\tEditGroups \"c1 buildings indian\""
+@ 21623  copy 4
+@ 21623  copy 5
+@ 21623  copy 6
+@ 21623  copy 7
+@ 21623  copy 4506
+@ 21623  copy 4483
+@ 21623  copy 7203
+@ 21623  copy 11506
+@ 21623  copy 6819
+@ 21623  copy 7147
+@ 21623  copy 4510
+@ 21623  copy 4486
+@ 21623  copy 4487
+@ 21623  copy 4513
+@ 21623  copy 17467
+@ 21623  copy 7677
+@ 21623  copy 9914
+@ 21623  copy 2852
+    char 28 insert: "4 "
+    chars 29-30 delete
+@ 21623  copy 8
+    word 6: ls_c1_indian_1
+    word 12: ls_c1_indian_1_s
+@ 21623  insert: "\t\tGfxPalette \"c1_indian_1\""
+@ 21623  copy 6598
+@ 21623  copy 11
+@ 21623  copy 12
+@ 21623  copy 13
+@ 21623  copy 14
+@ 21623  copy 15
+@ 21623  copy 16
+@ 21623  copy 1
+@ 21623  insert: "\t\tEditName \"c1 indian home 01\""
+@ 21623  insert: "\t\tEditGroups \"c1 buildings indian\""
+@ 21623  copy 4
+@ 21623  copy 5
+@ 21623  copy 6
+@ 21623  copy 7
+@ 21623  copy 4506
+@ 21623  copy 12107
+@ 21623  copy 6881
+@ 21623  copy 11611
+@ 21623  copy 9823
+@ 21623  copy 7147
+@ 21623  copy 10057
+@ 21623  copy 6884
+@ 21623  copy 6763
+@ 21623  copy 4513
+@ 21623  copy 4514
+@ 21623  copy 9835
+@ 21623  copy 6979
+@ 21623  copy 6980
+@ 21623  copy 8
+    word 6: ls_c1_indian_1
+    word 12: ls_c1_indian_1_s
+@ 21623  insert: "\t\tGfxPalette \"c1_indian_1\""
+@ 21623  copy 506
+@ 21623  copy 11
+@ 21623  copy 12
+@ 21623  copy 13
+@ 21623  copy 14
+@ 21623  copy 15
+@ 21623  copy 16
+@ 21623  copy 1
+@ 21623  insert: "\t\tEditName \"c1 indian home 02\""
+@ 21623  insert: "\t\tEditGroups \"c1 buildings indian\""
+@ 21623  copy 4
+@ 21623  copy 5
+@ 21623  copy 6
+@ 21623  copy 7
+@ 21623  copy 4506
+@ 21623  copy 4483
+@ 21623  copy 7203
+@ 21623  copy 7204
+@ 21623  copy 6970
+@ 21623  copy 7147
+@ 21623  copy 4510
+@ 21623  copy 4486
+@ 21623  copy 4487
+@ 21623  copy 4513
+@ 21623  copy 4514
+@ 21623  copy 7211
+@ 21623  copy 7240
+@ 21623  copy 7300
+    word 5: 1
+@ 21623  copy 8
+    word 6: ls_c1_indian_1
+    word 12: ls_c1_indian_1_s
+@ 21623  insert: "\t\tGfxPalette \"c1_indian_1\""
+@ 21623  copy 6662
+@ 21623  copy 11
+@ 21623  copy 12
+@ 21623  copy 13
+@ 21623  copy 14
+@ 21623  copy 15
+@ 21623  copy 16
+@ 21623  copy 1
+@ 21623  insert: "\t\tEditName \"c1 indian hunter tent\""
+@ 21623  insert: "\t\tEditGroups \"c1 buildings indian\""
+@ 21623  copy 4
+@ 21623  copy 5
+@ 21623  copy 6
+@ 21623  copy 7
+@ 21623  copy 4506
+@ 21623  copy 4483
+@ 21623  copy 7203
+@ 21623  copy 11315
+@ 21623  copy 6970
+@ 21623  copy 7147
+@ 21623  copy 4510
+@ 21623  copy 4486
+@ 21623  copy 4487
+@ 21623  copy 4513
+@ 21623  copy 11331
+@ 21623  copy 10579
+@ 21623  copy 10063
+@ 21623  copy 7300
+    word 5: 1
+@ 21623  copy 8
+    word 6: ls_c1_indian_1
+    word 12: ls_c1_indian_1_s
+@ 21623  insert: "\t\tGfxPalette \"c1_indian_1\""
+@ 21623  copy 6678
+@ 21623  copy 11
+@ 21623  copy 12
+@ 21623  copy 13
+@ 21623  copy 14
+@ 21623  copy 15
+@ 21623  copy 16
+@ 21623  copy 1
+@ 21623  insert: "\t\tEditName \"c1 statue indian totem pole 01\""
+@ 21623  insert: "\t\tEditGroups \"c1 statues\""
+@ 21623  copy 4
+@ 21623  copy 5
+@ 21623  copy 6
+@ 21623  copy 7
+@ 21623  copy 6817
+@ 21623  copy 11985
+@ 21623  copy 11986
+@ 21623  copy 10647
+@ 21623  copy 2852
+@ 21623  copy 2853
+@ 21623  copy 8
+    word 6: ls_c1_statues_1
+    word 12: ls_c1_statues_1_s
+@ 21623  insert: "\t\tGfxPalette \"c1_statues_1\""
+@ 21623  copy 506
+@ 21623  copy 11
+@ 21623  copy 12
+@ 21623  copy 13
+@ 21623  copy 14
+@ 21623  copy 15
+@ 21623  copy 16
+@ 21623  copy 1
+@ 21623  insert: "\t\tEditName \"c1 statue indian totem pole 02\""
+@ 21623  insert: "\t\tEditGroups \"c1 statues\""
+@ 21623  copy 4
+@ 21623  copy 5
+@ 21623  copy 6
+@ 21623  copy 7
+@ 21623  copy 4322
+@ 21623  copy 10761
+@ 21623  copy 4323
+@ 21623  copy 4324
+@ 21623  copy 4325
+@ 21623  copy 10761
+    char 27 delete
+@ 21623  copy 8
+    word 6: ls_c1_statues_1
+    word 12: ls_c1_statues_1_s
+@ 21623  insert: "\t\tGfxPalette \"c1_statues_1\""
+@ 21623  copy 6662
+@ 21623  copy 11
+@ 21623  copy 12
+@ 21623  copy 13
+@ 21623  copy 14
+@ 21623  copy 15
+@ 21623  copy 16
+@ 21623  copy 1
+@ 21623  insert: "\t\tEditName \"c1 indian storage tent\""
+@ 21623  insert: "\t\tEditGroups \"c1 buildings indian\""
+@ 21623  copy 4
+@ 21623  copy 5
+@ 21623  copy 6
+@ 21623  copy 7
+@ 21623  copy 4506
+@ 21623  copy 4483
+@ 21623  copy 6881
+@ 21623  copy 7204
+@ 21623  copy 7147
+@ 21623  copy 4510
+@ 21623  copy 4486
+@ 21623  copy 4487
+@ 21623  copy 7237
+@ 21623  copy 4514
+@ 21623  copy 7211
+@ 21623  copy 7240
+@ 21623  copy 8
+    word 6: ls_c1_indian_1
+    word 12: ls_c1_indian_1_s
+@ 21623  insert: "\t\tGfxPalette \"c1_indian_1\""
+@ 21623  copy 3025
+@ 21623  copy 11
+@ 21623  copy 12
+@ 21623  copy 13
+@ 21623  copy 14
+@ 21623  copy 15
+@ 21623  copy 16
+@ 21623  copy 1
+@ 21623  insert: "\t\tEditName \"c1 indian temple\""
+@ 21623  insert: "\t\tEditGroups \"c1 buildings indian\""
+@ 21623  copy 4
+@ 21623  copy 5
+@ 21623  copy 6
+@ 21623  copy 7
+@ 21623  copy 19267
+@ 21623  copy 11261
+@ 21623  copy 10012
+@ 21623  copy 11505
+@ 21623  copy 9784
+@ 21623  copy 6789
+    char 24 insert: -
+    word 5: 6
+@ 21623  copy 6971
+@ 21623  copy 9828
+@ 21623  copy 12172
+@ 21623  copy 12124
+@ 21623  copy 10020
+@ 21623  copy 9793
+@ 21623  copy 9794
+@ 21623  copy 9795
+@ 21623  copy 10828
+@ 21623  copy 11279
+@ 21623  copy 6760
+    char 28 delete
+    word 5: 6
+@ 21623  copy 11905
+    word 1: LogicBuildBlockArea
+    char 27 delete
+@ 21623  copy 8
+    word 6: ls_c1_indian_2
+    word 12: ls_c1_indian_2_s
+@ 21623  insert: "\t\tGfxPalette \"c1_indian_2\""
+@ 21623  copy 2781
+@ 21623  copy 11
+@ 21623  copy 12
+@ 21623  copy 13
+@ 21623  copy 14
+@ 21623  copy 15
+@ 21623  copy 16
+@ 21623  copy 1
+@ 21623  insert: "\t\tEditName \"c1 indian tower\""
+@ 21623  insert: "\t\tEditGroups \"c1 buildings indian\""
+@ 21623  copy 4
+@ 21623  copy 5
+@ 21623  copy 6
+@ 21623  copy 7
+@ 21623  copy 15783
+@ 21623  copy 12107
+@ 21623  copy 7203
+@ 21623  copy 7204
+@ 21623  copy 7233
+@ 21623  copy 15876
+@ 21623  copy 10057
+@ 21623  copy 6884
+@ 21623  copy 6763
+@ 21623  copy 4513
+@ 21623  copy 4514
+@ 21623  copy 7211
+@ 21623  copy 7240
+@ 21623  copy 10026
+@ 21623  copy 8
+    word 6: ls_c1_indian_2
+    word 12: ls_c1_indian_2_s
+@ 21623  insert: "\t\tGfxPalette \"c1_indian_2\""
+@ 21623  copy 6598
+@ 21623  copy 11
+@ 21623  copy 12
+@ 21623  copy 13
+@ 21623  copy 14
+@ 21623  copy 15
+@ 21623  copy 16
+@ 21623  copy 1
+@ 21623  insert: "\t\tEditName \"c1 indian war tent\""
+@ 21623  insert: "\t\tEditGroups \"c1 buildings indian\""
+@ 21623  copy 4
+@ 21623  copy 5
+@ 21623  copy 6
+@ 21623  copy 7
+@ 21623  copy 9817
+@ 21623  copy 15649
+@ 21623  copy 11261
+@ 21623  copy 12163
+@ 21623  copy 11505
+@ 21623  copy 16465
+@ 21623  copy 16466
+@ 21623  copy 16534
+@ 21623  copy 9827
+@ 21623  copy 12171
+@ 21623  copy 12172
+@ 21623  copy 12124
+@ 21623  copy 10020
+@ 21623  copy 12175
+@ 21623  copy 9794
+@ 21623  copy 9947
+@ 21623  copy 9948
+@ 21623  copy 16441
+@ 21623  copy 6760
+    char 28 delete
+    word 5: 7
+@ 21623  copy 10547
+    char 25 insert: -
+@ 21623  copy 8
+    word 6: ls_c1_indian_2
+    word 12: ls_c1_indian_2_s
+@ 21623  insert: "\t\tGfxPalette \"c1_indian_2\""
+@ 21623  copy 506
+@ 21623  copy 11
+@ 21623  copy 12
+@ 21623  copy 13
+@ 21623  copy 14
+@ 21623  copy 15
+@ 21623  copy 16
+@ 21623  copy 1
+@ 21623  insert: "\t\tEditName \"c1 indian woodcutter tent\""
+@ 21623  insert: "\t\tEditGroups \"c1 buildings indian\""
+@ 21623  copy 4
+@ 21623  copy 5
+@ 21623  copy 6
+@ 21623  copy 7
+@ 21623  copy 6755
+@ 21623  copy 6756
+@ 21623  copy 7203
+@ 21623  copy 9784
+@ 21623  copy 10569
+@ 21623  copy 6972
+@ 21623  copy 7001
+@ 21623  copy 7002
+@ 21623  copy 6763
+    word 5: 7
+@ 21623  copy 4513
+@ 21623  copy 9795
+@ 21623  copy 9796
+@ 21623  copy 9797
+@ 21623  copy 9837
+@ 21623  copy 8
+    word 6: ls_c1_indian_2
+    word 12: ls_c1_indian_2_s
+@ 21623  insert: "\t\tGfxPalette \"c1_indian_2\""
+@ 21623  copy 6662
+@ 21623  copy 11
+@ 21623  copy 12
+@ 21623  copy 13
+@ 21623  copy 14
+@ 21623  copy 15
+@ 21623  copy 16
+@ 21623  copy 1
+@ 21623  insert: "\t\tEditName \"c1 indian workshop\""
+@ 21623  insert: "\t\tEditGroups \"c1 buildings indian\""
+@ 21623  copy 4
+@ 21623  copy 5
+@ 21623  copy 6
+@ 21623  copy 7
+@ 21623  copy 4506
+@ 21623  copy 4483
+@ 21623  copy 7203
+@ 21623  copy 11611
+@ 21623  copy 6970
+@ 21623  copy 7147
+@ 21623  copy 4510
+@ 21623  copy 4486
+@ 21623  copy 4487
+@ 21623  copy 4513
+@ 21623  copy 4514
+@ 21623  copy 7211
+@ 21623  copy 6979
+@ 21623  copy 7300
+    word 5: 1
+@ 21623  copy 8
+    word 6: ls_c1_indian_2
+    word 12: ls_c1_indian_2_s
+@ 21623  insert: "\t\tGfxPalette \"c1_indian_2\""
+@ 21623  copy 6678
+@ 21623  copy 11
+@ 21623  copy 12
+@ 21623  copy 13
+@ 21623  copy 14
+@ 21623  copy 15
+@ 21623  copy 16
+@ 21623  copy 1
+@ 21623  insert: "\t\tEditName \"c1 viking iron smelter\""
+@ 21623  insert: "\t\tEditGroups \"c1 buildings viking\""
+@ 21623  copy 4
+@ 21623  copy 5
+@ 21623  copy 6
+@ 21623  copy 7
+@ 21623  copy 19267
+@ 21623  copy 15783
+@ 21623  copy 12107
+@ 21623  copy 9859
+@ 21623  copy 9784
+@ 21623  copy 10569
+@ 21623  copy 9828
+@ 21623  copy 15876
+@ 21623  copy 10057
+@ 21623  copy 6884
+@ 21623  copy 6763
+@ 21623  copy 6764
+@ 21623  copy 9795
+@ 21623  copy 9796
+@ 21623  copy 9797
+@ 21623  copy 9837
+@ 21623  copy 8
+    word 6: ls_c1_viking_3
+    word 12: ls_c1_viking_3_s
+@ 21623  insert: "\t\tGfxPalette \"c1_viking_3\""
+@ 21623  copy 506
+@ 21623  copy 11
+@ 21623  copy 12
+@ 21623  copy 13
+@ 21623  copy 14
+@ 21623  copy 15
+@ 21623  copy 16
+@ 21623  copy 1
+@ 21623  insert: "\t\tEditName \"c1 viking joiner tent\""
+@ 21623  insert: "\t\tEditGroups \"c1 buildings viking\""
+@ 21623  copy 4
+@ 21623  copy 5
+@ 21623  copy 6
+@ 21623  copy 7
+@ 21623  copy 7141
+@ 21623  copy 7142
+@ 21623  copy 12107
+@ 21623  copy 6881
+@ 21623  copy 6908
+@ 21623  copy 6909
+@ 21623  copy 16669
+@ 21623  copy 15728
+@ 21623  copy 10057
+@ 21623  copy 6884
+@ 21623  copy 6763
+@ 21623  copy 4513
+@ 21623  copy 4514
+@ 21623  copy 10579
+@ 21623  copy 10650
+@ 21623  copy 10255
+@ 21623  copy 8
+    word 6: ls_c1_viking_3
+    word 12: ls_c1_viking_3_s
+@ 21623  insert: "\t\tGfxPalette \"c1_viking_3\""
+@ 21623  copy 6662
+@ 21623  copy 11
+@ 21623  copy 12
+@ 21623  copy 13
+@ 21623  copy 14
+@ 21623  copy 15
+@ 21623  copy 16
+@ 21623  copy 1
+@ 21623  insert: "\t\tEditName \"c1 statue maya chacmool front\""
+@ 21623  insert: "\t\tEditGroups \"c1 statues\""
+@ 21623  copy 4
+@ 21623  copy 5
+@ 21623  copy 6
+@ 21623  copy 7
+@ 21623  copy 4591
+@ 21623  copy 4484
+@ 21623  copy 6882
+@ 21623  copy 4485
+@ 21623  copy 4593
+@ 21623  copy 4594
+@ 21623  copy 4488
+@ 21623  copy 4489
+@ 21623  copy 6888
+@ 21623  copy 12034
+@ 21623  copy 8
+    word 6: ls_c1_statues_1
+    word 12: ls_c1_statues_1_s
+@ 21623  insert: "\t\tGfxPalette \"c1_statues_1\""
+@ 21623  copy 6678
+@ 21623  copy 11
+@ 21623  copy 12
+@ 21623  copy 13
+@ 21623  copy 14
+@ 21623  copy 15
+@ 21623  copy 16
+@ 21623  copy 1
+@ 21623  insert: "\t\tEditName \"c1 statue maya chacmool left\""
+@ 21623  insert: "\t\tEditGroups \"c1 statues\""
+@ 21623  copy 4
+@ 21623  copy 5
+@ 21623  copy 6
+@ 21623  copy 7
+@ 21623  copy 4591
+@ 21623  copy 4484
+@ 21623  copy 2831
+@ 21623  copy 4485
+@ 21623  copy 4593
+@ 21623  copy 4594
+@ 21623  copy 4488
+@ 21623  copy 4489
+@ 21623  copy 6888
+@ 21623  copy 4324
+    chars 25-27 delete
+    char 31 insert: " 1"
+@ 21623  copy 8
+    word 6: ls_c1_statues_1
+    word 12: ls_c1_statues_1_s
+@ 21623  insert: "\t\tGfxPalette \"c1_statues_1\""
+@ 21623  copy 3025
+@ 21623  copy 11
+@ 21623  copy 12
+@ 21623  copy 13
+@ 21623  copy 14
+@ 21623  copy 15
+@ 21623  copy 16
+@ 21623  copy 1
+@ 21623  insert: "\t\tEditName \"c1 statue maya chacmool right\""
+@ 21623  insert: "\t\tEditGroups \"c1 statues\""
+@ 21623  copy 4
+@ 21623  copy 5
+@ 21623  copy 6
+@ 21623  copy 7
+@ 21623  copy 4591
+@ 21623  copy 4484
+@ 21623  copy 11635
+@ 21623  copy 4485
+@ 21623  copy 4593
+@ 21623  copy 4594
+@ 21623  copy 4488
+@ 21623  copy 4489
+@ 21623  copy 6888
+@ 21623  copy 4485
+    char 28 delete
+    word 5: 1
+@ 21623  copy 8
+    word 6: ls_c1_statues_2
+    word 12: ls_c1_statues_2_s
+@ 21623  insert: "\t\tGfxPalette \"c1_statues_2\""
+@ 21623  copy 2781
+@ 21623  copy 11
+@ 21623  copy 12
+@ 21623  copy 13
+@ 21623  copy 14
+@ 21623  copy 15
+@ 21623  copy 16
+@ 21623  copy 1
+@ 21623  insert: "\t\tEditName \"c1 maya chacmool temple\""
+@ 21623  insert: "\t\tEditGroups \"c1 buildings maya\""
+@ 21623  copy 4
+@ 21623  copy 5
+@ 21623  copy 6
+@ 21623  copy 7
+@ 21623  copy 15783
+@ 21623  copy 12107
+@ 21623  copy 7203
+@ 21623  copy 7204
+@ 21623  copy 7233
+@ 21623  copy 15876
+@ 21623  copy 10057
+@ 21623  copy 6884
+@ 21623  copy 6763
+@ 21623  copy 4513
+@ 21623  copy 4514
+@ 21623  copy 7211
+@ 21623  copy 7240
+@ 21623  copy 10026
+@ 21623  copy 8
+    word 6: ls_c1_maya_1
+    word 12: ls_c1_maya_1_s
+@ 21623  insert: "\t\tGfxPalette \"c1_maya_1\""
+@ 21623  copy 2781
+@ 21623  copy 11
+@ 21623  copy 12
+@ 21623  copy 13
+@ 21623  copy 14
+@ 21623  copy 15
+@ 21623  copy 16
+@ 21623  copy 1
+@ 21623  insert: "\t\tEditName \"c1 maya temple\""
+@ 21623  insert: "\t\tEditGroups \"c1 buildings maya\""
+@ 21623  copy 4
+@ 21623  copy 5
+@ 21623  copy 6
+@ 21623  copy 7
+@ 21623  copy 19267
+@ 21623  copy 16423
+@ 21623  copy 12107
+@ 21623  copy 11505
+@ 21623  copy 9784
+@ 21623  copy 7667
+@ 21623  copy 9828
+@ 21623  copy 9829
+@ 21623  copy 6761
+    word 5: 7
+@ 21623  copy 16436
+@ 21623  copy 6763
+@ 21623  copy 9794
+@ 21623  copy 9795
+@ 21623  copy 9796
+@ 21623  copy 9797
+@ 21623  copy 9915
+@ 21623  copy 8
+    word 6: ls_c1_maya_3
+    word 12: ls_c1_maya_3_s
+@ 21623  insert: "\t\tGfxPalette \"c1_maya_3\""
+@ 21623  copy 2781
+@ 21623  copy 11
+@ 21623  copy 12
+@ 21623  copy 13
+@ 21623  copy 14
+@ 21623  copy 15
+@ 21623  copy 16
+@ 21623  copy 1
+@ 21623  insert: "\t\tEditName \"c1 maya farmer house\""
+@ 21623  insert: "\t\tEditGroups \"c1 buildings maya\""
+@ 21623  copy 4
+@ 21623  copy 5
+@ 21623  copy 6
+@ 21623  copy 7
+@ 21623  copy 4506
+@ 21623  copy 9858
+@ 21623  copy 7203
+@ 21623  copy 7204
+@ 21623  copy 6819
+@ 21623  copy 7147
+@ 21623  copy 6973
+@ 21623  copy 7002
+@ 21623  copy 6763
+    word 5: 7
+@ 21623  copy 4513
+@ 21623  copy 4514
+@ 21623  copy 7211
+@ 21623  copy 7240
+@ 21623  copy 2852
+    char 28 insert: "4 "
+    chars 29-30 delete
+@ 21623  copy 8
+    word 6: ls_c1_maya_1
+    word 12: ls_c1_maya_1_s
+@ 21623  insert: "\t\tGfxPalette \"c1_maya_1\""
+@ 21623  copy 6598
+@ 21623  copy 11
+@ 21623  copy 12
+@ 21623  copy 13
+@ 21623  copy 14
+@ 21623  copy 15
+@ 21623  copy 16
+@ 21623  copy 1
+@ 21623  insert: "\t\tEditName \"c1 maya fisher house\""
+@ 21623  insert: "\t\tEditGroups \"c1 buildings maya\""
+@ 21623  copy 4
+@ 21623  copy 5
+@ 21623  copy 6
+@ 21623  copy 7
+@ 21623  copy 7141
+@ 21623  copy 15783
+@ 21623  copy 12107
+@ 21623  copy 7203
+@ 21623  copy 11315
+@ 21623  copy 11223
+@ 21623  copy 16669
+@ 21623  copy 15876
+@ 21623  copy 10057
+@ 21623  copy 6884
+@ 21623  copy 6763
+@ 21623  copy 4513
+@ 21623  copy 11331
+@ 21623  copy 10579
+@ 21623  copy 10063
+@ 21623  copy 12180
+@ 21623  copy 8
+    word 6: ls_c1_maya_1
+    word 12: ls_c1_maya_1_s
+@ 21623  insert: "\t\tGfxPalette \"c1_maya_1\""
+@ 21623  copy 506
+@ 21623  copy 11
+@ 21623  copy 12
+@ 21623  copy 13
+@ 21623  copy 14
+@ 21623  copy 15
+@ 21623  copy 16
+@ 21623  copy 1
+@ 21623  insert: "\t\tEditName \"c1 maya gold mine\""
+@ 21623  insert: "\t\tEditGroups \"c1 buildings maya\""
+@ 21623  copy 4
+@ 21623  copy 5
+@ 21623  copy 6
+@ 21623  copy 7
+@ 21623  copy 19267
+@ 21623  copy 11261
+@ 21623  copy 12107
+@ 21623  copy 11505
+@ 21623  copy 11506
+@ 21623  copy 18211
+@ 21623  copy 6820
+@ 21623  copy 9828
+@ 21623  copy 12172
+@ 21623  copy 12124
+@ 21623  copy 10020
+@ 21623  copy 6763
+@ 21623  copy 9794
+@ 21623  copy 9795
+@ 21623  copy 9796
+@ 21623  copy 9914
+@ 21623  copy 6829
+    word 5: 3
+@ 21623  copy 9894
+    word 1: LogicBuildBlockArea
+    char 27 delete
+@ 21623  copy 8
+    word 6: ls_c1_maya_1
+    word 12: ls_c1_maya_1_s
+@ 21623  insert: "\t\tGfxPalette \"c1_maya_1\""
+@ 21623  copy 6662
+@ 21623  copy 11
+@ 21623  copy 12
+@ 21623  copy 13
+@ 21623  copy 14
+@ 21623  copy 15
+@ 21623  copy 16
+@ 21623  copy 1
+@ 21623  insert: "\t\tEditName \"c1 maya goldsmith house\""
+@ 21623  insert: "\t\tEditGroups \"c1 buildings maya\""
+@ 21623  copy 4
+@ 21623  copy 5
+@ 21623  copy 6
+@ 21623  copy 7
+@ 21623  copy 7141
+@ 21623  copy 15783
+@ 21623  copy 12107
+@ 21623  copy 11505
+@ 21623  copy 9784
+@ 21623  copy 7233
+@ 21623  copy 16669
+@ 21623  copy 15876
+@ 21623  copy 10057
+@ 21623  copy 6884
+@ 21623  copy 6763
+@ 21623  copy 9794
+@ 21623  copy 9795
+@ 21623  copy 9796
+@ 21623  copy 9797
+@ 21623  copy 10026
+@ 21623  copy 8
+    word 6: ls_c1_maya_1
+    word 12: ls_c1_maya_1_s
+@ 21623  insert: "\t\tGfxPalette \"c1_maya_1\""
+@ 21623  copy 6678
+@ 21623  copy 11
+@ 21623  copy 12
+@ 21623  copy 13
+@ 21623  copy 14
+@ 21623  copy 15
+@ 21623  copy 16
+@ 21623  copy 1
+@ 21623  insert: "\t\tEditName \"c1 maya home big\""
+@ 21623  insert: "\t\tEditGroups \"c1 buildings maya\""
+@ 21623  copy 4
+@ 21623  copy 5
+@ 21623  copy 6
+@ 21623  copy 7
+@ 21623  copy 19267
+@ 21623  copy 15783
+@ 21623  copy 12107
+@ 21623  copy 11505
+@ 21623  copy 11315
+@ 21623  copy 6909
+@ 21623  copy 9828
+@ 21623  copy 15876
+@ 21623  copy 10057
+@ 21623  copy 6884
+@ 21623  copy 6763
+@ 21623  copy 9794
+@ 21623  copy 9795
+@ 21623  copy 9796
+@ 21623  copy 10063
+@ 21623  copy 10255
+@ 21623  copy 8
+    word 6: ls_c1_maya_2
+    word 12: ls_c1_maya_2_s
+@ 21623  insert: "\t\tGfxPalette \"c1_maya_2\""
+@ 21623  copy 2781
+@ 21623  copy 11
+@ 21623  copy 12
+@ 21623  copy 13
+@ 21623  copy 14
+@ 21623  copy 15
+@ 21623  copy 16
+@ 21623  copy 1
+@ 21623  insert: "\t\tEditName \"c1 maya hunter house\""
+@ 21623  insert: "\t\tEditGroups \"c1 buildings maya\""
+@ 21623  copy 4
+@ 21623  copy 5
+@ 21623  copy 6
+@ 21623  copy 7
+@ 21623  copy 15783
+@ 21623  copy 12107
+@ 21623  copy 7203
+@ 21623  copy 7204
+@ 21623  copy 9785
+@ 21623  copy 15876
+@ 21623  copy 10057
+@ 21623  copy 6884
+@ 21623  copy 6763
+@ 21623  copy 4513
+@ 21623  copy 4514
+@ 21623  copy 9796
+@ 21623  copy 9797
+@ 21623  copy 9798
+@ 21623  copy 8
+    word 6: ls_c1_maya_2
+    word 12: ls_c1_maya_2_s
+@ 21623  insert: "\t\tGfxPalette \"c1_maya_2\""
+@ 21623  copy 6598
+@ 21623  copy 11
+@ 21623  copy 12
+@ 21623  copy 13
+@ 21623  copy 14
+@ 21623  copy 15
+@ 21623  copy 16
+@ 21623  copy 1
+@ 21623  insert: "\t\tEditName \"c1 maya home small 01\""
+@ 21623  insert: "\t\tEditGroups \"c1 buildings maya\""
+@ 21623  copy 4
+@ 21623  copy 5
+@ 21623  copy 6
+@ 21623  copy 7
+@ 21623  copy 4506
+@ 21623  copy 4483
+@ 21623  copy 7203
+@ 21623  copy 7204
+@ 21623  copy 16108
+@ 21623  copy 7147
+@ 21623  copy 4510
+@ 21623  copy 4486
+@ 21623  copy 4487
+@ 21623  copy 4513
+@ 21623  copy 4514
+@ 21623  copy 7211
+@ 21623  copy 7240
+@ 21623  copy 2852
+    char 25 delete
+    char 28 insert: "4 "
+    chars 29-30 delete
+@ 21623  copy 8
+    word 6: ls_c1_maya_2
+    word 12: ls_c1_maya_2_s
+@ 21623  insert: "\t\tGfxPalette \"c1_maya_2\""
+@ 21623  copy 506
+@ 21623  copy 11
+@ 21623  copy 12
+@ 21623  copy 13
+@ 21623  copy 14
+@ 21623  copy 15
+@ 21623  copy 16
+@ 21623  copy 1
+@ 21623  insert: "\t\tEditName \"c1 maya home small 02\""
+@ 21623  insert: "\t\tEditGroups \"c1 buildings maya\""
+@ 21623  copy 4
+@ 21623  copy 5
+@ 21623  copy 6
+@ 21623  copy 7
+@ 21623  copy 4482
+@ 21623  copy 4483
+@ 21623  copy 7203
+@ 21623  copy 7204
+@ 21623  copy 7671
+    word 5: 1
+@ 21623  copy 4510
+@ 21623  copy 4486
+@ 21623  copy 4487
+@ 21623  copy 4513
+@ 21623  copy 4514
+@ 21623  copy 7211
+@ 21623  copy 7240
+@ 21623  copy 8
+    word 6: ls_c1_maya_2
+    word 12: ls_c1_maya_2_s
+@ 21623  insert: "\t\tGfxPalette \"c1_maya_2\""
+@ 21623  copy 6662
+@ 21623  copy 11
+@ 21623  copy 12
+@ 21623  copy 13
+@ 21623  copy 14
+@ 21623  copy 15
+@ 21623  copy 16
+@ 21623  copy 1
+@ 21623  insert: "\t\tEditName \"c1 maya home small 03\""
+@ 21623  insert: "\t\tEditGroups \"c1 buildings maya\""
+@ 21623  copy 4
+@ 21623  copy 5
+@ 21623  copy 6
+@ 21623  copy 7
+@ 21623  copy 4506
+@ 21623  copy 4483
+@ 21623  copy 7203
+@ 21623  copy 7204
+@ 21623  copy 9823
+@ 21623  copy 7147
+@ 21623  copy 4510
+@ 21623  copy 4486
+@ 21623  copy 4487
+@ 21623  copy 4513
+@ 21623  copy 4514
+@ 21623  copy 7211
+@ 21623  copy 7240
+@ 21623  copy 6980
+@ 21623  copy 8
+    word 6: ls_c1_maya_2
+    word 12: ls_c1_maya_2_s
+@ 21623  insert: "\t\tGfxPalette \"c1_maya_2\""
+@ 21623  copy 6678
+@ 21623  copy 11
+@ 21623  copy 12
+@ 21623  copy 13
+@ 21623  copy 14
+@ 21623  copy 15
+@ 21623  copy 16
+@ 21623  copy 1
+@ 21623  insert: "\t\tEditName \"c1 maya barracks\""
+@ 21623  insert: "\t\tEditGroups \"c1 buildings maya\""
+@ 21623  copy 4
+@ 21623  copy 5
+@ 21623  copy 6
+@ 21623  copy 7
+@ 21623  copy 19267
+@ 21623  copy 11261
+@ 21623  copy 12107
+@ 21623  copy 11505
+@ 21623  copy 9784
+@ 21623  copy 7233
+@ 21623  copy 9828
+@ 21623  copy 12172
+@ 21623  copy 12124
+@ 21623  copy 10020
+@ 21623  copy 6763
+@ 21623  copy 9794
+@ 21623  copy 9795
+@ 21623  copy 9796
+@ 21623  copy 9797
+@ 21623  copy 10026
+@ 21623  copy 8
+    word 6: ls_c1_maya_1
+    word 12: ls_c1_maya_1_s
+@ 21623  insert: "\t\tGfxPalette \"c1_maya_1\""
+@ 21623  copy 3025
+@ 21623  copy 11
+@ 21623  copy 12
+@ 21623  copy 13
+@ 21623  copy 14
+@ 21623  copy 15
+@ 21623  copy 16
+@ 21623  copy 1
+@ 21623  insert: "\t\tEditName \"c1 statue maya olmec head front\""
+@ 21623  insert: "\t\tEditGroups \"c1 statues\""
+@ 21623  copy 4
+@ 21623  copy 5
+@ 21623  copy 6
+@ 21623  copy 7
+@ 21623  copy 4591
+@ 21623  copy 4484
+@ 21623  copy 6882
+@ 21623  copy 4485
+@ 21623  copy 4593
+@ 21623  copy 4594
+@ 21623  copy 4488
+@ 21623  copy 4489
+@ 21623  copy 6888
+@ 21623  copy 12034
+@ 21623  copy 8
+    word 6: ls_c1_statues_2
+    word 12: ls_c1_statues_2_s
+@ 21623  insert: "\t\tGfxPalette \"c1_statues_2\""
+@ 21623  copy 6598
+@ 21623  copy 11
+@ 21623  copy 12
+@ 21623  copy 13
+@ 21623  copy 14
+@ 21623  copy 15
+@ 21623  copy 16
+@ 21623  copy 1
+@ 21623  insert: "\t\tEditName \"c1 statue maya olmec head left\""
+@ 21623  insert: "\t\tEditGroups \"c1 statues\""
+@ 21623  copy 4
+@ 21623  copy 5
+@ 21623  copy 6
+@ 21623  copy 7
+@ 21623  copy 4591
+@ 21623  copy 4484
+@ 21623  copy 6882
+@ 21623  copy 4485
+@ 21623  copy 4593
+@ 21623  copy 4594
+@ 21623  copy 4488
+@ 21623  copy 4489
+@ 21623  copy 6888
+@ 21623  copy 12034
+@ 21623  copy 8
+    word 6: ls_c1_statues_2
+    word 12: ls_c1_statues_2_s
+@ 21623  insert: "\t\tGfxPalette \"c1_statues_2\""
+@ 21623  copy 506
+@ 21623  copy 11
+@ 21623  copy 12
+@ 21623  copy 13
+@ 21623  copy 14
+@ 21623  copy 15
+@ 21623  copy 16
+@ 21623  copy 1
+@ 21623  insert: "\t\tEditName \"c1 statue maya olmec head right\""
+@ 21623  insert: "\t\tEditGroups \"c1 statues\""
+@ 21623  copy 4
+@ 21623  copy 5
+@ 21623  copy 6
+@ 21623  copy 7
+@ 21623  copy 4591
+@ 21623  copy 4484
+@ 21623  copy 6882
+@ 21623  copy 4485
+@ 21623  copy 4593
+@ 21623  copy 4594
+@ 21623  copy 4488
+@ 21623  copy 4489
+@ 21623  copy 6888
+@ 21623  copy 12034
+@ 21623  copy 8
+    word 6: ls_c1_statues_2
+    word 12: ls_c1_statues_2_s
+@ 21623  insert: "\t\tGfxPalette \"c1_statues_2\""
+@ 21623  copy 6662
+@ 21623  copy 11
+@ 21623  copy 12
+@ 21623  copy 13
+@ 21623  copy 14
+@ 21623  copy 15
+@ 21623  copy 16
+@ 21623  copy 1
+@ 21623  insert: "\t\tEditName \"c1 ruin maya 01\""
+@ 21623  insert: "\t\tEditGroups \"c1 ruins\""
+@ 21623  copy 4
+@ 21623  copy 5
+@ 21623  copy 6
+@ 21623  copy 7
+@ 21623  copy 6934
+@ 21623  copy 4484
+@ 21623  copy 6908
+@ 21623  copy 6910
+@ 21623  copy 6911
+@ 21623  copy 7347
+@ 21623  copy 4488
+@ 21623  copy 6914
+@ 21623  copy 7183
+@ 21623  copy 7184
+@ 21623  copy 8
+    word 6: ls_c1_ruins_1
+    word 12: ls_c1_ruins_1_s
+@ 21623  insert: "\t\tGfxPalette \"c1_ruins_1\""
+@ 21623  copy 2781
+@ 21623  copy 11
+@ 21623  copy 12
+@ 21623  copy 13
+@ 21623  copy 14
+@ 21623  copy 15
+@ 21623  copy 16
+@ 21623  copy 1
+@ 21623  insert: "\t\tEditName \"c1 ruin maya 02\""
+@ 21623  insert: "\t\tEditGroups \"c1 ruins\""
+@ 21623  copy 4
+@ 21623  copy 5
+@ 21623  copy 6
+@ 21623  copy 7
+@ 21623  copy 10046
+@ 21623  copy 9858
+@ 21623  copy 7203
+@ 21623  copy 7204
+@ 21623  copy 6909
+@ 21623  copy 10573
+@ 21623  copy 6973
+@ 21623  copy 7002
+@ 21623  copy 6763
+    word 5: 7
+@ 21623  copy 4513
+@ 21623  copy 4514
+@ 21623  copy 10579
+@ 21623  copy 10063
+@ 21623  copy 10255
+@ 21623  copy 8
+    word 6: ls_c1_ruins_1
+    word 12: ls_c1_ruins_1_s
+@ 21623  insert: "\t\tGfxPalette \"c1_ruins_1\""
+@ 21623  copy 6598
+@ 21623  copy 11
+@ 21623  copy 12
+@ 21623  copy 13
+@ 21623  copy 14
+@ 21623  copy 15
+@ 21623  copy 16
+@ 21623  copy 1
+@ 21623  insert: "\t\tEditName \"c1 ruin maya 03\""
+@ 21623  insert: "\t\tEditGroups \"c1 ruins\""
+@ 21623  copy 4
+@ 21623  copy 5
+@ 21623  copy 6
+@ 21623  copy 7
+@ 21623  copy 4482
+@ 21623  copy 4483
+@ 21623  copy 15692
+@ 21623  copy 6818
+@ 21623  copy 7671
+    word 5: 1
+@ 21623  copy 4510
+@ 21623  copy 4486
+@ 21623  copy 4487
+@ 21623  copy 7004
+@ 21623  copy 4514
+@ 21623  copy 7211
+@ 21623  copy 16185
+@ 21623  copy 8
+    word 6: ls_c1_ruins_1
+    word 12: ls_c1_ruins_1_s
+@ 21623  insert: "\t\tGfxPalette \"c1_ruins_1\""
+@ 21623  copy 506
+@ 21623  copy 11
+@ 21623  copy 12
+@ 21623  copy 13
+@ 21623  copy 14
+@ 21623  copy 15
+@ 21623  copy 16
+@ 21623  copy 1
+@ 21623  insert: "\t\tEditName \"c1 ruin maya 04\""
+@ 21623  insert: "\t\tEditGroups \"c1 ruins\""
+@ 21623  copy 4
+@ 21623  copy 5
+@ 21623  copy 6
+@ 21623  copy 7
+@ 21623  copy 6905
+@ 21623  copy 4483
+@ 21623  copy 7203
+@ 21623  copy 6908
+@ 21623  copy 6970
+@ 21623  copy 11509
+@ 21623  copy 4510
+@ 21623  copy 4486
+@ 21623  copy 4487
+@ 21623  copy 4513
+@ 21623  copy 4514
+@ 21623  copy 7211
+@ 21623  copy 7184
+@ 21623  copy 7300
+    word 5: 1
+@ 21623  copy 8
+    word 6: ls_c1_ruins_1
+    word 12: ls_c1_ruins_1_s
+@ 21623  insert: "\t\tGfxPalette \"c1_ruins_1\""
+@ 21623  copy 6662
+@ 21623  copy 11
+@ 21623  copy 12
+@ 21623  copy 13
+@ 21623  copy 14
+@ 21623  copy 15
+@ 21623  copy 16
+@ 21623  copy 1
+@ 21623  insert: "\t\tEditName \"c1 maya storehouse\""
+@ 21623  insert: "\t\tEditGroups \"c1 buildings maya\""
+@ 21623  copy 4
+@ 21623  copy 5
+@ 21623  copy 6
+@ 21623  copy 7
+@ 21623  copy 19267
+@ 21623  copy 11261
+@ 21623  copy 12107
+@ 21623  copy 11505
+@ 21623  copy 9784
+@ 21623  copy 16466
+@ 21623  copy 16429
+@ 21623  copy 9828
+@ 21623  copy 12172
+@ 21623  copy 12124
+@ 21623  copy 10020
+@ 21623  copy 6763
+@ 21623  copy 9794
+@ 21623  copy 9795
+@ 21623  copy 9948
+@ 21623  copy 16441
+@ 21623  copy 6760
+    char 28 delete
+    word 5: 7
+@ 21623  copy 9799
+@ 21623  copy 8
+    word 6: ls_c1_maya_3
+    word 12: ls_c1_maya_3_s
+@ 21623  insert: "\t\tGfxPalette \"c1_maya_3\""
+@ 21623  copy 6598
+@ 21623  copy 11
+@ 21623  copy 12
+@ 21623  copy 13
+@ 21623  copy 14
+@ 21623  copy 15
+@ 21623  copy 16
+@ 21623  copy 1
+@ 21623  insert: "\t\tEditName \"c1 statue maya idol\""
+@ 21623  insert: "\t\tEditGroups \"c1 statues\""
+@ 21623  copy 4
+@ 21623  copy 5
+@ 21623  copy 6
+@ 21623  copy 7
+@ 21623  copy 19267
+@ 21623  copy 12106
+@ 21623  copy 12107
+@ 21623  copy 6881
+@ 21623  copy 12165
+@ 21623  copy 9785
+@ 21623  copy 9902
+@ 21623  copy 9828
+@ 21623  copy 10056
+@ 21623  copy 12173
+@ 21623  copy 12125
+@ 21623  copy 6763
+@ 21623  copy 11276
+@ 21623  copy 9793
+    char 28 delete
+    word 5: 8
+@ 21623  copy 10828
+@ 21623  copy 11279
+@ 21623  copy 9798
+@ 21623  copy 11913
+    char 28 delete
+@ 21623  copy 8
+    word 6: ls_c1_statues_2
+    word 12: ls_c1_statues_2_s
+@ 21623  insert: "\t\tGfxPalette \"c1_statues_2\""
+@ 21623  copy 6678
+@ 21623  copy 11
+@ 21623  copy 12
+@ 21623  copy 13
+@ 21623  copy 14
+@ 21623  copy 15
+@ 21623  copy 16
+@ 21623  copy 1
+@ 21623  insert: "\t\tEditName \"c1 maya tower\""
+@ 21623  insert: "\t\tEditGroups \"c1 buildings maya\""
+@ 21623  copy 4
+@ 21623  copy 5
+@ 21623  copy 6
+@ 21623  copy 7
+@ 21623  copy 7141
+@ 21623  copy 15783
+@ 21623  copy 12107
+@ 21623  copy 7203
+@ 21623  copy 9784
+@ 21623  copy 7233
+@ 21623  copy 16669
+@ 21623  copy 15876
+@ 21623  copy 10057
+@ 21623  copy 6884
+@ 21623  copy 6763
+@ 21623  copy 4513
+@ 21623  copy 9795
+@ 21623  copy 9796
+@ 21623  copy 9797
+@ 21623  copy 10026
+@ 21623  copy 8
+    word 6: ls_c1_maya_3
+    word 12: ls_c1_maya_3_s
+@ 21623  insert: "\t\tGfxPalette \"c1_maya_3\""
+@ 21623  copy 506
+@ 21623  copy 11
+@ 21623  copy 12
+@ 21623  copy 13
+@ 21623  copy 14
+@ 21623  copy 15
+@ 21623  copy 16
+@ 21623  copy 1
+@ 21623  insert: "\t\tEditName \"c1 maya woodcutter house\""
+@ 21623  insert: "\t\tEditGroups \"c1 buildings maya\""
+@ 21623  copy 4
+@ 21623  copy 5
+@ 21623  copy 6
+@ 21623  copy 7
+@ 21623  copy 4483
+@ 21623  copy 4484
+@ 21623  copy 6882
+@ 21623  copy 4510
+@ 21623  copy 4486
+@ 21623  copy 4487
+@ 21623  copy 4488
+@ 21623  copy 4489
+@ 21623  copy 6888
+@ 21623  copy 12034
+@ 21623  copy 8
+    word 6: ls_c1_maya_3
+    word 12: ls_c1_maya_3_s
+@ 21623  insert: "\t\tGfxPalette \"c1_maya_3\""
+@ 21623  copy 6662
+@ 21623  copy 11
+@ 21623  copy 12
+@ 21623  copy 13
+@ 21623  copy 14
+@ 21623  copy 15
+@ 21623  copy 16
+@ 21623  copy 1
+@ 21623  insert: "\t\tEditName \"c1 maya great temple\""
+@ 21623  insert: "\t\tEditGroups \"c1 buildings maya\""
+@ 21623  copy 4
+@ 21623  copy 5
+@ 21623  copy 6
+@ 21623  copy 7
+@ 21623  copy 19267
+@ 21623  copy 11261
+@ 21623  copy 12107
+@ 21623  copy 11505
+@ 21623  copy 9784
+@ 21623  copy 7667
+@ 21623  copy 9786
+@ 21623  copy 9828
+@ 21623  copy 12172
+@ 21623  copy 12124
+@ 21623  copy 10020
+@ 21623  copy 6763
+@ 21623  copy 9794
+@ 21623  copy 9795
+@ 21623  copy 9796
+@ 21623  copy 9797
+@ 21623  copy 9915
+@ 21623  copy 16575
+@ 21623  copy 8
+    word 6: ls_c1_maya_2
+    word 12: ls_c1_maya_2_s
+@ 21623  insert: "\t\tGfxPalette \"c1_maya_2\""
+@ 21623  copy 3025
+@ 21623  copy 11
+@ 21623  copy 12
+@ 21623  copy 13
+@ 21623  copy 14
+@ 21623  copy 15
+@ 21623  copy 16
+@ 21623  copy 1
+@ 21623  insert: "\t\tEditName \"c1 viking merchant house\""
+@ 21623  insert: "\t\tEditGroups \"c1 buildings viking\""
+@ 21623  copy 4
+@ 21623  copy 5
+@ 21623  copy 6
+@ 21623  copy 7
+@ 21623  copy 19267
+@ 21623  copy 11261
+@ 21623  copy 12107
+@ 21623  copy 11505
+@ 21623  copy 11315
+@ 21623  copy 11223
+@ 21623  copy 10245
+@ 21623  copy 9828
+@ 21623  copy 12172
+@ 21623  copy 12124
+@ 21623  copy 10020
+@ 21623  copy 6763
+@ 21623  copy 9794
+@ 21623  copy 9795
+@ 21623  copy 9796
+@ 21623  copy 10063
+@ 21623  copy 12180
+@ 21623  copy 10043
+    word 1: LogicBuildBlockArea
+    char 26 delete
+@ 21623  copy 8
+    word 6: ls_c1_viking_4
+    word 12: ls_c1_viking_4_s
+@ 21623  insert: "\t\tGfxPalette \"c1_viking_4\""
+@ 21623  copy 6598
+@ 21623  copy 11
+@ 21623  copy 12
+@ 21623  copy 13
+@ 21623  copy 14
+@ 21623  copy 15
+@ 21623  copy 16
+@ 21623  copy 1
+@ 21623  insert: "\t\tEditName \"c1 viking mill\""
+@ 21623  insert: "\t\tEditGroups \"c1 buildings viking\""
+@ 21623  copy 4
+@ 21623  copy 5
+@ 21623  copy 6
+@ 21623  copy 7
+@ 21623  copy 4506
+@ 21623  copy 9858
+@ 21623  copy 7203
+@ 21623  copy 7204
+@ 21623  copy 7176
+@ 21623  copy 7147
+@ 21623  copy 6973
+@ 21623  copy 7002
+@ 21623  copy 6763
+    word 5: 7
+@ 21623  copy 4513
+@ 21623  copy 4514
+@ 21623  copy 7211
+@ 21623  copy 7240
+@ 21623  copy 7300
+@ 21623  copy 8
+    word 6: ls_c1_viking_4
+    word 12: ls_c1_viking_4_s
+@ 21623  insert: "\t\tGfxPalette \"c1_viking_4\""
+@ 21623  copy 506
+@ 21623  copy 11
+@ 21623  copy 12
+@ 21623  copy 13
+@ 21623  copy 14
+@ 21623  copy 15
+@ 21623  copy 16
+@ 21623  copy 1
+@ 21623  insert: "\t\tEditName \"c1 viking iron mine\""
+@ 21623  insert: "\t\tEditGroups \"c1 buildings viking\""
+@ 21623  copy 4
+@ 21623  copy 5
+@ 21623  copy 6
+@ 21623  copy 7
+@ 21623  copy 19267
+@ 21623  copy 15783
+@ 21623  copy 12107
+@ 21623  copy 9859
+@ 21623  copy 9784
+@ 21623  copy 9785
+@ 21623  copy 9828
+@ 21623  copy 15876
+@ 21623  copy 10057
+@ 21623  copy 6884
+@ 21623  copy 6763
+@ 21623  copy 6764
+@ 21623  copy 9795
+@ 21623  copy 9796
+@ 21623  copy 9797
+@ 21623  copy 9798
+@ 21623  copy 8
+    word 6: ls_c1_viking_3
+    word 12: ls_c1_viking_3_s
+@ 21623  insert: "\t\tGfxPalette \"c1_viking_3\""
+@ 21623  copy 6678
+@ 21623  copy 11
+@ 21623  copy 12
+@ 21623  copy 13
+@ 21623  copy 14
+@ 21623  copy 15
+@ 21623  copy 16
+@ 21623  copy 1
+@ 21623  insert: "\t\tEditName \"c1 figure obi-wan\""
+@ 21623  insert: "\t\tEditGroups \"c1 figures\""
+@ 21623  copy 4
+@ 21623  copy 5
+@ 21623  copy 6
+@ 21623  copy 7
+@ 21623  copy 4322
+@ 21623  copy 4323
+@ 21623  copy 4324
+@ 21623  copy 4325
+@ 21623  copy 8
+    word 6: ls_c1_props_1
+    word 12: ls_c1_props_1_s
+@ 21623  insert: "\t\tGfxPalette \"c1_props_1\""
+@ 21623  copy 19328
+    words 2-11: 1 65
+    char 60 insert: "70 "
+    char 71 insert: " 75"
+    char 90 insert: "80 "
+    char 105 insert: "85 "
+    char 116 insert: " 90 90 91 92 93 94 95 95 96 97 98 99 100 100 101 102 103 104"
+@ 21623  copy 11
+@ 21623  copy 812
+@ 21623  copy 13
+@ 21623  copy 14
+@ 21623  copy 15
+@ 21623  copy 16
+@ 21623  copy 1
+@ 21623  insert: "\t\tEditName \"c1 viking potter house\""
+@ 21623  insert: "\t\tEditGroups \"c1 buildings viking\""
+@ 21623  copy 4
+@ 21623  copy 5
+@ 21623  copy 6
+@ 21623  copy 7
+@ 21623  copy 10564
+@ 21623  copy 15783
+@ 21623  copy 12107
+@ 21623  copy 11505
+@ 21623  copy 9784
+@ 21623  copy 10569
+@ 21623  copy 11913
+@ 21623  copy 15876
+@ 21623  copy 10057
+@ 21623  copy 6884
+@ 21623  copy 6763
+@ 21623  copy 9794
+@ 21623  copy 9795
+@ 21623  copy 9796
+@ 21623  copy 9797
+@ 21623  copy 9837
+@ 21623  copy 8
+    word 6: ls_c1_viking_4
+    word 12: ls_c1_viking_4_s
+@ 21623  insert: "\t\tGfxPalette \"c1_viking_4\""
+@ 21623  copy 6662
+@ 21623  copy 11
+@ 21623  copy 12
+@ 21623  copy 13
+@ 21623  copy 14
+@ 21623  copy 15
+@ 21623  copy 16
+@ 21623  copy 1
+@ 21623  insert: "\t\tEditName \"c1 maya quetzalcoatl temple\""
+@ 21623  insert: "\t\tEditGroups \"c1 buildings maya\""
+@ 21623  copy 4
+@ 21623  copy 5
+@ 21623  copy 6
+@ 21623  copy 7
+@ 21623  copy 12102
+@ 21623  copy 18594
+@ 21623  copy 4640
+    word 5: 9
+@ 21623  copy 4641
+@ 21623  copy 10824
+    word 1: LogicWalkBlockArea
+@ 21623  copy 10816
+@ 21623  copy 21592
+@ 21623  copy 10816
+    char 27 delete
+@ 21623  copy 18671
+@ 21623  copy 6820
+    word 5: 7
+@ 21623  copy 9837
+    word 1: LogicWalkBlockArea
+    char 25 delete
+@ 21623  copy 10136
+@ 21623  copy 15616
+@ 21623  copy 18620
+@ 21623  copy 4663
+    word 5: 9
+@ 21623  copy 4674
+    char 28 insert: -
+@ 21623  copy 4673
+    char 28 insert: -
+@ 21623  copy 4666
+@ 21623  copy 10212
+    char 25 insert: -
+    word 5: 13
+@ 21623  copy 10825
+@ 21623  copy 18627
+@ 21623  copy 18865
+@ 21623  copy 10824
+    char 28 delete
+@ 21623  copy 19045
+@ 21623  copy 6760
+    char 28 delete
+    word 5: 9
+@ 21623  copy 4486
+    chars 28-31: 5 7
+@ 21623  copy 15756
+    char 25 delete
+    char 28 delete
+@ 21623  copy 10152
+@ 21623  copy 8
+    word 6: ls_c1_maya_3
+    word 12: ls_c1_maya_3_s
+@ 21623  insert: "\t\tGfxPalette \"c1_maya_3\""
+@ 21623  copy 6678
+@ 21623  copy 11
+@ 21623  copy 12
+@ 21623  copy 13
+@ 21623  copy 14
+@ 21623  copy 15
+@ 21623  copy 16
+@ 21623  copy 1
+@ 21623  insert: "\t\tEditName \"c1 viking home tent\""
+@ 21623  insert: "\t\tEditGroups \"c1 buildings viking\""
+@ 21623  copy 4
+@ 21623  copy 5
+@ 21623  copy 6
+@ 21623  copy 7
+@ 21623  copy 4482
+@ 21623  copy 4483
+@ 21623  copy 6881
+@ 21623  copy 6908
+@ 21623  copy 7671
+    word 5: 1
+@ 21623  copy 4510
+@ 21623  copy 4486
+@ 21623  copy 4487
+@ 21623  copy 7237
+@ 21623  copy 4514
+@ 21623  copy 7211
+@ 21623  copy 7184
+@ 21623  copy 8
+    word 6: ls_c1_viking_3
+    word 12: ls_c1_viking_3_s
+@ 21623  insert: "\t\tGfxPalette \"c1_viking_3\""
+@ 21623  copy 3025
+@ 21623  copy 11
+@ 21623  copy 12
+@ 21623  copy 13
+@ 21623  copy 14
+@ 21623  copy 15
+@ 21623  copy 16
+@ 21623  copy 1
+@ 21623  insert: "\t\tEditName \"c1 ruin viking smithy bows\""
+@ 21623  insert: "\t\tEditGroups \"c1 ruins\""
+@ 21623  copy 4
+@ 21623  copy 5
+@ 21623  copy 6
+@ 21623  copy 7
+@ 21623  copy 6755
+@ 21623  copy 12107
+@ 21623  copy 7203
+@ 21623  copy 11315
+@ 21623  copy 6909
+@ 21623  copy 6972
+@ 21623  copy 10057
+@ 21623  copy 6884
+@ 21623  copy 6763
+@ 21623  copy 4513
+@ 21623  copy 11331
+@ 21623  copy 10579
+@ 21623  copy 10063
+@ 21623  copy 10255
+@ 21623  copy 8
+    word 6: ls_c1_ruins_2
+    word 12: ls_c1_ruins_2_s
+@ 21623  insert: "\t\tGfxPalette \"c1_ruins_2\""
+@ 21623  copy 2781
+@ 21623  copy 11
+@ 21623  copy 12
+@ 21623  copy 13
+@ 21623  copy 14
+@ 21623  copy 15
+@ 21623  copy 16
+@ 21623  copy 1
+@ 21623  insert: "\t\tEditName \"c1 ruin viking brewery\""
+@ 21623  insert: "\t\tEditGroups \"c1 ruins\""
+@ 21623  copy 4
+@ 21623  copy 5
+@ 21623  copy 6
+@ 21623  copy 7
+@ 21623  copy 19267
+@ 21623  copy 11261
+@ 21623  copy 12163
+@ 21623  copy 11505
+@ 21623  copy 9784
+@ 21623  copy 11223
+@ 21623  copy 10640
+@ 21623  copy 9828
+@ 21623  copy 12172
+@ 21623  copy 12124
+@ 21623  copy 10020
+@ 21623  copy 12175
+@ 21623  copy 9794
+@ 21623  copy 9795
+@ 21623  copy 9796
+@ 21623  copy 9797
+@ 21623  copy 12180
+@ 21623  copy 7670
+    char 27 delete
+    word 5: 2
+@ 21623  copy 8
+    word 6: ls_c1_ruins_1
+    word 12: ls_c1_ruins_1_s
+@ 21623  insert: "\t\tGfxPalette \"c1_ruins_1\""
+@ 21623  copy 6678
+@ 21623  copy 11
+@ 21623  copy 12
+@ 21623  copy 13
+@ 21623  copy 14
+@ 21623  copy 15
+@ 21623  copy 16
+@ 21623  copy 1
+@ 21623  insert: "\t\tEditName \"c1 ruin viking mill\""
+@ 21623  insert: "\t\tEditGroups \"c1 ruins\""
+@ 21623  copy 4
+@ 21623  copy 5
+@ 21623  copy 6
+@ 21623  copy 7
+@ 21623  copy 7141
+@ 21623  copy 15783
+@ 21623  copy 12107
+@ 21623  copy 7203
+@ 21623  copy 7204
+@ 21623  copy 10569
+@ 21623  copy 16669
+@ 21623  copy 15876
+@ 21623  copy 10057
+@ 21623  copy 6884
+@ 21623  copy 6763
+@ 21623  copy 4513
+@ 21623  copy 4514
+@ 21623  copy 10579
+@ 21623  copy 10063
+@ 21623  copy 9837
+@ 21623  copy 8
+    word 6: ls_c1_ruins_2
+    word 12: ls_c1_ruins_2_s
+@ 21623  insert: "\t\tGfxPalette \"c1_ruins_2\""
+@ 21623  copy 6598
+@ 21623  copy 11
+@ 21623  copy 12
+@ 21623  copy 13
+@ 21623  copy 14
+@ 21623  copy 15
+@ 21623  copy 16
+@ 21623  copy 1
+@ 21623  insert: "\t\tEditName \"c1 ruin viking iron mine\""
+@ 21623  insert: "\t\tEditGroups \"c1 ruins\""
+@ 21623  copy 4
+@ 21623  copy 5
+@ 21623  copy 6
+@ 21623  copy 7
+@ 21623  copy 11502
+@ 21623  copy 10046
+@ 21623  copy 12107
+@ 21623  copy 11505
+@ 21623  copy 9784
+@ 21623  copy 10569
+@ 21623  copy 7670
+    word 5: 1
+@ 21623  copy 10573
+@ 21623  copy 10057
+@ 21623  copy 6884
+@ 21623  copy 6763
+@ 21623  copy 9794
+@ 21623  copy 9795
+@ 21623  copy 9796
+@ 21623  copy 9797
+@ 21623  copy 9837
+@ 21623  copy 8
+    word 6: ls_c1_ruins_1
+    word 12: ls_c1_ruins_1_s
+@ 21623  insert: "\t\tGfxPalette \"c1_ruins_1\""
+@ 21623  copy 3025
+@ 21623  copy 11
+@ 21623  copy 12
+@ 21623  copy 13
+@ 21623  copy 14
+@ 21623  copy 15
+@ 21623  copy 16
+@ 21623  copy 1
+@ 21623  insert: "\t\tEditName \"c1 ruin viking home tent\""
+@ 21623  insert: "\t\tEditGroups \"c1 ruins\""
+@ 21623  copy 4
+@ 21623  copy 5
+@ 21623  copy 6
+@ 21623  copy 7
+@ 21623  copy 6933
+@ 21623  copy 4591
+    word 5: 4
+@ 21623  copy 6999
+@ 21623  copy 6939
+@ 21623  copy 18213
+@ 21623  copy 6940
+@ 21623  copy 6941
+@ 21623  copy 7180
+@ 21623  copy 7004
+@ 21623  copy 4514
+@ 21623  copy 7677
+@ 21623  copy 6948
+@ 21623  copy 6829
+    word 5: 1
+@ 21623  copy 8
+    word 6: ls_c1_ruins_1
+    word 12: ls_c1_ruins_1_s
+@ 21623  insert: "\t\tGfxPalette \"c1_ruins_1\""
+@ 21623  copy 6951
+@ 21623  copy 11
+@ 21623  copy 12
+@ 21623  copy 13
+@ 21623  copy 14
+@ 21623  copy 15
+@ 21623  copy 16
+@ 21623  copy 1
+@ 21623  insert: "\t\tEditName \"c1 ruin viking storehouse\""
+@ 21623  insert: "\t\tEditGroups \"c1 ruins\""
+@ 21623  copy 4
+@ 21623  copy 5
+@ 21623  copy 6
+@ 21623  copy 7
+@ 21623  copy 4506
+@ 21623  copy 12107
+@ 21623  copy 7203
+@ 21623  copy 6908
+@ 21623  copy 16108
+@ 21623  copy 7147
+@ 21623  copy 10057
+@ 21623  copy 6884
+@ 21623  copy 6763
+@ 21623  copy 4513
+@ 21623  copy 4514
+@ 21623  copy 7211
+@ 21623  copy 7184
+@ 21623  copy 2852
+    char 25 delete
+    char 28 insert: "4 "
+    chars 29-30 delete
+@ 21623  copy 8
+    word 6: ls_c1_ruins_2
+    word 12: ls_c1_ruins_2_s
+@ 21623  insert: "\t\tGfxPalette \"c1_ruins_2\""
+@ 21623  copy 506
+@ 21623  copy 11
+@ 21623  copy 12
+@ 21623  copy 13
+@ 21623  copy 14
+@ 21623  copy 15
+@ 21623  copy 16
+@ 21623  copy 1
+@ 21623  insert: "\t\tEditName \"c1 ruin viking tower\""
+@ 21623  insert: "\t\tEditGroups \"c1 ruins\""
+@ 21623  copy 4
+@ 21623  copy 5
+@ 21623  copy 6
+@ 21623  copy 7
+@ 21623  copy 10564
+@ 21623  copy 10046
+@ 21623  copy 6756
+@ 21623  copy 11505
+@ 21623  copy 9784
+@ 21623  copy 7667
+@ 21623  copy 11913
+@ 21623  copy 10573
+@ 21623  copy 6973
+@ 21623  copy 6884
+@ 21623  copy 6763
+@ 21623  copy 9794
+@ 21623  copy 9795
+@ 21623  copy 9796
+@ 21623  copy 9797
+@ 21623  copy 9915
+@ 21623  copy 8
+    word 6: ls_c1_ruins_2
+    word 12: ls_c1_ruins_2_s
+@ 21623  insert: "\t\tGfxPalette \"c1_ruins_2\""
+@ 21623  copy 6662
+@ 21623  copy 11
+@ 21623  copy 12
+@ 21623  copy 13
+@ 21623  copy 14
+@ 21623  copy 15
+@ 21623  copy 16
+@ 21623  copy 1
+@ 21623  insert: "\t\tEditName \"c1 ruin viking weaver house\""
+@ 21623  insert: "\t\tEditGroups \"c1 ruins\""
+@ 21623  copy 4
+@ 21623  copy 5
+@ 21623  copy 6
+@ 21623  copy 7
+@ 21623  copy 10240
+@ 21623  copy 4483
+@ 21623  copy 7203
+@ 21623  copy 7204
+@ 21623  copy 7233
+@ 21623  copy 4323
+    char 29 insert: "4 "
+    chars 30-31 delete
+@ 21623  copy 4510
+@ 21623  copy 4486
+@ 21623  copy 4487
+@ 21623  copy 4513
+@ 21623  copy 4514
+@ 21623  copy 7211
+@ 21623  copy 7240
+@ 21623  copy 10026
+@ 21623  copy 8
+    word 6: ls_c1_ruins_2
+    word 12: ls_c1_ruins_2_s
+@ 21623  insert: "\t\tGfxPalette \"c1_ruins_2\""
+@ 21623  copy 6678
+@ 21623  copy 11
+@ 21623  copy 12
+@ 21623  copy 13
+@ 21623  copy 14
+@ 21623  copy 15
+@ 21623  copy 16
+@ 21623  copy 1
+@ 21623  insert: "\t\tEditName \"c1 viking school\""
+@ 21623  insert: "\t\tEditGroups \"c1 buildings viking\""
+@ 21623  copy 4
+@ 21623  copy 5
+@ 21623  copy 6
+@ 21623  copy 7
+@ 21623  copy 19267
+@ 21623  copy 15783
+@ 21623  copy 12107
+@ 21623  copy 17463
+@ 21623  copy 11506
+@ 21623  copy 18211
+@ 21623  copy 9828
+@ 21623  copy 15876
+@ 21623  copy 10057
+@ 21623  copy 6884
+@ 21623  copy 6763
+@ 21623  copy 11276
+@ 21623  copy 17467
+@ 21623  copy 7677
+@ 21623  copy 9914
+@ 21623  copy 6829
+    word 5: 3
+@ 21623  copy 8
+    word 6: ls_c1_viking_4
+    word 12: ls_c1_viking_4_s
+@ 21623  insert: "\t\tGfxPalette \"c1_viking_4\""
+@ 21623  copy 6678
+@ 21623  copy 11
+@ 21623  copy 12
+@ 21623  copy 13
+@ 21623  copy 14
+@ 21623  copy 15
+@ 21623  copy 16
+@ 21623  copy 1
+@ 21623  insert: "\t\tEditName \"c1 viking shepherd house\""
+@ 21623  insert: "\t\tEditGroups \"c1 buildings viking\""
+@ 21623  copy 4
+@ 21623  copy 5
+@ 21623  copy 6
+@ 21623  copy 7
+@ 21623  copy 4506
+@ 21623  copy 4483
+@ 21623  copy 4484
+@ 21623  copy 6908
+@ 21623  copy 16108
+@ 21623  copy 7147
+@ 21623  copy 4510
+@ 21623  copy 4486
+@ 21623  copy 4487
+@ 21623  copy 4488
+@ 21623  copy 6914
+@ 21623  copy 7183
+@ 21623  copy 7184
+@ 21623  copy 2852
+    char 25 delete
+    char 28 insert: "4 "
+    chars 29-30 delete
+@ 21623  copy 8
+    word 6: ls_c1_viking_4
+    word 12: ls_c1_viking_4_s
+@ 21623  insert: "\t\tGfxPalette \"c1_viking_4\""
+@ 21623  copy 3025
+@ 21623  copy 11
+@ 21623  copy 12
+@ 21623  copy 13
+@ 21623  copy 14
+@ 21623  copy 15
+@ 21623  copy 16
+@ 21623  copy 1
+@ 21623  insert: "\t\tEditName \"c1 ruin viking ship\""
+@ 21623  insert: "\t\tEditGroups \"c1 ruins\""
+@ 21623  copy 4
+@ 21623  copy 5
+@ 21623  copy 6
+@ 21623  copy 7
+@ 21623  copy 15783
+@ 21623  copy 9858
+@ 21623  copy 7203
+@ 21623  copy 9784
+@ 21623  copy 9823
+@ 21623  copy 15876
+@ 21623  copy 10057
+@ 21623  copy 6884
+@ 21623  copy 6763
+    word 5: 7
+@ 21623  copy 4513
+@ 21623  copy 9795
+@ 21623  copy 9796
+@ 21623  copy 9797
+@ 21623  copy 6980
+@ 21623  copy 8
+    word 6: ls_c1_ruins_2
+    word 12: ls_c1_ruins_2_s
+@ 21623  insert: "\t\tGfxPalette \"c1_ruins_2\""
+@ 21623  copy 3025
+@ 21623  copy 11
+@ 21623  copy 12
+@ 21623  copy 13
+@ 21623  copy 14
+@ 21623  copy 15
+@ 21623  copy 16
+@ 21623  copy 1
+@ 21623  insert: "\t\tEditName \"c1 viking shoemaker house\""
+@ 21623  insert: "\t\tEditGroups \"c1 buildings viking\""
+@ 21623  copy 4
+@ 21623  copy 5
+@ 21623  copy 6
+@ 21623  copy 7
+@ 21623  copy 19267
+@ 21623  copy 15783
+@ 21623  copy 12107
+@ 21623  copy 11505
+@ 21623  copy 9784
+@ 21623  copy 10569
+@ 21623  copy 9828
+@ 21623  copy 15876
+@ 21623  copy 10057
+@ 21623  copy 6884
+@ 21623  copy 6763
+@ 21623  copy 9794
+@ 21623  copy 9795
+@ 21623  copy 9796
+@ 21623  copy 9797
+@ 21623  copy 9837
+@ 21623  copy 8
+    word 6: ls_c1_viking_4
+    word 12: ls_c1_viking_4_s
+@ 21623  insert: "\t\tGfxPalette \"c1_viking_4\""
+@ 21623  copy 6951
+@ 21623  copy 11
+@ 21623  copy 12
+@ 21623  copy 13
+@ 21623  copy 14
+@ 21623  copy 15
+@ 21623  copy 16
+@ 21623  copy 1
+@ 21623  insert: "\t\tEditName \"c1 skeleton mammoth 01\""
+@ 21623  insert: "\t\tEditGroups \"c1 props\""
+@ 21623  copy 4
+@ 21623  copy 5
+@ 21623  copy 6
+@ 21623  copy 7
+@ 21623  copy 11756
+@ 21623  copy 4484
+@ 21623  copy 2831
+@ 21623  copy 4485
+    word 5: 1
+@ 21623  copy 4593
+@ 21623  copy 4594
+@ 21623  copy 4488
+@ 21623  copy 4489
+@ 21623  copy 6888
+@ 21623  copy 4324
+    chars 25-27 delete
+    char 31 insert: " 1"
+@ 21623  copy 8
+    word 6: ls_c1_props_2
+    word 12: ls_c1_props_2_s
+@ 21623  insert: "\t\tGfxPalette \"c1_props_2\""
+@ 21623  copy 6598
+@ 21623  copy 11
+@ 21623  copy 12
+@ 21623  copy 13
+@ 21623  copy 14
+@ 21623  copy 15
+@ 21623  copy 16
+@ 21623  copy 1
+@ 21623  insert: "\t\tEditName \"c1 skeleton mammoth 02\""
+@ 21623  insert: "\t\tEditGroups \"c1 props\""
+@ 21623  copy 4
+@ 21623  copy 5
+@ 21623  copy 6
+@ 21623  copy 7
+@ 21623  copy 6934
+@ 21623  copy 4484
+@ 21623  copy 11635
+@ 21623  copy 6910
+@ 21623  copy 6911
+@ 21623  copy 7347
+@ 21623  copy 4488
+@ 21623  copy 4489
+@ 21623  copy 6888
+@ 21623  copy 4485
+    char 28 delete
+    word 5: 1
+@ 21623  copy 8
+    word 6: ls_c1_props_2
+    word 12: ls_c1_props_2_s
+@ 21623  insert: "\t\tGfxPalette \"c1_props_2\""
+@ 21623  copy 506
+@ 21623  copy 11
+@ 21623  copy 12
+@ 21623  copy 13
+@ 21623  copy 14
+@ 21623  copy 15
+@ 21623  copy 16
+@ 21623  copy 1
+@ 21623  insert: "\t\tEditName \"c1 skeleton skull 01\""
+@ 21623  insert: "\t\tEditGroups \"c1 props\""
+@ 21623  copy 4
+@ 21623  copy 5
+@ 21623  copy 6
+@ 21623  copy 7
+@ 21623  copy 4322
+@ 21623  copy 4323
+@ 21623  copy 4324
+@ 21623  copy 4325
+@ 21623  copy 8
+    word 6: ls_c1_props_2
+    word 12: ls_c1_props_2_s
+@ 21623  insert: "\t\tGfxPalette \"c1_props_2\""
+@ 21623  copy 6662
+@ 21623  copy 11
+@ 21623  copy 12
+@ 21623  copy 13
+@ 21623  copy 14
+@ 21623  copy 15
+@ 21623  copy 16
+@ 21623  copy 1
+@ 21623  insert: "\t\tEditName \"c1 skeleton skull 02\""
+@ 21623  insert: "\t\tEditGroups \"c1 props\""
+@ 21623  copy 4
+@ 21623  copy 5
+@ 21623  copy 6
+@ 21623  copy 7
+@ 21623  copy 4322
+@ 21623  copy 4323
+@ 21623  copy 4324
+@ 21623  copy 4325
+@ 21623  copy 8
+    word 6: ls_c1_props_2
+    word 12: ls_c1_props_2_s
+@ 21623  insert: "\t\tGfxPalette \"c1_props_2\""
+@ 21623  copy 6678
+@ 21623  copy 11
+@ 21623  copy 12
+@ 21623  copy 13
+@ 21623  copy 14
+@ 21623  copy 15
+@ 21623  copy 16
+@ 21623  copy 1
+@ 21623  insert: "\t\tEditName \"c1 viking storehouse\""
+@ 21623  insert: "\t\tEditGroups \"c1 buildings viking\""
+@ 21623  copy 4
+@ 21623  copy 5
+@ 21623  copy 6
+@ 21623  copy 7
+@ 21623  copy 4506
+@ 21623  copy 12107
+@ 21623  copy 7203
+@ 21623  copy 6908
+@ 21623  copy 16108
+@ 21623  copy 7147
+@ 21623  copy 10057
+@ 21623  copy 6884
+@ 21623  copy 6763
+@ 21623  copy 4513
+@ 21623  copy 4514
+@ 21623  copy 7211
+@ 21623  copy 7184
+@ 21623  copy 2852
+    char 25 delete
+    char 28 insert: "4 "
+    chars 29-30 delete
+@ 21623  copy 8
+    word 6: ls_c1_viking_5
+    word 12: ls_c1_viking_5_s
+@ 21623  insert: "\t\tGfxPalette \"c1_viking_5\""
+@ 21623  copy 2781
+@ 21623  copy 11
+@ 21623  copy 12
+@ 21623  copy 13
+@ 21623  copy 14
+@ 21623  copy 15
+@ 21623  copy 16
+@ 21623  copy 1
+@ 21623  insert: "\t\tEditName \"c1 viking storage tent\""
+@ 21623  insert: "\t\tEditGroups \"c1 buildings viking\""
+@ 21623  copy 4
+@ 21623  copy 5
+@ 21623  copy 6
+@ 21623  copy 7
+@ 21623  copy 7141
+@ 21623  copy 15783
+@ 21623  copy 12107
+@ 21623  copy 9859
+@ 21623  copy 11506
+@ 21623  copy 16108
+@ 21623  copy 16669
+@ 21623  copy 15876
+@ 21623  copy 10057
+@ 21623  copy 6884
+@ 21623  copy 6763
+@ 21623  copy 6764
+@ 21623  copy 9795
+@ 21623  copy 9796
+@ 21623  copy 9914
+@ 21623  copy 2852
+    char 25 delete
+    char 28 insert: "4 "
+    chars 29-30 delete
+@ 21623  copy 8
+    word 6: ls_c1_viking_5
+    word 12: ls_c1_viking_5_s
+@ 21623  insert: "\t\tGfxPalette \"c1_viking_5\""
+@ 21623  copy 6598
+@ 21623  copy 11
+@ 21623  copy 12
+@ 21623  copy 13
+@ 21623  copy 14
+@ 21623  copy 15
+@ 21623  copy 16
+@ 21623  copy 1
+@ 21623  insert: "\t\tEditName \"c1 viking stone collector tent\""
+@ 21623  insert: "\t\tEditGroups \"c1 buildings viking\""
+@ 21623  copy 4
+@ 21623  copy 5
+@ 21623  copy 6
+@ 21623  copy 7
+@ 21623  copy 7141
+@ 21623  copy 15783
+@ 21623  copy 12107
+@ 21623  copy 11263
+@ 21623  copy 6908
+@ 21623  copy 6909
+@ 21623  copy 16669
+@ 21623  copy 15876
+@ 21623  copy 10057
+@ 21623  copy 6884
+@ 21623  copy 6763
+@ 21623  copy 11276
+@ 21623  copy 17467
+@ 21623  copy 9796
+@ 21623  copy 10650
+@ 21623  copy 10255
+@ 21623  copy 8
+    word 6: ls_c1_viking_5
+    word 12: ls_c1_viking_5_s
+@ 21623  insert: "\t\tGfxPalette \"c1_viking_5\""
+@ 21623  copy 506
+@ 21623  copy 11
+@ 21623  copy 12
+@ 21623  copy 13
+@ 21623  copy 14
+@ 21623  copy 15
+@ 21623  copy 16
+@ 21623  copy 1
+@ 21623  insert: "\t\tEditName \"c1 viking temple\""
+@ 21623  insert: "\t\tEditGroups \"c1 buildings viking\""
+@ 21623  copy 4
+@ 21623  copy 5
+@ 21623  copy 6
+@ 21623  copy 7
+@ 21623  copy 16620
+@ 21623  copy 15649
+@ 21623  copy 11261
+@ 21623  copy 11504
+@ 21623  copy 11505
+@ 21623  copy 10502
+@ 21623  copy 7176
+@ 21623  copy 9786
+@ 21623  copy 9839
+    char 27 insert: -
+    word 5: 1
+@ 21623  copy 12171
+@ 21623  copy 12172
+@ 21623  copy 12124
+@ 21623  copy 10020
+@ 21623  copy 10610
+@ 21623  copy 9794
+@ 21623  copy 15495
+@ 21623  copy 10828
+@ 21623  copy 11279
+@ 21623  copy 10026
+@ 21623  copy 16575
+@ 21623  copy 8
+    word 6: ls_c1_viking_6
+    word 12: ls_c1_viking_6_s
+@ 21623  insert: "\t\tGfxPalette \"c1_viking_6\""
+@ 21623  copy 6598
+@ 21623  copy 11
+@ 21623  copy 12
+@ 21623  copy 13
+@ 21623  copy 14
+@ 21623  copy 15
+@ 21623  copy 16
+@ 21623  copy 1
+@ 21623  insert: "\t\tEditName \"c1 viking toolsmith house\""
+@ 21623  insert: "\t\tEditGroups \"c1 buildings viking\""
+@ 21623  copy 4
+@ 21623  copy 5
+@ 21623  copy 6
+@ 21623  copy 7
+@ 21623  copy 19267
+@ 21623  copy 15783
+@ 21623  copy 12107
+@ 21623  copy 11505
+@ 21623  copy 9784
+@ 21623  copy 11223
+@ 21623  copy 9828
+@ 21623  copy 15876
+@ 21623  copy 10057
+@ 21623  copy 6884
+@ 21623  copy 6763
+@ 21623  copy 9794
+@ 21623  copy 9795
+@ 21623  copy 9796
+@ 21623  copy 9797
+@ 21623  copy 12180
+@ 21623  copy 8
+    word 6: ls_c1_viking_6
+    word 12: ls_c1_viking_6_s
+@ 21623  insert: "\t\tGfxPalette \"c1_viking_6\""
+@ 21623  copy 506
+@ 21623  copy 11
+@ 21623  copy 12
+@ 21623  copy 13
+@ 21623  copy 14
+@ 21623  copy 15
+@ 21623  copy 16
+@ 21623  copy 1
+@ 21623  insert: "\t\tEditName \"c1 viking tower\""
+@ 21623  insert: "\t\tEditGroups \"c1 buildings viking\""
+@ 21623  copy 4
+@ 21623  copy 5
+@ 21623  copy 6
+@ 21623  copy 7
+@ 21623  copy 4506
+@ 21623  copy 12107
+@ 21623  copy 7203
+@ 21623  copy 7204
+@ 21623  copy 6970
+@ 21623  copy 7147
+@ 21623  copy 10057
+@ 21623  copy 6884
+@ 21623  copy 6763
+@ 21623  copy 4513
+@ 21623  copy 4514
+@ 21623  copy 7211
+@ 21623  copy 7240
+@ 21623  copy 7300
+    word 5: 1
+@ 21623  copy 8
+    word 6: ls_c1_viking_6
+    word 12: ls_c1_viking_6_s
+@ 21623  insert: "\t\tGfxPalette \"c1_viking_6\""
+@ 21623  copy 6662
+@ 21623  copy 11
+@ 21623  copy 12
+@ 21623  copy 13
+@ 21623  copy 14
+@ 21623  copy 15
+@ 21623  copy 16
+@ 21623  copy 1
+@ 21623  insert: "\t\tEditName \"c1 viking trader stall\""
+@ 21623  insert: "\t\tEditGroups \"c1 buildings viking\""
+@ 21623  copy 4
+@ 21623  copy 5
+@ 21623  copy 6
+@ 21623  copy 7
+@ 21623  copy 4506
+@ 21623  copy 4483
+@ 21623  copy 7203
+@ 21623  copy 11611
+@ 21623  copy 7147
+@ 21623  copy 4510
+@ 21623  copy 4486
+@ 21623  copy 4487
+@ 21623  copy 4513
+@ 21623  copy 4514
+@ 21623  copy 7211
+@ 21623  copy 6979
+@ 21623  copy 8
+    word 6: ls_c1_viking_6
+    word 12: ls_c1_viking_6_s
+@ 21623  insert: "\t\tGfxPalette \"c1_viking_6\""
+@ 21623  copy 6678
+@ 21623  copy 11
+@ 21623  copy 12
+@ 21623  copy 13
+@ 21623  copy 14
+@ 21623  copy 15
+@ 21623  copy 16
+@ 21623  copy 1
+@ 21623  insert: "\t\tEditName \"c1 figure trader\""
+@ 21623  insert: "\t\tEditGroups \"c1 figures\""
+@ 21623  copy 4
+@ 21623  copy 5
+@ 21623  copy 6
+@ 21623  copy 7
+@ 21623  copy 4322
+@ 21623  copy 4323
+@ 21623  copy 4324
+@ 21623  copy 4325
+@ 21623  copy 8
+    word 6: ls_c1_props_1
+    word 12: ls_c1_props_1_s
+@ 21623  insert: "\t\tGfxPalette \"c1_props_1\""
+@ 21623  copy 19387
+    words 2-13: 1 105
+    char 77 insert: "110 "
+    char 80 insert: " 112 113 114 115 115 116 117 118 119 120 120 121 122 123 124 125 125 126 127 128 105 106 106 107 108 109 110 111 111 112 113 114 115 116 116 117 118 119 120 121 121 122 123 124 125 126 126 127 128 105 106 107 107 108 109 110 111 112"
+    char 105 insert: "117 "
+    char 108 insert: " 119 120 121 122 122 123 124 125 126 127 127 128 105 106 107 108 108 109 110 111 112 113 113 114 115 116 117 118 118 119 120 121 122 123 123 124 125 126 127 128 128 105 106 107 108 109 109 110 111 112 113 114 114 115 116 117 118 119"
+    char 133 insert: "124 "
+    char 144 insert: " 128"
+@ 21623  copy 11
+@ 21623  copy 812
+@ 21623  copy 13
+@ 21623  copy 14
+@ 21623  copy 15
+@ 21623  copy 16
+@ 21623  copy 1
+@ 21623  insert: "\t\tEditName \"c1 viking smithy armor\""
+@ 21623  insert: "\t\tEditGroups \"c1 buildings viking\""
+@ 21623  copy 4
+@ 21623  copy 5
+@ 21623  copy 6
+@ 21623  copy 7
+@ 21623  copy 7141
+@ 21623  copy 15783
+@ 21623  copy 12107
+@ 21623  copy 17463
+@ 21623  copy 7000
+@ 21623  copy 6909
+@ 21623  copy 16669
+@ 21623  copy 15876
+@ 21623  copy 10057
+@ 21623  copy 6884
+@ 21623  copy 6763
+@ 21623  copy 11276
+@ 21623  copy 9795
+@ 21623  copy 9796
+@ 21623  copy 6916
+@ 21623  copy 10255
+@ 21623  copy 8
+    word 6: ls_c1_viking_5
+    word 12: ls_c1_viking_5_s
+@ 21623  insert: "\t\tGfxPalette \"c1_viking_5\""
+@ 21623  copy 6662
+@ 21623  copy 11
+@ 21623  copy 12
+@ 21623  copy 13
+@ 21623  copy 14
+@ 21623  copy 15
+@ 21623  copy 16
+@ 21623  copy 1
+@ 21623  insert: "\t\tEditName \"c1 viking smithy bows\""
+@ 21623  insert: "\t\tEditGroups \"c1 buildings viking\""
+@ 21623  copy 4
+@ 21623  copy 5
+@ 21623  copy 6
+@ 21623  copy 7
+@ 21623  copy 7141
+@ 21623  copy 15783
+@ 21623  copy 12107
+@ 21623  copy 7203
+@ 21623  copy 11315
+@ 21623  copy 6909
+@ 21623  copy 16669
+@ 21623  copy 15876
+@ 21623  copy 10057
+@ 21623  copy 6884
+@ 21623  copy 6763
+@ 21623  copy 4513
+@ 21623  copy 11331
+@ 21623  copy 10579
+@ 21623  copy 10063
+@ 21623  copy 10255
+@ 21623  copy 8
+    word 6: ls_c1_viking_5
+    word 12: ls_c1_viking_5_s
+@ 21623  insert: "\t\tGfxPalette \"c1_viking_5\""
+@ 21623  copy 6678
+@ 21623  copy 11
+@ 21623  copy 12
+@ 21623  copy 13
+@ 21623  copy 14
+@ 21623  copy 15
+@ 21623  copy 16
+@ 21623  copy 1
+@ 21623  insert: "\t\tEditName \"c1 viking smithy spears\""
+@ 21623  insert: "\t\tEditGroups \"c1 buildings viking\""
+@ 21623  copy 4
+@ 21623  copy 5
+@ 21623  copy 6
+@ 21623  copy 7
+@ 21623  copy 7141
+@ 21623  copy 15783
+@ 21623  copy 7143
+@ 21623  copy 9859
+@ 21623  copy 11315
+@ 21623  copy 9823
+@ 21623  copy 16669
+@ 21623  copy 15876
+@ 21623  copy 10057
+@ 21623  copy 6884
+@ 21623  copy 6942
+@ 21623  copy 6764
+@ 21623  copy 11331
+@ 21623  copy 10579
+@ 21623  copy 10063
+@ 21623  copy 6980
+@ 21623  copy 8
+    word 6: ls_c1_viking_5
+    word 12: ls_c1_viking_5_s
+@ 21623  insert: "\t\tGfxPalette \"c1_viking_5\""
+@ 21623  copy 3025
+@ 21623  copy 11
+@ 21623  copy 12
+@ 21623  copy 13
+@ 21623  copy 14
+@ 21623  copy 15
+@ 21623  copy 16
+@ 21623  copy 1
+@ 21623  insert: "\t\tEditName \"c1 viking smithy swords\""
+@ 21623  insert: "\t\tEditGroups \"c1 buildings viking\""
+@ 21623  copy 4
+@ 21623  copy 5
+@ 21623  copy 6
+@ 21623  copy 7
+@ 21623  copy 7141
+@ 21623  copy 15783
+@ 21623  copy 12107
+@ 21623  copy 7203
+@ 21623  copy 9784
+@ 21623  copy 7233
+@ 21623  copy 16669
+@ 21623  copy 15876
+@ 21623  copy 10057
+@ 21623  copy 6884
+@ 21623  copy 6763
+@ 21623  copy 4513
+@ 21623  copy 9795
+@ 21623  copy 9796
+@ 21623  copy 9797
+@ 21623  copy 10026
+@ 21623  copy 8
+    word 6: ls_c1_viking_5
+    word 12: ls_c1_viking_5_s
+@ 21623  insert: "\t\tGfxPalette \"c1_viking_5\""
+@ 21623  copy 6951
+@ 21623  copy 11
+@ 21623  copy 12
+@ 21623  copy 13
+@ 21623  copy 14
+@ 21623  copy 15
+@ 21623  copy 16
+@ 21623  copy 1
+@ 21623  insert: "\t\tEditName \"c1 viking weaver house\""
+@ 21623  insert: "\t\tEditGroups \"c1 buildings viking\""
+@ 21623  copy 4
+@ 21623  copy 5
+@ 21623  copy 6
+@ 21623  copy 7
+@ 21623  copy 19267
+@ 21623  copy 16423
+@ 21623  copy 12163
+@ 21623  copy 11505
+@ 21623  copy 9784
+@ 21623  copy 9785
+@ 21623  copy 10245
+@ 21623  copy 9828
+@ 21623  copy 9829
+@ 21623  copy 12124
+@ 21623  copy 10020
+@ 21623  copy 12175
+@ 21623  copy 9794
+@ 21623  copy 9795
+@ 21623  copy 9796
+@ 21623  copy 9797
+@ 21623  copy 9798
+@ 21623  copy 10043
+    word 1: LogicBuildBlockArea
+    char 26 delete
+@ 21623  copy 8
+    word 6: ls_c1_viking_6
+    word 12: ls_c1_viking_6_s
+@ 21623  insert: "\t\tGfxPalette \"c1_viking_6\""
+@ 21623  copy 3025
+@ 21623  copy 11
+@ 21623  copy 12
+@ 21623  copy 13
+@ 21623  copy 14
+@ 21623  copy 15
+@ 21623  copy 16
+@ 21623  copy 1
+@ 21623  insert: "\t\tEditName \"c1 viking incense house\""
+@ 21623  insert: "\t\tEditGroups \"c1 buildings viking\""
+@ 21623  copy 4
+@ 21623  copy 5
+@ 21623  copy 6
+@ 21623  copy 7
+@ 21623  copy 4322
+@ 21623  copy 10761
+@ 21623  copy 4323
+@ 21623  copy 4324
+@ 21623  copy 4325
+@ 21623  copy 10761
+    char 27 delete
+@ 21623  copy 8
+    word 6: ls_c1_viking_3
+    word 12: ls_c1_viking_3_s
+@ 21623  insert: "\t\tGfxPalette \"c1_viking_3\""
+@ 21623  copy 6951
+@ 21623  copy 11
+@ 21623  copy 12
+@ 21623  copy 13
+@ 21623  copy 14
+@ 21623  copy 15
+@ 21623  copy 16
+@ 21623  copy 1
+@ 21623  insert: "\t\tEditName \"c1 viking incense tent\""
+@ 21623  insert: "\t\tEditGroups \"c1 buildings viking\""
+@ 21623  copy 4
+@ 21623  copy 5
+@ 21623  copy 6
+@ 21623  copy 7
+@ 21623  copy 4322
+@ 21623  copy 10761
+@ 21623  copy 4323
+@ 21623  copy 4324
+@ 21623  copy 4325
+@ 21623  copy 10761
+    char 27 delete
+@ 21623  copy 8
+    word 6: ls_c1_viking_3
+    word 12: ls_c1_viking_3_s
+@ 21623  insert: "\t\tGfxPalette \"c1_viking_3\""
+@ 21623  copy 6983
+@ 21623  copy 11
+@ 21623  copy 12
+@ 21623  copy 13
+@ 21623  copy 14
+@ 21623  copy 15
+@ 21623  copy 16
+@ 21623  copy 1
+@ 21623  insert: "\t\tEditName \"c1 viking woodcutter tent\""
+@ 21623  insert: "\t\tEditGroups \"c1 buildings viking\""
+@ 21623  copy 4
+@ 21623  copy 5
+@ 21623  copy 6
+@ 21623  copy 7
+@ 21623  copy 15783
+@ 21623  copy 12107
+@ 21623  copy 6881
+@ 21623  copy 6908
+@ 21623  copy 7176
+@ 21623  copy 15876
+@ 21623  copy 10057
+@ 21623  copy 6884
+@ 21623  copy 6763
+@ 21623  copy 4513
+@ 21623  copy 4514
+@ 21623  copy 7211
+@ 21623  copy 7184
+@ 21623  copy 7300
+@ 21623  copy 8
+    word 6: ls_c1_viking_6
+    word 12: ls_c1_viking_6_s
+@ 21623  insert: "\t\tGfxPalette \"c1_viking_6\""
+@ 21623  copy 6951
+@ 21623  copy 11
+@ 21623  copy 12
+@ 21623  copy 13
+@ 21623  copy 14
+@ 21623  copy 15
+@ 21623  copy 16
+@ 21623  copy 1
+@ 21623  insert: "\t\tEditName \"xmas ice deer 01\""
+@ 21623  insert: "\t\tEditGroups \"xmas figures\""
+@ 21623  copy 4
+@ 21623  copy 5
+@ 21623  copy 6
+@ 21623  copy 7
+@ 21623  copy 4591
+@ 21623  copy 4484
+@ 21623  copy 11635
+@ 21623  copy 4485
+@ 21623  copy 4593
+@ 21623  copy 4594
+@ 21623  copy 4488
+@ 21623  copy 4489
+@ 21623  copy 6888
+@ 21623  copy 4485
+    char 28 delete
+    word 5: 1
+@ 21623  copy 8
+    word 6: ls_xmas_deer
+    word 12: ls_xmas_deer_s
+@ 21623  insert: "\t\tGfxPalette \"xmas_deer\""
+@ 21623  copy 2781
+@ 21623  copy 11
+@ 21623  copy 12
+@ 21623  copy 13
+@ 21623  copy 14
+@ 21623  copy 15
+@ 21623  copy 16
+@ 21623  copy 1
+@ 21623  insert: "\t\tEditName \"xmas ice deer 02\""
+@ 21623  insert: "\t\tEditGroups \"xmas figures\""
+@ 21623  copy 4
+@ 21623  copy 5
+@ 21623  copy 6
+@ 21623  copy 7
+@ 21623  copy 4484
+@ 21623  copy 4593
+@ 21623  copy 4594
+@ 21623  copy 4488
+@ 21623  copy 4489
+@ 21623  copy 6888
+@ 21623  copy 8
+    word 6: ls_xmas_deer
+    word 12: ls_xmas_deer_s
+@ 21623  insert: "\t\tGfxPalette \"xmas_deer\""
+@ 21623  copy 6598
+@ 21623  copy 11
+@ 21623  copy 12
+@ 21623  copy 13
+@ 21623  copy 14
+@ 21623  copy 15
+@ 21623  copy 16
+@ 21623  copy 1
+@ 21623  insert: "\t\tEditName \"xmas ice deer 03\""
+@ 21623  insert: "\t\tEditGroups \"xmas figures\""
+@ 21623  copy 4
+@ 21623  copy 5
+@ 21623  copy 6
+@ 21623  copy 7
+@ 21623  copy 4591
+@ 21623  copy 4484
+@ 21623  copy 2831
+@ 21623  copy 4485
+@ 21623  copy 4593
+@ 21623  copy 4594
+@ 21623  copy 4488
+@ 21623  copy 4489
+@ 21623  copy 6888
+@ 21623  copy 4324
+    chars 25-27 delete
+    char 31 insert: " 1"
+@ 21623  copy 8
+    word 6: ls_xmas_deer
+    word 12: ls_xmas_deer_s
+@ 21623  insert: "\t\tGfxPalette \"xmas_deer\""
+@ 21623  copy 506
+@ 21623  copy 11
+@ 21623  copy 12
+@ 21623  copy 13
+@ 21623  copy 14
+@ 21623  copy 15
+@ 21623  copy 16
+@ 21623  copy 1
+@ 21623  insert: "\t\tEditName \"xmas ice deer 04\""
+@ 21623  insert: "\t\tEditGroups \"xmas figures\""
+@ 21623  copy 4
+@ 21623  copy 5
+@ 21623  copy 6
+@ 21623  copy 7
+@ 21623  copy 4322
+@ 21623  copy 10761
+@ 21623  copy 4323
+@ 21623  copy 4324
+@ 21623  copy 4325
+@ 21623  copy 10761
+    char 27 delete
+@ 21623  copy 8
+    word 6: ls_xmas_deer
+    word 12: ls_xmas_deer_s
+@ 21623  insert: "\t\tGfxPalette \"xmas_deer\""
+@ 21623  copy 6662
+@ 21623  copy 11
+@ 21623  copy 12
+@ 21623  copy 13
+@ 21623  copy 14
+@ 21623  copy 15
+@ 21623  copy 16
+@ 21623  copy 1
+@ 21623  insert: "\t\tEditName \"xmas ice deer 05\""
+@ 21623  insert: "\t\tEditGroups \"xmas figures\""
+@ 21623  copy 4
+@ 21623  copy 5
+@ 21623  copy 6
+@ 21623  copy 7
+@ 21623  copy 4591
+@ 21623  copy 4484
+@ 21623  copy 11635
+@ 21623  copy 4485
+@ 21623  copy 4593
+@ 21623  copy 4594
+@ 21623  copy 4488
+@ 21623  copy 4489
+@ 21623  copy 6888
+@ 21623  copy 4485
+    char 28 delete
+    word 5: 1
+@ 21623  copy 8
+    word 6: ls_xmas_deer
+    word 12: ls_xmas_deer_s
+@ 21623  insert: "\t\tGfxPalette \"xmas_deer\""
+@ 21623  copy 6678
+@ 21623  copy 11
+@ 21623  copy 12
+@ 21623  copy 13
+@ 21623  copy 14
+@ 21623  copy 15
+@ 21623  copy 16
+@ 21623  copy 1
+@ 21623  insert: "\t\tEditName \"xmas ice deer 06\""
+@ 21623  insert: "\t\tEditGroups \"xmas figures\""
+@ 21623  copy 4
+@ 21623  copy 5
+@ 21623  copy 6
+@ 21623  copy 7
+@ 21623  copy 4591
+@ 21623  copy 4484
+@ 21623  copy 4485
+@ 21623  copy 4593
+@ 21623  copy 4594
+@ 21623  copy 4488
+@ 21623  copy 4489
+@ 21623  copy 6888
+@ 21623  copy 8
+    word 6: ls_xmas_deer
+    word 12: ls_xmas_deer_s
+@ 21623  insert: "\t\tGfxPalette \"xmas_deer\""
+@ 21623  copy 3025
+@ 21623  copy 11
+@ 21623  copy 12
+@ 21623  copy 13
+@ 21623  copy 14
+@ 21623  copy 15
+@ 21623  copy 16
+@ 21623  copy 1
+@ 21623  insert: "\t\tEditName \"xmas ice deer 07\""
+@ 21623  insert: "\t\tEditGroups \"xmas figures\""
+@ 21623  copy 4
+@ 21623  copy 5
+@ 21623  copy 6
+@ 21623  copy 7
+@ 21623  copy 4591
+@ 21623  copy 4484
+@ 21623  copy 2831
+@ 21623  copy 4485
+@ 21623  copy 4593
+@ 21623  copy 4594
+@ 21623  copy 4488
+@ 21623  copy 4489
+@ 21623  copy 6888
+@ 21623  copy 4324
+    chars 25-27 delete
+    char 31 insert: " 1"
+@ 21623  copy 8
+    word 6: ls_xmas_deer
+    word 12: ls_xmas_deer_s
+@ 21623  insert: "\t\tGfxPalette \"xmas_deer\""
+@ 21623  copy 6951
+@ 21623  copy 11
+@ 21623  copy 12
+@ 21623  copy 13
+@ 21623  copy 14
+@ 21623  copy 15
+@ 21623  copy 16
+@ 21623  copy 1
+@ 21623  insert: "\t\tEditName \"xmas ice deer 08\""
+@ 21623  insert: "\t\tEditGroups \"xmas figures\""
+@ 21623  copy 4
+@ 21623  copy 5
+@ 21623  copy 6
+@ 21623  copy 7
+@ 21623  copy 4322
+@ 21623  copy 10761
+@ 21623  copy 4323
+@ 21623  copy 4324
+@ 21623  copy 4325
+@ 21623  copy 10761
+    char 27 delete
+@ 21623  copy 8
+    word 6: ls_xmas_deer
+    word 12: ls_xmas_deer_s
+@ 21623  insert: "\t\tGfxPalette \"xmas_deer\""
+@ 21623  copy 6983
+@ 21623  copy 11
+@ 21623  copy 12
+@ 21623  copy 13
+@ 21623  copy 14
+@ 21623  copy 15
+@ 21623  copy 16
+@ 21623  copy 1
+@ 21623  insert: "\t\tEditName \"xmas ice eagle 01\""
+@ 21623  insert: "\t\tEditGroups \"xmas figures\""
+@ 21623  copy 4
+@ 21623  copy 5
+@ 21623  copy 6
+@ 21623  copy 7
+@ 21623  copy 4484
+@ 21623  copy 4593
+@ 21623  copy 4594
+@ 21623  copy 4488
+@ 21623  copy 4489
+@ 21623  copy 6888
+@ 21623  copy 8
+    word 6: ls_xmas_eagle
+    word 12: ls_xmas_eagle_s
+@ 21623  insert: "\t\tGfxPalette \"xmas_eagle\""
+@ 21623  copy 2781
+@ 21623  copy 11
+@ 21623  copy 12
+@ 21623  copy 13
+@ 21623  copy 14
+@ 21623  copy 15
+@ 21623  copy 16
+@ 21623  copy 1
+@ 21623  insert: "\t\tEditName \"xmas ice eagle 02\""
+@ 21623  insert: "\t\tEditGroups \"xmas figures\""
+@ 21623  copy 4
+@ 21623  copy 5
+@ 21623  copy 6
+@ 21623  copy 7
+@ 21623  copy 4322
+@ 21623  copy 10761
+@ 21623  copy 4323
+@ 21623  copy 4324
+@ 21623  copy 4325
+@ 21623  copy 10761
+    char 27 delete
+@ 21623  copy 8
+    word 6: ls_xmas_eagle
+    word 12: ls_xmas_eagle_s
+@ 21623  insert: "\t\tGfxPalette \"xmas_eagle\""
+@ 21623  copy 6598
+@ 21623  copy 11
+@ 21623  copy 12
+@ 21623  copy 13
+@ 21623  copy 14
+@ 21623  copy 15
+@ 21623  copy 16
+@ 21623  copy 1
+@ 21623  insert: "\t\tEditName \"xmas ice eagle 03\""
+@ 21623  insert: "\t\tEditGroups \"xmas figures\""
+@ 21623  copy 4
+@ 21623  copy 5
+@ 21623  copy 6
+@ 21623  copy 7
+@ 21623  copy 4591
+@ 21623  copy 4484
+@ 21623  copy 4485
+@ 21623  copy 4593
+@ 21623  copy 4594
+@ 21623  copy 4488
+@ 21623  copy 4489
+@ 21623  copy 6888
+@ 21623  copy 8
+    word 6: ls_xmas_eagle
+    word 12: ls_xmas_eagle_s
+@ 21623  insert: "\t\tGfxPalette \"xmas_eagle\""
+@ 21623  copy 506
+@ 21623  copy 11
+@ 21623  copy 12
+@ 21623  copy 13
+@ 21623  copy 14
+@ 21623  copy 15
+@ 21623  copy 16
+@ 21623  copy 1
+@ 21623  insert: "\t\tEditName \"xmas ice eagle 04\""
+@ 21623  insert: "\t\tEditGroups \"xmas figures\""
+@ 21623  copy 4
+@ 21623  copy 5
+@ 21623  copy 6
+@ 21623  copy 7
+@ 21623  copy 4322
+@ 21623  copy 10761
+@ 21623  copy 4323
+@ 21623  copy 4324
+@ 21623  copy 4325
+@ 21623  copy 10761
+    char 27 delete
+@ 21623  copy 8
+    word 6: ls_xmas_eagle
+    word 12: ls_xmas_eagle_s
+@ 21623  insert: "\t\tGfxPalette \"xmas_eagle\""
+@ 21623  copy 6662
+@ 21623  copy 11
+@ 21623  copy 12
+@ 21623  copy 13
+@ 21623  copy 14
+@ 21623  copy 15
+@ 21623  copy 16
+@ 21623  copy 1
+@ 21623  insert: "\t\tEditName \"xmas ice eagle 05\""
+@ 21623  insert: "\t\tEditGroups \"xmas figures\""
+@ 21623  copy 4
+@ 21623  copy 5
+@ 21623  copy 6
+@ 21623  copy 7
+@ 21623  copy 4484
+@ 21623  copy 4593
+@ 21623  copy 4594
+@ 21623  copy 4488
+@ 21623  copy 4489
+@ 21623  copy 6888
+@ 21623  copy 8
+    word 6: ls_xmas_eagle
+    word 12: ls_xmas_eagle_s
+@ 21623  insert: "\t\tGfxPalette \"xmas_eagle\""
+@ 21623  copy 6678
+@ 21623  copy 11
+@ 21623  copy 12
+@ 21623  copy 13
+@ 21623  copy 14
+@ 21623  copy 15
+@ 21623  copy 16
+@ 21623  copy 1
+@ 21623  insert: "\t\tEditName \"xmas ice eagle 06\""
+@ 21623  insert: "\t\tEditGroups \"xmas figures\""
+@ 21623  copy 4
+@ 21623  copy 5
+@ 21623  copy 6
+@ 21623  copy 7
+@ 21623  copy 4322
+@ 21623  copy 10761
+@ 21623  copy 4323
+@ 21623  copy 4324
+@ 21623  copy 4325
+@ 21623  copy 10761
+    char 27 delete
+@ 21623  copy 8
+    word 6: ls_xmas_eagle
+    word 12: ls_xmas_eagle_s
+@ 21623  insert: "\t\tGfxPalette \"xmas_eagle\""
+@ 21623  copy 3025
+@ 21623  copy 11
+@ 21623  copy 12
+@ 21623  copy 13
+@ 21623  copy 14
+@ 21623  copy 15
+@ 21623  copy 16
+@ 21623  copy 1
+@ 21623  insert: "\t\tEditName \"xmas ice eagle 07\""
+@ 21623  insert: "\t\tEditGroups \"xmas figures\""
+@ 21623  copy 4
+@ 21623  copy 5
+@ 21623  copy 6
+@ 21623  copy 7
+@ 21623  copy 4591
+@ 21623  copy 4484
+@ 21623  copy 4485
+@ 21623  copy 4593
+@ 21623  copy 4594
+@ 21623  copy 4488
+@ 21623  copy 4489
+@ 21623  copy 6888
+@ 21623  copy 8
+    word 6: ls_xmas_eagle
+    word 12: ls_xmas_eagle_s
+@ 21623  insert: "\t\tGfxPalette \"xmas_eagle\""
+@ 21623  copy 6951
+@ 21623  copy 11
+@ 21623  copy 12
+@ 21623  copy 13
+@ 21623  copy 14
+@ 21623  copy 15
+@ 21623  copy 16
+@ 21623  copy 1
+@ 21623  insert: "\t\tEditName \"xmas ice eagle 08\""
+@ 21623  insert: "\t\tEditGroups \"xmas figures\""
+@ 21623  copy 4
+@ 21623  copy 5
+@ 21623  copy 6
+@ 21623  copy 7
+@ 21623  copy 4322
+@ 21623  copy 10761
+@ 21623  copy 4323
+@ 21623  copy 4324
+@ 21623  copy 4325
+@ 21623  copy 10761
+    char 27 delete
+@ 21623  copy 8
+    word 6: ls_xmas_eagle
+    word 12: ls_xmas_eagle_s
+@ 21623  insert: "\t\tGfxPalette \"xmas_eagle\""
+@ 21623  copy 6983
+@ 21623  copy 11
+@ 21623  copy 12
+@ 21623  copy 13
+@ 21623  copy 14
+@ 21623  copy 15
+@ 21623  copy 16
+@ 21623  copy 1
+@ 21623  insert: "\t\tEditName \"xmas snowman child 01\""
+@ 21623  insert: "\t\tEditGroups \"xmas figures\""
+@ 21623  copy 4
+@ 21623  copy 5
+@ 21623  copy 6
+@ 21623  copy 7
+@ 21623  copy 4322
+@ 21623  copy 4323
+@ 21623  copy 4324
+@ 21623  copy 4325
+@ 21623  copy 8
+    word 6: ls_xmas_snowman_child
+    word 12: ls_xmas_snowman_child_s
+@ 21623  insert: "\t\tGfxPalette \"xmas_snowman_child\""
+@ 21623  copy 2781
+@ 21623  copy 11
+@ 21623  copy 12
+@ 21623  copy 13
+@ 21623  copy 14
+@ 21623  copy 15
+@ 21623  copy 16
+@ 21623  copy 1
+@ 21623  insert: "\t\tEditName \"xmas snowman child 02\""
+@ 21623  insert: "\t\tEditGroups \"xmas figures\""
+@ 21623  copy 4
+@ 21623  copy 5
+@ 21623  copy 6
+@ 21623  copy 7
+@ 21623  copy 4322
+@ 21623  copy 4323
+@ 21623  copy 4324
+@ 21623  copy 4325
+@ 21623  copy 8
+    word 6: ls_xmas_snowman_child
+    word 12: ls_xmas_snowman_child_s
+@ 21623  insert: "\t\tGfxPalette \"xmas_snowman_child\""
+@ 21623  copy 6598
+@ 21623  copy 11
+@ 21623  copy 12
+@ 21623  copy 13
+@ 21623  copy 14
+@ 21623  copy 15
+@ 21623  copy 16
+@ 21623  copy 1
+@ 21623  insert: "\t\tEditName \"xmas snowman child 03\""
+@ 21623  insert: "\t\tEditGroups \"xmas figures\""
+@ 21623  copy 4
+@ 21623  copy 5
+@ 21623  copy 6
+@ 21623  copy 7
+@ 21623  copy 4322
+@ 21623  copy 4323
+@ 21623  copy 4324
+@ 21623  copy 4325
+@ 21623  copy 8
+    word 6: ls_xmas_snowman_child
+    word 12: ls_xmas_snowman_child_s
+@ 21623  insert: "\t\tGfxPalette \"xmas_snowman_child\""
+@ 21623  copy 506
+@ 21623  copy 11
+@ 21623  copy 12
+@ 21623  copy 13
+@ 21623  copy 14
+@ 21623  copy 15
+@ 21623  copy 16
+@ 21623  copy 1
+@ 21623  insert: "\t\tEditName \"xmas snowman child 04\""
+@ 21623  insert: "\t\tEditGroups \"xmas figures\""
+@ 21623  copy 4
+@ 21623  copy 5
+@ 21623  copy 6
+@ 21623  copy 7
+@ 21623  copy 4322
+@ 21623  copy 4323
+@ 21623  copy 4324
+@ 21623  copy 4325
+@ 21623  copy 8
+    word 6: ls_xmas_snowman_child
+    word 12: ls_xmas_snowman_child_s
+@ 21623  insert: "\t\tGfxPalette \"xmas_snowman_child\""
+@ 21623  copy 6662
+@ 21623  copy 11
+@ 21623  copy 12
+@ 21623  copy 13
+@ 21623  copy 14
+@ 21623  copy 15
+@ 21623  copy 16
+@ 21623  copy 1
+@ 21623  insert: "\t\tEditName \"xmas snowman child 05\""
+@ 21623  insert: "\t\tEditGroups \"xmas figures\""
+@ 21623  copy 4
+@ 21623  copy 5
+@ 21623  copy 6
+@ 21623  copy 7
+@ 21623  copy 4322
+@ 21623  copy 4323
+@ 21623  copy 4324
+@ 21623  copy 4325
+@ 21623  copy 8
+    word 6: ls_xmas_snowman_child
+    word 12: ls_xmas_snowman_child_s
+@ 21623  insert: "\t\tGfxPalette \"xmas_snowman_child\""
+@ 21623  copy 6678
+@ 21623  copy 11
+@ 21623  copy 12
+@ 21623  copy 13
+@ 21623  copy 14
+@ 21623  copy 15
+@ 21623  copy 16
+@ 21623  copy 1
+@ 21623  insert: "\t\tEditName \"xmas snowman child 06\""
+@ 21623  insert: "\t\tEditGroups \"xmas figures\""
+@ 21623  copy 4
+@ 21623  copy 5
+@ 21623  copy 6
+@ 21623  copy 7
+@ 21623  copy 4322
+@ 21623  copy 4323
+@ 21623  copy 4324
+@ 21623  copy 4325
+@ 21623  copy 8
+    word 6: ls_xmas_snowman_child
+    word 12: ls_xmas_snowman_child_s
+@ 21623  insert: "\t\tGfxPalette \"xmas_snowman_child\""
+@ 21623  copy 3025
+@ 21623  copy 11
+@ 21623  copy 12
+@ 21623  copy 13
+@ 21623  copy 14
+@ 21623  copy 15
+@ 21623  copy 16
+@ 21623  copy 1
+@ 21623  insert: "\t\tEditName \"xmas snowman child 07\""
+@ 21623  insert: "\t\tEditGroups \"xmas figures\""
+@ 21623  copy 4
+@ 21623  copy 5
+@ 21623  copy 6
+@ 21623  copy 7
+@ 21623  copy 4322
+@ 21623  copy 4323
+@ 21623  copy 4324
+@ 21623  copy 4325
+@ 21623  copy 8
+    word 6: ls_xmas_snowman_child
+    word 12: ls_xmas_snowman_child_s
+@ 21623  insert: "\t\tGfxPalette \"xmas_snowman_child\""
+@ 21623  copy 6951
+@ 21623  copy 11
+@ 21623  copy 12
+@ 21623  copy 13
+@ 21623  copy 14
+@ 21623  copy 15
+@ 21623  copy 16
+@ 21623  copy 1
+@ 21623  insert: "\t\tEditName \"xmas snowman child 08\""
+@ 21623  insert: "\t\tEditGroups \"xmas figures\""
+@ 21623  copy 4
+@ 21623  copy 5
+@ 21623  copy 6
+@ 21623  copy 7
+@ 21623  copy 4322
+@ 21623  copy 4323
+@ 21623  copy 4324
+@ 21623  copy 4325
+@ 21623  copy 8
+    word 6: ls_xmas_snowman_child
+    word 12: ls_xmas_snowman_child_s
+@ 21623  insert: "\t\tGfxPalette \"xmas_snowman_child\""
+@ 21623  copy 6983
+@ 21623  copy 11
+@ 21623  copy 12
+@ 21623  copy 13
+@ 21623  copy 14
+@ 21623  copy 15
+@ 21623  copy 16
+@ 21623  copy 1
+@ 21623  insert: "\t\tEditName \"xmas snowman helmet 01\""
+@ 21623  insert: "\t\tEditGroups \"xmas figures\""
+@ 21623  copy 4
+@ 21623  copy 5
+@ 21623  copy 6
+@ 21623  copy 7
+@ 21623  copy 4322
+@ 21623  copy 4323
+@ 21623  copy 4324
+@ 21623  copy 4325
+@ 21623  copy 8
+    word 6: ls_xmas_snowman_helmet
+    word 12: ls_xmas_snowman_helmet_s
+@ 21623  insert: "\t\tGfxPalette \"xmas_snowman_helmet\""
+@ 21623  copy 2781
+@ 21623  copy 11
+@ 21623  copy 12
+@ 21623  copy 13
+@ 21623  copy 14
+@ 21623  copy 15
+@ 21623  copy 16
+@ 21623  copy 1
+@ 21623  insert: "\t\tEditName \"xmas snowman helmet 02\""
+@ 21623  insert: "\t\tEditGroups \"xmas figures\""
+@ 21623  copy 4
+@ 21623  copy 5
+@ 21623  copy 6
+@ 21623  copy 7
+@ 21623  copy 4322
+@ 21623  copy 4323
+@ 21623  copy 4324
+@ 21623  copy 4325
+@ 21623  copy 8
+    word 6: ls_xmas_snowman_helmet
+    word 12: ls_xmas_snowman_helmet_s
+@ 21623  insert: "\t\tGfxPalette \"xmas_snowman_helmet\""
+@ 21623  copy 6598
+@ 21623  copy 11
+@ 21623  copy 12
+@ 21623  copy 13
+@ 21623  copy 14
+@ 21623  copy 15
+@ 21623  copy 16
+@ 21623  copy 1
+@ 21623  insert: "\t\tEditName \"xmas snowman helmet 03\""
+@ 21623  insert: "\t\tEditGroups \"xmas figures\""
+@ 21623  copy 4
+@ 21623  copy 5
+@ 21623  copy 6
+@ 21623  copy 7
+@ 21623  copy 4322
+@ 21623  copy 4323
+@ 21623  copy 4324
+@ 21623  copy 4325
+@ 21623  copy 8
+    word 6: ls_xmas_snowman_helmet
+    word 12: ls_xmas_snowman_helmet_s
+@ 21623  insert: "\t\tGfxPalette \"xmas_snowman_helmet\""
+@ 21623  copy 506
+@ 21623  copy 11
+@ 21623  copy 12
+@ 21623  copy 13
+@ 21623  copy 14
+@ 21623  copy 15
+@ 21623  copy 16
+@ 21623  copy 1
+@ 21623  insert: "\t\tEditName \"xmas snowman helmet 04\""
+@ 21623  insert: "\t\tEditGroups \"xmas figures\""
+@ 21623  copy 4
+@ 21623  copy 5
+@ 21623  copy 6
+@ 21623  copy 7
+@ 21623  copy 4322
+@ 21623  copy 4323
+@ 21623  copy 4324
+@ 21623  copy 4325
+@ 21623  copy 8
+    word 6: ls_xmas_snowman_helmet
+    word 12: ls_xmas_snowman_helmet_s
+@ 21623  insert: "\t\tGfxPalette \"xmas_snowman_helmet\""
+@ 21623  copy 6662
+@ 21623  copy 11
+@ 21623  copy 12
+@ 21623  copy 13
+@ 21623  copy 14
+@ 21623  copy 15
+@ 21623  copy 16
+@ 21623  copy 1
+@ 21623  insert: "\t\tEditName \"xmas snowman helmet 05\""
+@ 21623  insert: "\t\tEditGroups \"xmas figures\""
+@ 21623  copy 4
+@ 21623  copy 5
+@ 21623  copy 6
+@ 21623  copy 7
+@ 21623  copy 4322
+@ 21623  copy 4323
+@ 21623  copy 4324
+@ 21623  copy 4325
+@ 21623  copy 8
+    word 6: ls_xmas_snowman_helmet
+    word 12: ls_xmas_snowman_helmet_s
+@ 21623  insert: "\t\tGfxPalette \"xmas_snowman_helmet\""
+@ 21623  copy 6678
+@ 21623  copy 11
+@ 21623  copy 12
+@ 21623  copy 13
+@ 21623  copy 14
+@ 21623  copy 15
+@ 21623  copy 16
+@ 21623  copy 1
+@ 21623  insert: "\t\tEditName \"xmas snowman helmet 06\""
+@ 21623  insert: "\t\tEditGroups \"xmas figures\""
+@ 21623  copy 4
+@ 21623  copy 5
+@ 21623  copy 6
+@ 21623  copy 7
+@ 21623  copy 4322
+@ 21623  copy 4323
+@ 21623  copy 4324
+@ 21623  copy 4325
+@ 21623  copy 8
+    word 6: ls_xmas_snowman_helmet
+    word 12: ls_xmas_snowman_helmet_s
+@ 21623  insert: "\t\tGfxPalette \"xmas_snowman_helmet\""
+@ 21623  copy 3025
+@ 21623  copy 11
+@ 21623  copy 12
+@ 21623  copy 13
+@ 21623  copy 14
+@ 21623  copy 15
+@ 21623  copy 16
+@ 21623  copy 1
+@ 21623  insert: "\t\tEditName \"xmas snowman helmet 07\""
+@ 21623  insert: "\t\tEditGroups \"xmas figures\""
+@ 21623  copy 4
+@ 21623  copy 5
+@ 21623  copy 6
+@ 21623  copy 7
+@ 21623  copy 4322
+@ 21623  copy 4323
+@ 21623  copy 4324
+@ 21623  copy 4325
+@ 21623  copy 8
+    word 6: ls_xmas_snowman_helmet
+    word 12: ls_xmas_snowman_helmet_s
+@ 21623  insert: "\t\tGfxPalette \"xmas_snowman_helmet\""
+@ 21623  copy 6951
+@ 21623  copy 11
+@ 21623  copy 12
+@ 21623  copy 13
+@ 21623  copy 14
+@ 21623  copy 15
+@ 21623  copy 16
+@ 21623  copy 1
+@ 21623  insert: "\t\tEditName \"xmas snowman helmet 08\""
+@ 21623  insert: "\t\tEditGroups \"xmas figures\""
+@ 21623  copy 4
+@ 21623  copy 5
+@ 21623  copy 6
+@ 21623  copy 7
+@ 21623  copy 4322
+@ 21623  copy 4323
+@ 21623  copy 4324
+@ 21623  copy 4325
+@ 21623  copy 8
+    word 6: ls_xmas_snowman_helmet
+    word 12: ls_xmas_snowman_helmet_s
+@ 21623  insert: "\t\tGfxPalette \"xmas_snowman_helmet\""
+@ 21623  copy 6983
+@ 21623  copy 11
+@ 21623  copy 12
+@ 21623  copy 13
+@ 21623  copy 14
+@ 21623  copy 15
+@ 21623  copy 16
+@ 21623  copy 1
+@ 21623  insert: "\t\tEditName \"xmas snow wall 01\""
+@ 21623  insert: "\t\tEditGroups \"xmas ornaments\""
+@ 21623  copy 4
+@ 21623  copy 5
+@ 21623  copy 6
+@ 21623  copy 7
+@ 21623  copy 7230
+@ 21623  copy 4322
+@ 21623  copy 7175
+@ 21623  copy 11847
+@ 21623  copy 10281
+@ 21623  copy 10059
+@ 21623  copy 4488
+@ 21623  copy 6914
+@ 21623  copy 11545
+@ 21623  copy 16115
+@ 21623  copy 8
+    word 6: ls_xmas_wall
+    word 12: ls_xmas_wall_s
+@ 21623  insert: "\t\tGfxPalette \"xmas_wall\""
+@ 21623  copy 2781
+@ 21623  copy 11
+@ 21623  copy 12
+@ 21623  copy 13
+@ 21623  copy 14
+@ 21623  copy 15
+@ 21623  copy 16
+@ 21623  copy 1
+@ 21623  insert: "\t\tEditName \"xmas snow wall 02\""
+@ 21623  insert: "\t\tEditGroups \"xmas ornaments\""
+@ 21623  copy 4
+@ 21623  copy 5
+@ 21623  copy 6
+@ 21623  copy 7
+@ 21623  copy 4591
+@ 21623  copy 4322
+@ 21623  copy 6882
+@ 21623  copy 4485
+@ 21623  copy 4593
+@ 21623  copy 4594
+@ 21623  copy 4324
+@ 21623  copy 4489
+@ 21623  copy 6888
+@ 21623  copy 12034
+@ 21623  copy 8
+    word 6: ls_xmas_wall
+    word 12: ls_xmas_wall_s
+@ 21623  insert: "\t\tGfxPalette \"xmas_wall\""
+@ 21623  copy 6598
+@ 21623  copy 11
+@ 21623  copy 12
+@ 21623  copy 13
+@ 21623  copy 14
+@ 21623  copy 15
+@ 21623  copy 16
+@ 21623  copy 1
+@ 21623  insert: "\t\tEditName \"xmas snow wall 03\""
+@ 21623  insert: "\t\tEditGroups \"xmas ornaments\""
+@ 21623  copy 4
+@ 21623  copy 5
+@ 21623  copy 6
+@ 21623  copy 7
+@ 21623  copy 6816
+@ 21623  copy 4322
+@ 21623  copy 6818
+@ 21623  copy 16179
+@ 21623  copy 10315
+@ 21623  copy 7347
+@ 21623  copy 4488
+@ 21623  copy 6826
+@ 21623  copy 6827
+@ 21623  copy 16185
+@ 21623  copy 8
+    word 6: ls_xmas_wall
+    word 12: ls_xmas_wall_s
+@ 21623  insert: "\t\tGfxPalette \"xmas_wall\""
+@ 21623  copy 506
+@ 21623  copy 11
+@ 21623  copy 12
+@ 21623  copy 13
+@ 21623  copy 14
+@ 21623  copy 15
+@ 21623  copy 16
+@ 21623  copy 1
+@ 21623  insert: "\t\tEditName \"xmas snow wall 04\""
+@ 21623  insert: "\t\tEditGroups \"xmas ornaments\""
+@ 21623  copy 4
+@ 21623  copy 5
+@ 21623  copy 6
+@ 21623  copy 7
+@ 21623  copy 4484
+@ 21623  copy 4593
+@ 21623  copy 4594
+@ 21623  copy 4488
+@ 21623  copy 4489
+@ 21623  copy 6888
+@ 21623  copy 8
+    word 6: ls_xmas_wall
+    word 12: ls_xmas_wall_s
+@ 21623  insert: "\t\tGfxPalette \"xmas_wall\""
+@ 21623  copy 6662
+@ 21623  copy 11
+@ 21623  copy 12
+@ 21623  copy 13
+@ 21623  copy 14
+@ 21623  copy 15
+@ 21623  copy 16
+@ 21623  copy 1
+@ 21623  insert: "\t\tEditName \"xmas snow wall 05\""
+@ 21623  insert: "\t\tEditGroups \"xmas ornaments\""
+@ 21623  copy 4
+@ 21623  copy 5
+@ 21623  copy 6
+@ 21623  copy 7
+@ 21623  copy 7230
+@ 21623  copy 4322
+@ 21623  copy 7175
+@ 21623  copy 11847
+@ 21623  copy 10281
+@ 21623  copy 10059
+@ 21623  copy 4488
+@ 21623  copy 6914
+@ 21623  copy 11545
+@ 21623  copy 16115
+@ 21623  copy 8
+    word 6: ls_xmas_wall
+    word 12: ls_xmas_wall_s
+@ 21623  insert: "\t\tGfxPalette \"xmas_wall\""
+@ 21623  copy 6678
+@ 21623  copy 11
+@ 21623  copy 12
+@ 21623  copy 13
+@ 21623  copy 14
+@ 21623  copy 15
+@ 21623  copy 16
+@ 21623  copy 1
+@ 21623  insert: "\t\tEditName \"xmas snow wall 06\""
+@ 21623  insert: "\t\tEditGroups \"xmas ornaments\""
+@ 21623  copy 4
+@ 21623  copy 5
+@ 21623  copy 6
+@ 21623  copy 7
+@ 21623  copy 4591
+@ 21623  copy 4322
+@ 21623  copy 6882
+@ 21623  copy 4485
+@ 21623  copy 4593
+@ 21623  copy 4594
+@ 21623  copy 4324
+@ 21623  copy 4489
+@ 21623  copy 6888
+@ 21623  copy 12034
+@ 21623  copy 8
+    word 6: ls_xmas_wall
+    word 12: ls_xmas_wall_s
+@ 21623  insert: "\t\tGfxPalette \"xmas_wall\""
+@ 21623  copy 3025
+@ 21623  copy 11
+@ 21623  copy 12
+@ 21623  copy 13
+@ 21623  copy 14
+@ 21623  copy 15
+@ 21623  copy 16
+@ 21623  copy 1
+@ 21623  insert: "\t\tEditName \"xmas snow wall 07\""
+@ 21623  insert: "\t\tEditGroups \"xmas ornaments\""
+@ 21623  copy 4
+@ 21623  copy 5
+@ 21623  copy 6
+@ 21623  copy 7
+@ 21623  copy 6816
+@ 21623  copy 4322
+@ 21623  copy 6818
+@ 21623  copy 16179
+@ 21623  copy 10315
+@ 21623  copy 7347
+@ 21623  copy 4488
+@ 21623  copy 6826
+@ 21623  copy 6827
+@ 21623  copy 16185
+@ 21623  copy 8
+    word 6: ls_xmas_wall
+    word 12: ls_xmas_wall_s
+@ 21623  insert: "\t\tGfxPalette \"xmas_wall\""
+@ 21623  copy 6951
+@ 21623  copy 11
+@ 21623  copy 12
+@ 21623  copy 13
+@ 21623  copy 14
+@ 21623  copy 15
+@ 21623  copy 16
+@ 21623  copy 1
+@ 21623  insert: "\t\tEditName \"xmas snow wall 08\""
+@ 21623  insert: "\t\tEditGroups \"xmas ornaments\""
+@ 21623  copy 4
+@ 21623  copy 5
+@ 21623  copy 6
+@ 21623  copy 7
+@ 21623  copy 4484
+@ 21623  copy 4593
+@ 21623  copy 4594
+@ 21623  copy 4488
+@ 21623  copy 4489
+@ 21623  copy 6888
+@ 21623  copy 8
+    word 6: ls_xmas_wall
+    word 12: ls_xmas_wall_s
+@ 21623  insert: "\t\tGfxPalette \"xmas_wall\""
+@ 21623  copy 6983
+@ 21623  copy 11
+@ 21623  copy 12
+@ 21623  copy 13
+@ 21623  copy 14
+@ 21623  copy 15
+@ 21623  copy 16
+@ 21623  copy 1
+@ 21623  insert: "\t\tEditName \"xmas snowball pile 01\""
+@ 21623  insert: "\t\tEditGroups \"xmas ornaments\""
+@ 21623  copy 4
+@ 21623  copy 5
+@ 21623  copy 6
+@ 21623  copy 7
+@ 21623  copy 4322
+@ 21623  copy 4323
+@ 21623  copy 4324
+@ 21623  copy 4325
+@ 21623  copy 8
+    word 6: ls_xmas_snowballs
+    word 12: ls_xmas_snowballs_s
+@ 21623  insert: "\t\tGfxPalette \"xmas_snowballs\""
+@ 21623  copy 2781
+@ 21623  copy 11
+@ 21623  copy 12
+@ 21623  copy 13
+@ 21623  copy 14
+@ 21623  copy 15
+@ 21623  copy 16
+@ 21623  copy 1
+@ 21623  insert: "\t\tEditName \"xmas snowball pile 02\""
+@ 21623  insert: "\t\tEditGroups \"xmas ornaments\""
+@ 21623  copy 4
+@ 21623  copy 5
+@ 21623  copy 6
+@ 21623  copy 7
+@ 21623  copy 4322
+@ 21623  copy 4323
+@ 21623  copy 4324
+@ 21623  copy 4325
+@ 21623  copy 8
+    word 6: ls_xmas_snowballs
+    word 12: ls_xmas_snowballs_s
+@ 21623  insert: "\t\tGfxPalette \"xmas_snowballs\""
+@ 21623  copy 6598
+@ 21623  copy 11
+@ 21623  copy 12
+@ 21623  copy 13
+@ 21623  copy 14
+@ 21623  copy 15
+@ 21623  copy 16
+@ 21623  copy 1
+@ 21623  insert: "\t\tEditName \"xmas snowball pile 03\""
+@ 21623  insert: "\t\tEditGroups \"xmas ornaments\""
+@ 21623  copy 4
+@ 21623  copy 5
+@ 21623  copy 6
+@ 21623  copy 7
+@ 21623  copy 4322
+@ 21623  copy 4323
+@ 21623  copy 4324
+@ 21623  copy 4325
+@ 21623  copy 8
+    word 6: ls_xmas_snowballs
+    word 12: ls_xmas_snowballs_s
+@ 21623  insert: "\t\tGfxPalette \"xmas_snowballs\""
+@ 21623  copy 506
+@ 21623  copy 11
+@ 21623  copy 12
+@ 21623  copy 13
+@ 21623  copy 14
+@ 21623  copy 15
+@ 21623  copy 16
+@ 21623  copy 1
+@ 21623  insert: "\t\tEditName \"xmas snowball pile 04\""
+@ 21623  insert: "\t\tEditGroups \"xmas ornaments\""
+@ 21623  copy 4
+@ 21623  copy 5
+@ 21623  copy 6
+@ 21623  copy 7
+@ 21623  copy 4322
+@ 21623  copy 4323
+@ 21623  copy 4324
+@ 21623  copy 4325
+@ 21623  copy 8
+    word 6: ls_xmas_snowballs
+    word 12: ls_xmas_snowballs_s
+@ 21623  insert: "\t\tGfxPalette \"xmas_snowballs\""
+@ 21623  copy 6662
+@ 21623  copy 11
+@ 21623  copy 12
+@ 21623  copy 13
+@ 21623  copy 14
+@ 21623  copy 15
+@ 21623  copy 16
+@ 21623  copy 1
+@ 21623  insert: "\t\tEditName \"xmas snowball pile 05\""
+@ 21623  insert: "\t\tEditGroups \"xmas ornaments\""
+@ 21623  copy 4
+@ 21623  copy 5
+@ 21623  copy 6
+@ 21623  copy 7
+@ 21623  copy 4322
+@ 21623  copy 4323
+@ 21623  copy 4324
+@ 21623  copy 4325
+@ 21623  copy 8
+    word 6: ls_xmas_snowballs
+    word 12: ls_xmas_snowballs_s
+@ 21623  insert: "\t\tGfxPalette \"xmas_snowballs\""
+@ 21623  copy 6678
+@ 21623  copy 11
+@ 21623  copy 12
+@ 21623  copy 13
+@ 21623  copy 14
+@ 21623  copy 15
+@ 21623  copy 16
+@ 21623  copy 1
+@ 21623  insert: "\t\tEditName \"xmas snowball pile 06\""
+@ 21623  insert: "\t\tEditGroups \"xmas ornaments\""
+@ 21623  copy 4
+@ 21623  copy 5
+@ 21623  copy 6
+@ 21623  copy 7
+@ 21623  copy 4322
+@ 21623  copy 4323
+@ 21623  copy 4324
+@ 21623  copy 4325
+@ 21623  copy 8
+    word 6: ls_xmas_snowballs
+    word 12: ls_xmas_snowballs_s
+@ 21623  insert: "\t\tGfxPalette \"xmas_snowballs\""
+@ 21623  copy 3025
+@ 21623  copy 11
+@ 21623  copy 12
+@ 21623  copy 13
+@ 21623  copy 14
+@ 21623  copy 15
+@ 21623  copy 16
+@ 21623  copy 1
+@ 21623  insert: "\t\tEditName \"xmas snowball pile 07\""
+@ 21623  insert: "\t\tEditGroups \"xmas ornaments\""
+@ 21623  copy 4
+@ 21623  copy 5
+@ 21623  copy 6
+@ 21623  copy 7
+@ 21623  copy 4322
+@ 21623  copy 4323
+@ 21623  copy 4324
+@ 21623  copy 4325
+@ 21623  copy 8
+    word 6: ls_xmas_snowballs
+    word 12: ls_xmas_snowballs_s
+@ 21623  insert: "\t\tGfxPalette \"xmas_snowballs\""
+@ 21623  copy 6951
+@ 21623  copy 11
+@ 21623  copy 12
+@ 21623  copy 13
+@ 21623  copy 14
+@ 21623  copy 15
+@ 21623  copy 16
+@ 21623  copy 1
+@ 21623  insert: "\t\tEditName \"xmas snowball pile 08\""
+@ 21623  insert: "\t\tEditGroups \"xmas ornaments\""
+@ 21623  copy 4
+@ 21623  copy 5
+@ 21623  copy 6
+@ 21623  copy 7
+@ 21623  copy 4322
+@ 21623  copy 4323
+@ 21623  copy 4324
+@ 21623  copy 4325
+@ 21623  copy 8
+    word 6: ls_xmas_snowballs
+    word 12: ls_xmas_snowballs_s
+@ 21623  insert: "\t\tGfxPalette \"xmas_snowballs\""
+@ 21623  copy 6983
+@ 21623  copy 11
+@ 21623  copy 12
+@ 21623  copy 13
+@ 21623  copy 14
+@ 21623  copy 15
+@ 21623  copy 16
+@ 21623  copy 1
+@ 21623  insert: "\t\tEditName \"xmas present 01\""
+@ 21623  insert: "\t\tEditGroups \"xmas ornaments\""
+@ 21623  copy 4
+@ 21623  copy 5
+@ 21623  copy 6
+@ 21623  copy 7
+@ 21623  copy 4322
+@ 21623  copy 4323
+@ 21623  copy 4324
+@ 21623  copy 4325
+@ 21623  copy 8
+    word 6: ls_xmas_presents
+    word 12: ls_xmas_presents_s
+@ 21623  insert: "\t\tGfxPalette \"xmas_presents\""
+@ 21623  copy 2781
+@ 21623  copy 11
+@ 21623  copy 12
+@ 21623  copy 13
+@ 21623  copy 14
+@ 21623  copy 15
+@ 21623  copy 16
+@ 21623  copy 1
+@ 21623  insert: "\t\tEditName \"xmas present 02\""
+@ 21623  insert: "\t\tEditGroups \"xmas ornaments\""
+@ 21623  copy 4
+@ 21623  copy 5
+@ 21623  copy 6
+@ 21623  copy 7
+@ 21623  copy 4322
+@ 21623  copy 4323
+@ 21623  copy 4324
+@ 21623  copy 4325
+@ 21623  copy 8
+    word 6: ls_xmas_presents
+    word 12: ls_xmas_presents_s
+@ 21623  insert: "\t\tGfxPalette \"xmas_presents\""
+@ 21623  copy 6598
+@ 21623  copy 11
+@ 21623  copy 12
+@ 21623  copy 13
+@ 21623  copy 14
+@ 21623  copy 15
+@ 21623  copy 16
+@ 21623  copy 1
+@ 21623  insert: "\t\tEditName \"xmas present 03\""
+@ 21623  insert: "\t\tEditGroups \"xmas ornaments\""
+@ 21623  copy 4
+@ 21623  copy 5
+@ 21623  copy 6
+@ 21623  copy 7
+@ 21623  copy 4322
+@ 21623  copy 4323
+@ 21623  copy 4324
+@ 21623  copy 4325
+@ 21623  copy 8
+    word 6: ls_xmas_presents
+    word 12: ls_xmas_presents_s
+@ 21623  insert: "\t\tGfxPalette \"xmas_presents\""
+@ 21623  copy 506
+@ 21623  copy 11
+@ 21623  copy 12
+@ 21623  copy 13
+@ 21623  copy 14
+@ 21623  copy 15
+@ 21623  copy 16
+@ 21623  copy 1
+@ 21623  insert: "\t\tEditName \"xmas present 04\""
+@ 21623  insert: "\t\tEditGroups \"xmas ornaments\""
+@ 21623  copy 4
+@ 21623  copy 5
+@ 21623  copy 6
+@ 21623  copy 7
+@ 21623  copy 4322
+@ 21623  copy 4323
+@ 21623  copy 4324
+@ 21623  copy 4325
+@ 21623  copy 8
+    word 6: ls_xmas_presents
+    word 12: ls_xmas_presents_s
+@ 21623  insert: "\t\tGfxPalette \"xmas_presents\""
+@ 21623  copy 6662
+@ 21623  copy 11
+@ 21623  copy 12
+@ 21623  copy 13
+@ 21623  copy 14
+@ 21623  copy 15
+@ 21623  copy 16
+@ 21623  copy 1
+@ 21623  insert: "\t\tEditName \"xmas present 05\""
+@ 21623  insert: "\t\tEditGroups \"xmas ornaments\""
+@ 21623  copy 4
+@ 21623  copy 5
+@ 21623  copy 6
+@ 21623  copy 7
+@ 21623  copy 4322
+@ 21623  copy 4323
+@ 21623  copy 4324
+@ 21623  copy 4325
+@ 21623  copy 8
+    word 6: ls_xmas_presents
+    word 12: ls_xmas_presents_s
+@ 21623  insert: "\t\tGfxPalette \"xmas_presents\""
+@ 21623  copy 6678
+@ 21623  copy 11
+@ 21623  copy 12
+@ 21623  copy 13
+@ 21623  copy 14
+@ 21623  copy 15
+@ 21623  copy 16
+@ 21623  copy 1
+@ 21623  insert: "\t\tEditName \"xmas present 06\""
+@ 21623  insert: "\t\tEditGroups \"xmas ornaments\""
+@ 21623  copy 4
+@ 21623  copy 5
+@ 21623  copy 6
+@ 21623  copy 7
+@ 21623  copy 4322
+@ 21623  copy 4323
+@ 21623  copy 4324
+@ 21623  copy 4325
+@ 21623  copy 8
+    word 6: ls_xmas_presents
+    word 12: ls_xmas_presents_s
+@ 21623  insert: "\t\tGfxPalette \"xmas_presents\""
+@ 21623  copy 3025
+@ 21623  copy 11
+@ 21623  copy 12
+@ 21623  copy 13
+@ 21623  copy 14
+@ 21623  copy 15
+@ 21623  copy 16
+@ 21623  copy 1
+@ 21623  insert: "\t\tEditName \"xmas present 07\""
+@ 21623  insert: "\t\tEditGroups \"xmas ornaments\""
+@ 21623  copy 4
+@ 21623  copy 5
+@ 21623  copy 6
+@ 21623  copy 7
+@ 21623  copy 4322
+@ 21623  copy 4323
+@ 21623  copy 4324
+@ 21623  copy 4325
+@ 21623  copy 8
+    word 6: ls_xmas_presents
+    word 12: ls_xmas_presents_s
+@ 21623  insert: "\t\tGfxPalette \"xmas_presents\""
+@ 21623  copy 6951
+@ 21623  copy 11
+@ 21623  copy 12
+@ 21623  copy 13
+@ 21623  copy 14
+@ 21623  copy 15
+@ 21623  copy 16
+@ 21623  copy 1
+@ 21623  insert: "\t\tEditName \"xmas tree\""
+@ 21623  insert: "\t\tEditGroups \"xmas ornaments\""
+@ 21623  copy 4
+@ 21623  copy 5
+@ 21623  copy 6
+@ 21623  copy 7
+@ 21623  copy 4483
+@ 21623  copy 4484
+@ 21623  copy 7204
+@ 21623  copy 4510
+@ 21623  copy 4486
+@ 21623  copy 4487
+@ 21623  copy 4488
+@ 21623  copy 4514
+@ 21623  copy 7211
+@ 21623  copy 7240
+@ 21623  copy 8
+    word 6: ls_xmas_tree
+    word 12: ls_xmas_tree_s
+@ 21623  insert: "\t\tGfxPalette \"xmas_tree\""
+@ 21623  copy 4328
+    char 17 insert: "0 "
+    char 18 insert: " 2 3 4 5 5 6 7 8 9 10 10 11 12 13 14 15 15 16 17 18 19 20 20 21 22 23 0 1 1 2 3 4 5 6 6 7 8 9 10 11 11 12 13 14 15 16 16 17 18 19 20 21 21 22 23 0 1 2"
+    char 31 insert: "7 "
+    char 32 insert: " 9 10 11 12 12 13 14 15 16 17 17 18 19 20 21 22 22 23 0 1 2 3 3 4 5 6 7 8 8 9 10 11 12 13 13 14 15 16 17 18 18 19 20 21 22 23 23 0 1 2 3 4 4 5 6 7 8 9"
+    char 50 insert: "14 "
+    char 65 insert: "19 "
+    chars 76-78 delete
+@ 21623  copy 11
+@ 21623  copy 812
+@ 21623  copy 13
+@ 21623  copy 14
+@ 21623  copy 15
+@ 21623  copy 16
+@ 21623  copy 1
+@ 21623  insert: "\t\tEditName \"xmas santa\""
+@ 21623  insert: "\t\tEditGroups \"xmas figures\""
+@ 21623  copy 4
+@ 21623  copy 5
+@ 21623  copy 6
+@ 21623  copy 7
+@ 21623  copy 4322
+@ 21623  copy 4323
+@ 21623  copy 4324
+@ 21623  copy 4325
+@ 21623  copy 8
+    word 6: ls_xmas_people
+    word 12: ls_xmas_people_s
+@ 21623  insert: "\t\tGfxPalette \"xmas_people\""
+@ 21623  copy 4328
+    chars 73-78 delete
+@ 21623  copy 11
+@ 21623  copy 812
+@ 21623  copy 13
+@ 21623  copy 14
+@ 21623  copy 15
+@ 21623  copy 16
+@ 21623  copy 1
+@ 21623  insert: "\t\tEditName \"xmas king red\""
+@ 21623  insert: "\t\tEditGroups \"xmas figures\""
+@ 21623  copy 4
+@ 21623  copy 5
+@ 21623  copy 6
+@ 21623  copy 7
+@ 21623  copy 4322
+@ 21623  copy 4323
+@ 21623  copy 4324
+@ 21623  copy 4325
+@ 21623  copy 8
+    word 6: ls_xmas_people
+    word 12: ls_xmas_people_s
+@ 21623  insert: "\t\tGfxPalette \"xmas_people\""
+@ 21623  copy 15026
+    chars 15-73 delete
+    chars 145-150 delete
+@ 21623  copy 11
+@ 21623  copy 812
+@ 21623  copy 13
+@ 21623  copy 14
+@ 21623  copy 15
+@ 21623  copy 16
+@ 21623  copy 1
+@ 21623  insert: "\t\tEditName \"xmas trader\""
+@ 21623  insert: "\t\tEditGroups \"xmas figures\""
+@ 21623  copy 4
+@ 21623  copy 5
+@ 21623  copy 6
+@ 21623  copy 7
+@ 21623  copy 4322
+@ 21623  copy 4323
+@ 21623  copy 4324
+@ 21623  copy 4325
+@ 21623  copy 8
+    word 6: ls_xmas_people
+    word 12: ls_xmas_people_s
+@ 21623  insert: "\t\tGfxPalette \"xmas_people\""
+@ 21623  copy 4368
+    char 15 insert: "47 48 49 50 "
+    char 20 insert: " 51 51 51 51 51 52"
+    char 63 insert: "65 66 "
+    char 68 insert: " 67 67 67 67 68"
+    chars 77-88 delete
+@ 21623  copy 11
+@ 21623  copy 812
+@ 21623  copy 13
+@ 21623  copy 14
+@ 21623  copy 15
+@ 21623  copy 16

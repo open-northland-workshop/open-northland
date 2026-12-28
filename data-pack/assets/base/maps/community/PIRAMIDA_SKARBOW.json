@@ -1,0 +1,29 @@
+{
+  "steps": [
+    {
+      "take": "CnModMaps/Arabskie Wyspy - wolna gra mieszana/text/eng/briefings/0500.hlt",
+      "from": "cnmod-1.3.2",
+      "to": "PIRAMIDA_SKARBOW/text/pol/briefings/"
+    },
+    {
+      "take": "CnModMaps/Arabskie Wyspy - wolna gra mieszana/text/eng/briefings/Fonts/**",
+      "from": "cnmod-1.3.2",
+      "to": "PIRAMIDA_SKARBOW/text/pol/briefings/Fonts/"
+    },
+    {
+      "take": "CnModMaps/Arabskie Wyspy - wolna gra mieszana/text/eng/briefings/Palettes/font_dark.pcx",
+      "from": "cnmod-1.3.2",
+      "to": "PIRAMIDA_SKARBOW/text/pol/briefings/Palettes/"
+    },
+    {
+      "take": "maps/PIRAMIDA_SKARBOW/opennorthland.json",
+      "from": "open-northland",
+      "to": "PIRAMIDA_SKARBOW/"
+    },
+    {
+      "take": "maps/maps/community/PIRAMIDA_SKARBOW/**",
+      "from": "open-northland-restricted-assets",
+      "to": "PIRAMIDA_SKARBOW/"
+    }
+  ]
+}
