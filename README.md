@@ -90,7 +90,9 @@ packages/
 tools/
   asset-pipeline/    Converts the Open Northland data pack into the served content tree
   brand/             Generates icons, logos and web-manifest assets
+  data-pack/         Builds the source data pack from the games and mods you supply
   translations/      Commands for the translation overlays
+data-pack/           Descriptions and patches the source data pack is built from
 translations/        Translation overlays by language
 deploy/web/          nginx image of the built app and the converted content
 scripts/             Repository checks, content build, test runners, benchmarks

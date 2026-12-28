@@ -18,6 +18,7 @@ npm run check           # Biome formatting and lint checks
 npm run check:fix       # apply safe formatting and lint fixes
 npm run check:assets    # reject original, decoded, or unreviewed binary files
 npm run check:docs      # validate Markdown and ticket links/contracts
+npm run check:data-pack # validate the descriptions the source data pack is built from
 npm run check:translations # validate the translation overlays under translations/
 npm run tickets:list    # priority-sorted ticket view
 ```

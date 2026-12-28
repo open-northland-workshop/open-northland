@@ -14,6 +14,7 @@ Read the root contract first, then only the references needed for the task:
 | Select backlog work | The [issues](https://github.com/s-nems/open-northland/issues); `npm run tickets:list` for tickets not yet moved there |
 | Work on the map editor | `packages/editor/AGENTS.md`, `packages/editor-ui/AGENTS.md`, then [formats/MAP-FORMAT.md](formats/MAP-FORMAT.md) |
 | Work on the editor's agent tools | `packages/editor-agent/AGENTS.md`, then `packages/editor/AGENTS.md` |
+| Change a file of the source data pack | [`data-pack/AGENTS.md`](../data-pack/AGENTS.md), then its [README](../data-pack/README.md) |
 | Change the map documents | `packages/map-format/AGENTS.md`, then [formats/MAP-FORMAT.md](formats/MAP-FORMAT.md) |
 
 Package trees, manifests and test files are the source of truth for file locations and executable

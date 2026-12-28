@@ -17,7 +17,7 @@
   ],
   "scripts": {
     "build": "node scripts/content/build-content.mjs --if-stale && npm run typecheck && npm run build --workspace @open-northland/app",
-    "typecheck": "tsc --build && tsc --project tsconfig.tests.json",
+    "typecheck": "tsc --build && tsc --project tsconfig.tests.json && tsc --project tools/data-pack/tsconfig.json",
     "test": "npm run test:scripts && npm run typecheck && npm run test:vitest --",
     "test:vitest": "vitest run --project=app --project=core",
     "test:changed": "node scripts/test-modes/changed.mjs",
@@ -51,6 +51,7 @@
     "check": "biome check --error-on-warnings .",
     "check:fix": "biome check --write .",
     "check:assets": "node scripts/check-repository-assets.mjs",
+    "check:data-pack": "node tools/data-pack/scripts/check-format.ts",
     "check:pack-maps": "node scripts/content/check-pack-maps.mjs",
     "check:translations": "npm run check:translations --workspace @open-northland/translation-tools",
     "brand": "npm run generate --workspace @open-northland/brand",
@@ -70,6 +71,7 @@
     "dev:reset": "scripts/dev/reset.sh",
     "shot": "npm run shot --workspace @open-northland/app --",
     "pipeline": "npm run start --workspace @open-northland/asset-pipeline --",
+    "pack": "node tools/data-pack/src/cli.ts",
     "import:cultures-localization": "npm run import:cultures-localization --workspace @open-northland/translation-tools --",
     "translations:skeleton": "npm run translations:skeleton --workspace @open-northland/translation-tools --",
     "translations:derive-cht": "npm run translations:derive-cht --workspace @open-northland/translation-tools --",
@@ -91,6 +93,7 @@
   },
   "allowScripts": {
     "electron-winstaller@5.4.0": true,
-    "esbuild@0.28.2": true
+    "esbuild@0.28.2": true,
+    "ffmpeg-ffprobe-static@6.1.2-rc.1": false
   }
 }

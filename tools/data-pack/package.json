@@ -1,0 +1,14 @@
+{
+  "name": "@open-northland/data-pack",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Builds the source data pack from the user's own games and mods and the descriptions in data-pack/",
+  "scripts": {
+    "typecheck": "tsc --project tsconfig.json"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "ffmpeg-ffprobe-static": "6.1.2-rc.1"
+  }
+}

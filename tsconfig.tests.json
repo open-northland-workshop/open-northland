@@ -18,5 +18,6 @@
     "packages/app/bench/**/*",
     "scripts/test-modes/shader-probe.ts",
     "tools/*/test-browser/**/*"
-  ]
+  ],
+  "exclude": ["tools/data-pack"]
 }

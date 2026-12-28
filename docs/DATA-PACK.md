@@ -1,7 +1,8 @@
 # Source data pack
 
 `data.zip` is a source archive, distinct from the generated runtime `content/` tree.
-[Development](DEVELOPMENT.md#local-game-content) owns download and local configuration.
+[Development](DEVELOPMENT.md#local-game-content) owns download and local configuration;
+[`data-pack/`](../data-pack/README.md) builds the archive from the user's own games and mods.
 The pack is published separately; neither it nor extracted or generated content belongs in Git.
 
 ```text
