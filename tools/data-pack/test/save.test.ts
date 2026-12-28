@@ -258,6 +258,7 @@ test('a changed frame becomes a patch of that library alone and comes back the s
     [statusOf(root).edited, lockChanges(readLock(root), plan(root, openSources(root)))],
     [[], []],
   );
+  assert.deepEqual(readLock(root), plan(root, openSources(root)).lock);
   const manifest = JSON.parse(readFileSync(join(root, 'data/manifest.json'), 'utf8'));
   assert.deepEqual(manifest, manifestOf(plan(root, openSources(root))).manifest);
   rmSync(join(root, 'data'), { recursive: true });

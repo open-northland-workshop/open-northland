@@ -18,6 +18,7 @@ import {
   type AssetObject,
   isLibrary,
   isPicture,
+  loadObject,
   loadObjects,
   MissingSource,
   type Output,
@@ -29,6 +30,7 @@ import {
 } from './objects.ts';
 import { makePagePatch, samePage } from './pages.ts';
 import { makePixelPatch, sameLibrary } from './pixels.ts';
+import { recipes } from './recipe.ts';
 import { isOwn, type Sources } from './sources.ts';
 import { findQuotes, makePatch } from './textpatch.ts';
 import { baseName, byText, safePath, sha256 } from './util.ts';
@@ -198,6 +200,7 @@ export function writeObject(
   return { id, steps: written };
 }
 
+/** Record what an object makes, once its files are written. */
 export function lockObject(root: string, id: string, outputs: readonly Output[]): void {
   const lock: Lock['objects'] = { ...readLock(root).objects };
   if (outputs.length)
@@ -207,6 +210,7 @@ export function lockObject(root: string, id: string, outputs: readonly Output[])
         sha256: sha256(file.read()),
         ...(file.madeFrom ? { madeFrom: file.madeFrom } : {}),
       })),
+      recipes(root)(loadObject(root, id)),
     );
   else delete lock[id];
   writeEntries(root, lock);

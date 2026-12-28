@@ -17,7 +17,8 @@
 - `.cache/` holds content of the sources: never commit or copy anything from it. A command may trust what is kept there
   only after it has compared all that it was made from; when unsure, make it anew. Before a release, and after a change of
   how things are kept, `npm run pack -- check --full` must pass.
-- After a change that is meant, run `npm run pack -- lock` and commit `pack.lock.json` with it.
+- After a change that is meant, also one of a program in `tools/data-pack/steps/` or of a `why` alone, run `npm run pack -- lock` and
+  commit `pack.lock.json` with it. Never write a recipe there by hand.
 - The pack's layout is a contract with the converter: change `docs/DATA-PACK.md` and both sides in one commit.
 - Own graphics (`.bmd`, `.pcx`) are the source `open-northland-assets`, a repository of its own. A change of one needs a
   commit there as well.

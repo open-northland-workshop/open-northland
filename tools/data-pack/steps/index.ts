@@ -1,6 +1,7 @@
 /**
  * Programs a `run` step may name. The same files and options give the same bytes on every machine, but for the
- * `encoders`, whose bytes depend on the system.
+ * `encoders`, whose bytes depend on the system. A program is the file of its name. The recipes in `pack.lock.json` know it by
+ * that file and its imports, not by this one, so what is written here must only pass things on.
  */
 import { campaignPictures } from './campaign-pictures.ts';
 import { cultures1Sprites } from './cultures1-sprites.ts';

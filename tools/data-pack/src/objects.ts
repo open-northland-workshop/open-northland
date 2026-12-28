@@ -165,6 +165,16 @@ export function parseObject(id: string, value: unknown): AssetObject {
   return { id, steps: steps as Step[] };
 }
 
+export function loadObject(root: string, id: string): AssetObject {
+  let value: unknown;
+  try {
+    value = JSON.parse(readFileSync(join(root, 'assets', `${id}.json`), 'utf8'));
+  } catch (error) {
+    throw new Error(`${id}: ${(error as Error).message}`);
+  }
+  return parseObject(id, value);
+}
+
 export function loadObjects(root: string): AssetObject[] {
   const assets = join(root, 'assets');
   const out: AssetObject[] = [];
@@ -172,16 +182,7 @@ export function loadObjects(root: string): AssetObject[] {
     for (const entry of readdirSync(join(assets, prefix), { withFileTypes: true })) {
       const path = prefix + entry.name;
       if (entry.isDirectory()) walk(`${path}/`);
-      else if (entry.name.endsWith('.json')) {
-        const id = path.slice(0, -5);
-        let value: unknown;
-        try {
-          value = JSON.parse(readFileSync(join(assets, path), 'utf8'));
-        } catch (error) {
-          throw new Error(`${id}: ${(error as Error).message}`);
-        }
-        out.push(parseObject(id, value));
-      }
+      else if (entry.name.endsWith('.json')) out.push(loadObject(root, path.slice(0, -5)));
     }
   };
   if (existsSync(assets)) walk('');

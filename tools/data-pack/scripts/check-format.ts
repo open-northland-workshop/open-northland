@@ -2,6 +2,7 @@
 import { existsSync, readdirSync, readFileSync } from 'node:fs';
 import { join, posix, resolve } from 'node:path';
 import { type AssetObject, parseObject } from '../src/objects.ts';
+import { RECIPE, recipes } from '../src/recipe.ts';
 import { OWN } from '../src/sources.ts';
 import { safePath } from '../src/util.ts';
 
@@ -68,6 +69,9 @@ export function formatErrors(root: string): string[] {
   /** Files beside the object files that no step has named yet. */
   const unused = new Set(assets.filter((path) => !path.endsWith('.json')));
   const patchFiles = new Set(unused);
+  const recipeOf = recipes(root);
+  /** Of the objects without an error of their own. */
+  const made = new Map<string, string | undefined>();
   const checkSteps = (label: string, { id, steps }: AssetObject) => {
     for (const [i, step] of steps.entries()) {
       const where = `${label}: step ${i + 1}`;
@@ -97,7 +101,14 @@ export function formatErrors(root: string): string[] {
     const value = json(label);
     if (value === undefined) continue;
     const object = attempt('assets', () => parseObject(id, value));
-    if (object) checkSteps(label, object);
+    if (!object) continue;
+    const before = errors.length;
+    checkSteps(label, object);
+    if (errors.length === before)
+      made.set(
+        id,
+        attempt(label, () => recipeOf(object)),
+      );
   }
   for (const path of unused) errors.push(`assets/${path}: no object names this file`);
 
@@ -106,8 +117,15 @@ export function formatErrors(root: string): string[] {
   if (!isRecord(lock) || !isRecord(lock.objects)) return [...errors, 'pack.lock.json: expected objects'];
   for (const [id, entry] of Object.entries(lock.objects)) {
     if (!ids.has(id)) errors.push(`pack.lock.json: ${id} has no object file`);
-    if (!isRecord(entry) || !Number.isInteger(entry.files) || !SUM.test(String(entry.sha256)))
+    if (!isRecord(entry) || !Number.isInteger(entry.files) || !SUM.test(String(entry.sha256))) {
       errors.push(`pack.lock.json: ${id} needs files and sha256`);
+      continue;
+    }
+    const recipe = made.get(id);
+    if (recipe === undefined || entry.recipe === recipe) continue;
+    errors.push(
+      `pack.lock.json: ${id} ${RECIPE.test(String(entry.recipe)) ? `has the recipe ${entry.recipe}, but the repository gives ${recipe}` : 'needs a recipe'}; run \`npm run pack -- lock\``,
+    );
   }
   for (const id of ids)
     if (!Object.hasOwn(lock.objects, id)) errors.push(`pack.lock.json: ${id} is not recorded`);

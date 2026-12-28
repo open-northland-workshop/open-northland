@@ -6,6 +6,7 @@ import { completeCampaign } from './campaigns.ts';
 import { FOREIGN, findForeign } from './foreign.ts';
 import { type Changes, loadObjects, MissingSource, noChanges } from './objects.ts';
 import { findPixelQuotes } from './pixels.ts';
+import { recipes } from './recipe.ts';
 import { Records } from './records.ts';
 import { searched } from './searches.ts';
 import { isOwn, ownName, type Sources } from './sources.ts';
@@ -22,8 +23,10 @@ export interface PackedFile {
   read(): Buffer;
 }
 export interface Lock {
-  /** Object id to the number of its files and one checksum over their paths and checksums. */
-  readonly objects: Record<string, { files: number; sha256: string }>;
+  /**
+   * Object id to the number of its files, one checksum over their paths and checksums, and the `recipe` that made them.
+   */
+  readonly objects: Record<string, { files: number; sha256: string; recipe: string }>;
 }
 export interface Plan {
   readonly files: PackedFile[];
@@ -54,9 +57,11 @@ export const digest = (files: readonly { path: string; sha256: string }[]): stri
 type LockEntry = Lock['objects'][string];
 export const lockEntry = (
   files: readonly { path: string; sha256: string; madeFrom?: string }[],
+  recipe: string,
 ): LockEntry => ({
   files: files.length,
   sha256: digest(files.map(({ path, sha256, madeFrom }) => ({ path, sha256: madeFrom ?? sha256 }))),
+  recipe,
 });
 
 export function plan(root: string, sources: Sources): Plan {
@@ -66,6 +71,7 @@ export function plan(root: string, sources: Sources): Plan {
   const changes = noChanges();
   const owner = new Map<string, string>();
   const records = new Records(root, sources);
+  const recipeOf = recipes(root);
   for (const object of loadObjects(root)) {
     let mine: PackedFile[];
     try {
@@ -83,7 +89,7 @@ export function plan(root: string, sources: Sources): Plan {
       if (other) throw new Error(`${object.id} and ${other} both write ${path}`);
       owner.set(path.toLowerCase(), object.id);
     }
-    objects[object.id] = lockEntry(mine);
+    objects[object.id] = lockEntry(mine, recipeOf(object));
     files.push(...mine);
   }
   records.keep();
@@ -95,7 +101,10 @@ export const lockPath = (root: string): string => join(root, 'pack.lock.json');
 export const readLock = (root: string): Lock =>
   existsSync(lockPath(root)) ? (JSON.parse(readFileSync(lockPath(root), 'utf8')) as Lock) : { objects: {} };
 
-/** Objects whose result is not what the lock recorded. Skipped objects keep their record. */
+/**
+ * Objects whose result is not what the lock recorded. Skipped objects keep their record. A recipe alone counts for
+ * nothing here; `scripts/check-format.ts` looks at it.
+ */
 export function lockChanges(old: Lock, { lock, skipped }: Plan): string[] {
   const absent = new Set(skipped.map(({ id }) => id));
   const out: string[] = [];

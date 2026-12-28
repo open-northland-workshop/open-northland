@@ -99,6 +99,7 @@ function workspace() {
       assert.deepEqual({ edited, added, missing }, { edited: [], added: [], missing: [] });
       const result = plan(root, openSources(root));
       assert.deepEqual(lockChanges(readLock(root), result), []);
+      assert.deepEqual(readLock(root), result.lock);
       assert.deepEqual(
         JSON.parse(readFileSync(join(root, 'data/manifest.json'), 'utf8')),
         manifestOf(result).manifest,

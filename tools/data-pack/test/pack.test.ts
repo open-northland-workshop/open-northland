@@ -155,12 +155,17 @@ test('a missing source leaves its objects out and keeps their lock', () => {
     'base/a': [{ take: 'readme.txt', from: 'game' }],
     'base/b': [{ take: 'y', from: 'other' }],
   });
-  put(root, { 'pack.lock.json': JSON.stringify({ objects: { 'base/b': { files: 1, sha256: 'old' } } }) });
+  put(root, {
+    'pack.lock.json': JSON.stringify({ objects: { 'base/b': { files: 1, sha256: 'old', recipe: 'old' } } }),
+  });
   const result = plan(root, openSources(root));
   assert.deepEqual(result.skipped, [{ id: 'base/b', source: 'other' }]);
   assert.deepEqual(lockChanges(readLock(root), result), ['new: base/a']);
   writeLock(root, result);
   assert.deepEqual(Object.keys(readLock(root).objects), ['base/a', 'base/b']);
+  // Its recipe stays the old one too: nobody has seen what the new one makes.
+  assert.deepEqual(readLock(root).objects['base/b'], { files: 1, sha256: 'old', recipe: 'old' });
+  assert.equal(readLock(root).objects['base/a']?.recipe, result.lock.objects['base/a']?.recipe);
   assert.deepEqual(lockChanges(readLock(root), result), []);
 });
 

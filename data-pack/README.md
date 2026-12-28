@@ -32,7 +32,7 @@ file that never changes, `open-northland-source.txt`, identifies it.
 | --- | --- |
 | `sources` | list the known sources and which are here |
 | `check [--full]` | resolve every object, compare with `pack.lock.json`, look for original content; `--full` uses nothing kept from before |
-| `lock` | record the current results in `pack.lock.json` |
+| `lock` | record the current results and recipes in `pack.lock.json` |
 | `build [--zip] [--full]` | write `data/`, and `dist/data.zip`; `--full` makes everything anew |
 | `status` | list what was changed by hand in `data/` since the last build |
 | `save [file...] [--why "reason"]` | turn changed files, or all of them, into patches of their objects |
@@ -98,6 +98,21 @@ Files are named by their path in the pack, with or without `data/`.
 
 Both bring `pack.lock.json` and the manifest in `data/` up to date.
 
+## Recipes
+
+`recipe` in `pack.lock.json` is a short checksum (16 hex digits) of what this repository tells about making the object: its
+steps, its patch files, and the programs its `run` steps name with all files those import. It needs no source and is the
+same on Windows and Linux: line ends and the layout of the JSON do not count. `lock`, `save`, `add` and `remove` write it together
+with the checksum of the result.
+
+`npm run check:data-pack`, which CI runs, fails and names the object when its recipe is not that of the repository. So whoever
+changes an object, a patch or a program also builds the object and records what came out: run `npm run pack -- lock`. That holds for
+a change that leaves the result as it was, such as another `why`; `check` and `build` compare only results and say nothing
+of it. `lock` leaves the record of a skipped object alone, its recipe included, so someone who has the source must run it.
+
+A recipe does not tell all: the content of the sources, `sources/open-northland/` included, and the code in
+`tools/data-pack/src/` that no program imports are not part of it. The same recipe is therefore no proof of the same result.
+
 ## Layout
 
 | Path | Holds |
@@ -106,7 +121,7 @@ Both bring `pack.lock.json` and the manifest in `data/` up to date.
 | `sources/open-northland/` | the project's own work, a source like any other; its graphics are in `open-northland-assets` |
 | `../tools/data-pack/` | the program: `src/`, the programs `run` steps name in `steps/`, and `scripts/check-format.ts` |
 | `assets/` | one JSON file per object, in the folder its files have in the pack |
-| `pack.lock.json` | file count and one checksum per object |
+| `pack.lock.json` | per object the file count, one checksum of its files and its recipe |
 | `data/`, `dist/`, `work/`, `.cache/` | results, ignored by Git; `data.state.json` records what was built |
 
 ## Object files
