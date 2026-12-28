@@ -30,7 +30,7 @@
     {
       "frames": "cr_hum_head_34_variant240.bmd",
       "take": "sprites/frank/cr_hum_head_34_variant240.bmd",
-      "from": "open-northland",
+      "from": "open-northland-assets",
       "map": [
         "1764-1931 = 0-167",
         "1950-1974 = 168-192",

@@ -230,6 +230,38 @@ test('nothing that is there is written over', () => {
   assert.equal(existsSync(join(w.root, 'assets/base/owl.json')), false);
 });
 
+test('own graphics are added, changed and removed in their own source', () => {
+  const w = workspace();
+  const mine = writeBmd(library(picture(12, 12)));
+  const known = JSON.parse(readFileSync(join(w.root, 'sources.json'), 'utf8')) as object[];
+  const art = {
+    id: 'open-northland-assets',
+    title: 'Art',
+    identify: { path: 'id.txt', sha256: sha256('art') },
+  };
+  w.put('sources.json', JSON.stringify([...known, art]));
+  writeFileSync(w.path('bobs/owl.bmd'), mine);
+  assert.throws(() => w.add('bobs/owl.bmd', { own: true }), /open-northland-assets is not here/);
+
+  w.put('away/id.txt', 'art');
+  w.put('sources.local.json', JSON.stringify({ [art.id]: 'away' }));
+  w.add('bobs/owl.bmd', { own: true });
+  const kept = join(w.root, 'away/base/bobs/owl.bmd');
+  assert.deepEqual(readFileSync(kept), mine);
+  assert.equal(existsSync(join(w.root, 'sources/open-northland/base/bobs/owl.bmd')), false);
+  w.settled();
+
+  const next = writeBmd(library(picture(12, 12)));
+  writeFileSync(w.path('bobs/owl.bmd'), next);
+  save(w.root, openSources(w.root), []);
+  assert.deepEqual(readFileSync(kept), next);
+  w.settled();
+
+  w.remove('bobs/owl.bmd', { own: true });
+  assert.equal(existsSync(kept), false);
+  w.settled();
+});
+
 test('a removed library goes with its shadow, patches and object', () => {
   const w = workspace();
   const lines = Array.from({ length: 101 }, (_, i) => `@ 0  ${30 + i},0: 7`);

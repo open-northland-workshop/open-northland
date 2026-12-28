@@ -19,7 +19,7 @@
   how things are kept, `npm run pack -- check --full` must pass.
 - After a change that is meant, run `npm run pack -- lock` and commit `pack.lock.json` with it.
 - The pack's layout is a contract with the converter: change `docs/DATA-PACK.md` and both sides in one commit.
-- Own graphics (`.bmd`, `.pcx`) stay out of Git, which ignores them here. Tell the user when a change adds or edits one,
-  because a commit does not carry it.
+- Own graphics (`.bmd`, `.pcx`) are the source `open-northland-assets`, a repository of its own. A change of one needs a
+  commit there as well.
 - `npm run check:data-pack` checks the JSON files and what they name. CI runs it; it has no sources, so it does not replace
   `npm run pack -- check`. Tests use made-up data only.

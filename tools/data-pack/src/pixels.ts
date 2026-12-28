@@ -15,7 +15,7 @@ import { readPcx } from '../steps/pcx.ts';
 import { type Bob, bobOf, EMPTY, type Library, MASK, PAIR, pictureOf } from './bmd.ts';
 import { sameBob } from './frames.ts';
 import { type Edit, isPacked, packEdits, unpackEdits } from './packed.ts';
-import { OWN, type Sources } from './sources.ts';
+import { isOwn, type Sources } from './sources.ts';
 
 /** A line starts at a column of ten bits. */
 const MAX_SIDE = 1024;
@@ -471,7 +471,7 @@ export function findPixelQuotes(patches: readonly PixelPatch[], sources: Sources
   const seen = new Set<string>();
   const best = new Map<string, PixelQuote>();
   for (const [id, source] of sources.open) {
-    if (id === OWN) continue;
+    if (isOwn(id)) continue;
     for (const entry of source.entries) {
       const page = /\.pcx$/i.test(entry.path);
       if (!page && !/\.bmd$/i.test(entry.path)) continue;

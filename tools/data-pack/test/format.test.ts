@@ -24,9 +24,15 @@ test('a sound repository has no format errors', () => {
   assert.deepEqual(errorsWith({}), []);
 });
 
-test('own graphics, which Git does not hold, may be away', () => {
+test('own graphics lie elsewhere', () => {
   assert.deepEqual(
-    errorsWith({ 'assets/base/hut.json': object({ take: 'art/none.bmd', from: 'open-northland' }) }),
+    errorsWith({
+      'sources.json': JSON.stringify([
+        { id: 'game', title: 'Game', identify: { path: 'a.lib', sha256: SUM } },
+        { id: 'open-northland-assets', title: 'Art', identify: { path: 'a.txt', sha256: SUM } },
+      ]),
+      'assets/base/hut.json': object({ take: 'art/none.bmd', from: 'open-northland-assets' }),
+    }),
     [],
   );
 });

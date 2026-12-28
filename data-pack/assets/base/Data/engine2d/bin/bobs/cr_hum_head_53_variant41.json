@@ -20,7 +20,7 @@
     {
       "frames": "cr_hum_head_53_variant41.bmd",
       "take": "sprites/byzantine/cr_hum_head_53_variant41.bmd",
-      "from": "open-northland",
+      "from": "open-northland-assets",
       "map": [
         "1452-1453 = 0-1",
         "1457 = 2",

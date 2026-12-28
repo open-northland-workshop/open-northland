@@ -5,12 +5,12 @@
         "christmas/ls_xmas_deer.bmd",
         "christmas/ls_xmas_deer_s.bmd"
       ],
-      "from": "open-northland",
+      "from": "open-northland-assets",
       "to": "bobs/"
     },
     {
       "take": "christmas/xmas_deer.pcx",
-      "from": "open-northland",
+      "from": "open-northland-assets",
       "to": "palettes/landscapes/"
     }
   ]

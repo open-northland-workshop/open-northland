@@ -8,7 +8,7 @@
     {
       "frames": "cr_hum_head_42_variant34.bmd",
       "take": "sprites/saracen/cr_hum_head_42_variant34.bmd",
-      "from": "open-northland",
+      "from": "open-northland-assets",
       "map": [
         "3098-3136 = 0-38",
         "3194-3232 = 39-77"

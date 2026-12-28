@@ -27,7 +27,7 @@ import {
   resolveObject,
   type Step,
 } from './objects.ts';
-import { OWN, type Sources } from './sources.ts';
+import { isOwn, OWN, ownName, type Sources } from './sources.ts';
 import { baseName, sha256 } from './util.ts';
 import { DATA, statusOf, writeData } from './workdir.ts';
 
@@ -98,14 +98,13 @@ export function save(
       throw new Error(
         `${object.id} changed since the last build; keep a copy of the file, \`restore\` it and build, then make the change again`,
       );
-    if (output.origin.startsWith(`${OWN}:`) && !output.changed) {
+    if (isOwn(output.origin.split(':', 1)[0] ?? '') && !output.changed) {
       const others = owners.sharing(output.origin, path);
       if (!others.length) {
-        const own = output.origin.slice(OWN.length + 1);
-        writeFileSync(join(root, 'sources', OWN, own), data);
+        writeFileSync(sources.ownFile(output.origin), data);
         sources.reopenOwn();
         finish(object, path);
-        return { path, result: `written to sources/${OWN}/${own}`, notes: [] };
+        return { path, result: `written to ${ownName(output.origin)}`, notes: [] };
       }
       if (!isPicture(path) && !TEXT.test(path))
         throw new Error(

@@ -19,8 +19,8 @@ A copy elsewhere is named in `sources.local.json`, which Git ignores:
 ```
 
 The project's own graphics are in formats of the games (`.bmd`, `.pcx`), which this repository does not accept. They are
-not in Git: copy their folders, `sprites/` and `christmas/`, into `sources/open-northland/`. Git ignores them there, so a
-new or changed one has to be passed on by other means.
+the source `open-northland-assets`, a repository of its own. The tool treats it as the project's own work, as it does
+`sources/open-northland/`, and writes new and changed graphics there; commit them in that repository.
 
 A source folder may be a Git clone; its `.git` is not read. `open-northland-restricted-assets` is such a repository, a
 private one, for work whose rights are not settled or not only the project's. Do not add it as a submodule. A small
@@ -82,7 +82,7 @@ second change joins the first patch of the file when both have the same `why`, o
 Files are named by their path in the pack, with or without `data/`.
 
 - `add <file> --own` states that all of the file is the project's own work. It is copied to
-  `sources/open-northland/`, at its path in the pack, and gets an object file. A file that equals one of a source, or
+  `sources/open-northland/`, a graphic to `open-northland-assets`, at its path in the pack, and gets an object file. A file that equals one of a source, or
   repeats its pixels or its text, is refused. The search sees only sources that are here, and only samples a large library.
 - `add <file> --like <file of the pack>` copies the steps that make the other file, its patches included. Later changes of
   that file do not reach the variant. If the new file is in `data/` already, its difference becomes a patch; if not,
@@ -91,7 +91,7 @@ Files are named by their path in the pack, with or without `data/`.
 - `add` writes over nothing. If the object file of that name is there but does not make the file, the new steps are
   added to it.
 - `remove <file>` drops the file's steps, and the object file with its patch files when nothing is left. A file of a
-  `folder/**` goes to `except`. A file in `sources/open-northland/` is deleted only with `--own`, and only if no other
+  `folder/**` goes to `except`. A file of the project's own is deleted only with `--own`, and only if no other
   step uses it.
 - The game shows a graphic only when a rule file (`.ini` or `.cif`) names it. Neither command edits rule files; `remove`
   lists those that still name the file.
@@ -103,7 +103,7 @@ Both bring `pack.lock.json` and the manifest in `data/` up to date.
 | Path | Holds |
 | --- | --- |
 | `sources.json` | the known sources and the file that identifies each edition |
-| `sources/open-northland/` | the project's own work, a source like any other; its texts are in Git, its graphics are not |
+| `sources/open-northland/` | the project's own work, a source like any other; its graphics are in `open-northland-assets` |
 | `../tools/data-pack/` | the program: `src/`, the programs `run` steps name in `steps/`, and `scripts/check-format.ts` |
 | `assets/` | one JSON file per object, in the folder its files have in the pack |
 | `pack.lock.json` | file count and one checksum per object |

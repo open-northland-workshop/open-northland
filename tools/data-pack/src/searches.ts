@@ -1,7 +1,7 @@
 /** What `check` searched the sources for, kept for patches and sources that are as they were. */
 import { join } from 'node:path';
 import { allCode, recall, store } from './cache.ts';
-import { OWN, type Sources } from './sources.ts';
+import { isOwn, type Sources } from './sources.ts';
 import { sha256 } from './util.ts';
 
 /**
@@ -18,7 +18,7 @@ export function searched<T extends { readonly file: string }, R extends { readon
 ): R[] {
   const texts: string[] = [];
   for (const [id, source] of sources.open)
-    if (id !== OWN)
+    if (!isOwn(id))
       for (const entry of source.entries)
         if (kind.test(entry.path)) texts.push(`${id}\0${entry.path}\0${entry.measure().sha256}\n`);
   const key = sha256(`${allCode()}\n${texts.join('')}`);

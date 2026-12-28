@@ -29,7 +29,7 @@ import {
 } from './objects.ts';
 import { makePagePatch, samePage } from './pages.ts';
 import { makePixelPatch, sameLibrary } from './pixels.ts';
-import { OWN, type Sources } from './sources.ts';
+import { isOwn, type Sources } from './sources.ts';
 import { findQuotes, makePatch } from './textpatch.ts';
 import { baseName, byText, safePath, sha256 } from './util.ts';
 import { DATA, type Known, type State, type Status, writeData, writeState } from './workdir.ts';
@@ -89,12 +89,12 @@ export class Owners {
   }
   /** Other objects that take the same file of the project's own work. */
   sharing(origin: string, path: string): string[] {
-    const own = origin.slice(OWN.length + 1).toLowerCase();
+    const own = origin.toLowerCase();
     return this.objects
       .filter(({ id, steps }) => {
         const takes = steps
-          .filter((step) => 'take' in step && step.from === OWN)
-          .flatMap((step) => ('take' in step ? (step.take ?? []) : []));
+          .flatMap((step) => ('take' in step && step.from && isOwn(step.from) ? [step] : []))
+          .flatMap((step) => [step.take ?? []].flat().map((take) => `${step.from}:${take}`));
         if (
           !takes.some((take) =>
             take.endsWith('/**')

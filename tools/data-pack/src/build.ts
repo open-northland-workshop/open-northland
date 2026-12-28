@@ -8,7 +8,7 @@ import { type Changes, loadObjects, MissingSource, noChanges } from './objects.t
 import { findPixelQuotes } from './pixels.ts';
 import { Records } from './records.ts';
 import { searched } from './searches.ts';
-import { OWN, type Sources } from './sources.ts';
+import { isOwn, ownName, type Sources } from './sources.ts';
 import { byText, sha256 } from './util.ts';
 import { writeFiles } from './workdir.ts';
 
@@ -137,16 +137,19 @@ export function findLeaks(
       `${file}: frame ${frame} has ${Math.round(share * 100)}% of the pixels of the frame it replaces`,
     );
   const own = new Map<string, string>();
-  for (const entry of sources.open.get(OWN)?.entries ?? []) {
-    const { size, sha256: sum } = entry.measure();
-    if (size) own.set(sum, entry.path);
+  for (const [id, source] of sources.open) {
+    if (!isOwn(id)) continue;
+    for (const entry of source.entries) {
+      const { size, sha256: sum } = entry.measure();
+      if (size) own.set(sum, `${id}:${entry.path}`);
+    }
   }
   for (const [id, source] of sources.open) {
-    if (id === OWN || !own.size) continue;
+    if (isOwn(id) || !own.size) continue;
     for (const entry of source.entries) {
       const sum = entry.measure().sha256;
-      const path = own.get(sum);
-      if (path) errors.push(`sources/${OWN}/${path} is ${id}:${entry.path}`);
+      const mine = own.get(sum);
+      if (mine) errors.push(`${ownName(mine)} is ${id}:${entry.path}`);
       own.delete(sum);
     }
   }

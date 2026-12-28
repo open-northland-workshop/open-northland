@@ -8,7 +8,7 @@
     {
       "frames": "cr_hum_body_52_variant35.bmd",
       "take": "sprites/byzantine/cr_hum_body_52_variant35.bmd",
-      "from": "open-northland",
+      "from": "open-northland-assets",
       "map": [
         "0-149 = 0-149",
         "219 = 150",

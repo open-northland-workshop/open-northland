@@ -35,7 +35,7 @@
     {
       "frames": "cr_hum_head_54_variant40.bmd",
       "take": "sprites/byzantine/cr_hum_head_54_variant40.bmd",
-      "from": "open-northland",
+      "from": "open-northland-assets",
       "map": [
         "1289 = 0",
         "1296 = 1",

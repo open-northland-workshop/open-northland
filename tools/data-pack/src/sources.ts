@@ -1,9 +1,14 @@
-/** Sources: the games and mods each user supplies, and `open-northland`, the project's own work. */
+/** Sources: the games and mods each user supplies, and the project's own work: `open-northland` and its graphics. */
 import { existsSync, readFileSync } from 'node:fs';
 import { join, resolve } from 'node:path';
 import { type Entry, Place } from './listing.ts';
 
 export const OWN = 'open-northland';
+/** The project's own graphics, kept in a repository of their own. */
+export const ART = 'open-northland-assets';
+export const isOwn = (id: string): boolean => id === OWN || id === ART;
+/** The path in the workspace that names a file of our own, for messages. */
+export const ownName = (origin: string): string => `sources/${origin.replace(':', '/')}`;
 
 /** What an object needs of the sources. */
 export interface Opened {
@@ -91,6 +96,8 @@ export class Sources {
   /** Why a known source is not open. */
   readonly missing = new Map<string, string>();
   private readonly places = new Map<string, Place>();
+  /** Where the project's own work lies. */
+  private readonly homes = new Map<string, string>();
   private readonly local: Record<string, string | { partial: string[] }>;
 
   constructor(root: string, fresh = false) {
@@ -112,7 +119,20 @@ export class Sources {
 
   /** Look again after a file of the project's own work came, went or changed. */
   reopenOwn(): void {
-    this.open.set(OWN, makeSource(OWN, this.filesAt(join(this.root, 'sources', OWN))));
+    this.homes.set(OWN, join(this.root, 'sources', OWN));
+    for (const [id, home] of this.homes) this.open.set(id, makeSource(id, this.filesAt(home)));
+  }
+  /** The source a new file of our own goes to. */
+  ownFor(path: string): string {
+    return /\.(bmd|pcx)$/i.test(path) && this.known.some(({ id }) => id === ART) ? ART : OWN;
+  }
+  /** Where `<source>:<path>`, a file of our own, lies on disk. */
+  ownFile(origin: string): string {
+    const at = origin.indexOf(':');
+    const id = origin.slice(0, at);
+    const home = this.homes.get(id);
+    if (!home) throw new Error(`the source ${id} is not here, or is not a folder`);
+    return join(home, origin.slice(at + 1));
   }
   /** Keep the lists of files and their sums for the next run. */
   keep(): void {
@@ -151,6 +171,7 @@ export class Sources {
     if (!found) return `${place} has no ${info.identify.path}`;
     if (found.measure().sha256 !== info.identify.sha256)
       return `${place} is another edition than ${info.title}`;
+    if (isOwn(info.id) && !this.places.get(place)?.zip) this.homes.set(info.id, place);
     return makeSource(info.id, files);
   }
 }

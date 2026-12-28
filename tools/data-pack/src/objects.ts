@@ -10,7 +10,7 @@ import { type Added, addedBy } from './foreign.ts';
 import { moveFrames, repeatedFrames } from './frames.ts';
 import { applyPagePatch, spellOutPage } from './pages.ts';
 import { applyPixelPatch, type PixelPatch, spellOut } from './pixels.ts';
-import { type Opened, OWN } from './sources.ts';
+import { isOwn, type Opened } from './sources.ts';
 import { applyPatch, findQuotes } from './textpatch.ts';
 import { baseName, byText, safePath, sha256 } from './util.ts';
 
@@ -323,7 +323,7 @@ export function resolveObject(
       try {
         const old = readBmd(before.read());
         const next = moveFrames(old, other && readBmd(other.read()), step.map);
-        if (step.from === OWN)
+        if (step.from && isOwn(step.from))
           changes?.repeats.push(...repeatedFrames(old, next).map((frame) => ({ file: path, ...frame })));
         result = writeBmd(next);
       } catch (error) {

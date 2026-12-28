@@ -5,8 +5,6 @@ import { type AssetObject, parseObject } from '../src/objects.ts';
 import { OWN } from '../src/sources.ts';
 import { safePath } from '../src/util.ts';
 
-/** Own graphics are in formats of the games, which Git ignores here, so a checkout may lack them. */
-const UNTRACKED = /\.(bmd|pcx)$/i;
 const SUM = /^[0-9a-f]{64}$/;
 const isRecord = (value: unknown): value is Record<string, unknown> =>
   typeof value === 'object' && value !== null && !Array.isArray(value);
@@ -86,7 +84,7 @@ export function formatErrors(root: string): string[] {
       if (!known.has(step.from)) errors.push(`${where}: unknown source ${step.from}`);
       for (const take of typeof step.take === 'string' ? [step.take] : (step.take ?? [])) {
         const path = attempt(where, () => safePath(take));
-        if (path !== undefined && step.from === OWN && !UNTRACKED.test(path) && !inOwn(path))
+        if (path !== undefined && step.from === OWN && !inOwn(path))
           errors.push(`${where}: ${OWN} has no ${take}`);
       }
     }

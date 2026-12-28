@@ -30,7 +30,7 @@
     {
       "frames": "cr_hum_head_31_variant230.bmd",
       "take": "sprites/frank/cr_hum_head_31_variant230.bmd",
-      "from": "open-northland",
+      "from": "open-northland-assets",
       "map": [
         "151 = 0",
         "165 = 1",

@@ -5,12 +5,12 @@
         "christmas/ls_xmas_snowman_helmet.bmd",
         "christmas/ls_xmas_snowman_helmet_s.bmd"
       ],
-      "from": "open-northland",
+      "from": "open-northland-assets",
       "to": "bobs/"
     },
     {
       "take": "christmas/xmas_snowman_helmet.pcx",
-      "from": "open-northland",
+      "from": "open-northland-assets",
       "to": "palettes/landscapes/"
     }
   ]

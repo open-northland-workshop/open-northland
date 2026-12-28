@@ -1,7 +1,7 @@
 /** Look for the text of any source inside what patches add, whichever source the patch is made on. */
 import { cifToText } from './cif.ts';
 import { type Encoding, encode } from './encoding.ts';
-import { OWN, type Sources } from './sources.ts';
+import { isOwn, type Sources } from './sources.ts';
 import { addedText } from './textpatch.ts';
 
 /** This many consecutive words are no chance, once at least half are more than a number or a short word. */
@@ -49,7 +49,7 @@ export function findForeign(added: readonly Added[], sources: Sources): Foreign[
   // The same file in another edition holds nothing new: a run found once is not looked for again.
   const seen = new Set<string>();
   for (const [id, source] of sources.open) {
-    if (id === OWN) continue;
+    if (isOwn(id)) continue;
     for (const entry of source.entries) {
       if (!FOREIGN.test(entry.path)) continue;
       const sum = `${entry.measure().sha256} ${/\.cif$/i.test(entry.path)}`;

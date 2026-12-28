@@ -31,7 +31,7 @@ import {
   type Step,
 } from './objects.ts';
 import { findPixelQuotes, pixelsOf } from './pixels.ts';
-import { OWN, type Sources } from './sources.ts';
+import { isOwn, ownName, type Sources } from './sources.ts';
 import { baseName, sha256 } from './util.ts';
 import { DATA, type Status, statusOf } from './workdir.ts';
 
@@ -98,7 +98,7 @@ const RUNS = 300_000;
 export function notOwn(path: string, data: Buffer, sources: Sources): string | undefined {
   const sum = sha256(data);
   for (const [id, source] of sources.open)
-    if (id !== OWN)
+    if (!isOwn(id))
       for (const entry of source.entries)
         if (data.length && entry.measure().sha256 === sum) return `it is ${id}:${entry.path}`;
   if (isPicture(path)) {
@@ -167,7 +167,7 @@ export function add(
   if (!like && !own)
     throw new Error(
       `${path}: say where it comes from\n` +
-        '  --own           all of it is our own work; it goes to the public sources/open-northland/\n' +
+        '  --own           all of it is our own work; it goes to sources/open-northland/, a graphic to open-northland-assets\n' +
         '  --like <file>   it is made from a file of the pack; only the difference is kept\n' +
         '  the private source open-northland-restricted-assets, with an object written by hand, when neither is sure',
     );
@@ -183,6 +183,8 @@ export function add(
   const steps: Step[] = [...(object?.steps ?? [])];
   const files = [path];
   let written: string | undefined;
+  const home = sources.ownFor(path);
+  const origin = `${home}:${path}`;
 
   if (like) {
     const pattern = builtPath(status, packPath(root, like));
@@ -231,13 +233,17 @@ export function add(
       notes.push('there is no difference yet for --why to explain; give it with `save`');
   } else {
     const data = readFileSync(join(root, DATA, path));
-    written = join(root, 'sources', OWN, path);
-    if (existsSync(written)) throw new Error(`sources/${OWN}/${path} is there already`);
+    written = sources.ownFile(origin);
+    if (existsSync(written)) throw new Error(`${ownName(origin)} is there already`);
     const reason = notOwn(path, data, sources);
     if (reason)
       throw new Error(`${path} is not all our own work: ${reason}; use --like, or a private source`);
     const local = localOf(path);
-    steps.push({ take: path, from: OWN, ...(local.includes('/') ? { to: `${posix.dirname(local)}/` } : {}) });
+    steps.push({
+      take: path,
+      from: home,
+      ...(local.includes('/') ? { to: `${posix.dirname(local)}/` } : {}),
+    });
     if (why) notes.push('a file of our own has no patch to hold the reason; give it in the commit');
     const dark = shadowOf(path);
     const waiting = dark && there(dark);
@@ -271,6 +277,6 @@ export function add(
     if (written && !done) rmSync(written, { force: true });
     throw error;
   }
-  if (written) notes.unshift(`kept in sources/${OWN}/${path}`);
+  if (written) notes.unshift(`kept in ${ownName(origin)}`);
   return { files, notes: [`made by assets/${folder}/${baseName(id)}.json`, ...notes] };
 }

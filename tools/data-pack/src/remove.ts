@@ -13,7 +13,7 @@ import {
   writeObject,
 } from './changes.ts';
 import { type AssetObject, openText, resolveObject, type Step } from './objects.ts';
-import { OWN, type Sources } from './sources.ts';
+import { isOwn, ownName, type Sources } from './sources.ts';
 import { baseName, sha256 } from './util.ts';
 import { DATA, type Status, statusOf } from './workdir.ts';
 
@@ -26,12 +26,11 @@ export interface Removed {
 
 const covers = (take: string, path: string): boolean =>
   take.endsWith('/**') ? path.toLowerCase().startsWith(take.slice(0, -2).toLowerCase()) : same(take, path);
+/** What a step takes of our own work, each as `<source>:<path>`. */
 const takesOf = (step: Step): readonly string[] =>
-  !('take' in step) || step.take === undefined || !('from' in step) || step.from !== OWN
+  !('take' in step) || step.take === undefined || step.from === undefined || !isOwn(step.from)
     ? []
-    : typeof step.take === 'string'
-      ? [step.take]
-      : step.take;
+    : [step.take].flat().map((take) => `${step.from}:${take}`);
 
 /** The object's steps without those that make the removed files, and the files of our own work these took. */
 function without(
@@ -72,7 +71,7 @@ function without(
       return [{ ...step, except: [...(step.except ?? []), ...names] }];
     }
     const origins = gone.map(({ origin }) => origin.slice(step.from.length + 1));
-    if (step.from === OWN) for (const origin of origins) own.add(origin);
+    if (isOwn(step.from)) for (const { origin } of gone) own.add(origin);
     if (all) return [];
     const takes = typeof step.take === 'string' ? [step.take] : step.take;
     const { except = [], ...rest } = step;
@@ -180,23 +179,22 @@ export function remove(
       takesOf(step).some((take) => take.endsWith('/**') && covers(take, file));
     if (steps.some((step) => !leftOut(step) && takesOf(step).some((take) => covers(take, file))))
       users.push(object.id);
-    if (!own) notes.push(`sources/${OWN}/${file} stays; --own deletes it too`);
-    else if (users.length)
-      notes.push(`sources/${OWN}/${file} stays, ${users.slice(0, 3).join(', ')} uses it`);
+    if (!own) notes.push(`${ownName(file)} stays; --own deletes it too`);
+    else if (users.length) notes.push(`${ownName(file)} stays, ${users.slice(0, 3).join(', ')} uses it`);
     else {
       doomed.push(file);
       steps = steps.map((step) => {
         if (!leftOut(step)) return step;
-        const { except, ...rest } = step as Step & { take: string; except: string[] };
-        const left = except.filter((item) => !same(rest.take.slice(0, -2) + item, file));
+        const { except, ...rest } = step as Step & { from: string; take: string; except: string[] };
+        const left = except.filter((item) => !same(`${rest.from}:${rest.take.slice(0, -2)}${item}`, file));
         return { ...rest, ...(left.length ? { except: left } : {}) } as Step;
       });
-      notes.push(`sources/${OWN}/${file} was deleted`);
+      notes.push(`${ownName(file)} was deleted`);
     }
   }
 
   const named = namesIn(root, status, removed);
-  for (const file of doomed) rmSync(join(root, 'sources', OWN, file));
+  for (const file of doomed) rmSync(sources.ownFile(file));
   const next = writeObject(root, object.id, steps, object);
   if (doomed.length) sources.reopenOwn();
   lockObject(root, object.id, steps.length ? resolveObject(root, next, sources) : []);

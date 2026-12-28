@@ -8,7 +8,7 @@
     {
       "frames": "cr_hum_body_77_variant705.bmd",
       "take": "sprites/egypt/cr_hum_body_77_variant705.bmd",
-      "from": "open-northland",
+      "from": "open-northland-assets",
       "map": [
         "106-165 = 0-59",
         "812 = 60"

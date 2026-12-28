@@ -5,8 +5,6 @@
 
 # Binary assets - never end-of-line converted.
 *.png binary
-*.bmd binary
-*.pcx binary
 *.webp binary
 *.gz binary
 *.blend binary

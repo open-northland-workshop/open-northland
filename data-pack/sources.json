@@ -104,6 +104,14 @@
     }
   },
   {
+    "id": "open-northland-assets",
+    "title": "Open Northland: the project's own graphics (a private repository until their rights are settled)",
+    "identify": {
+      "path": "open-northland-source.txt",
+      "sha256": "e66e8770bdff19b9e3d7bf26676c5fd7404ec3c2f3974b6a7dbfa07564632192"
+    }
+  },
+  {
     "id": "open-northland-restricted-assets",
     "title": "Open Northland: assets of restricted or unsettled rights (the project's private repository)",
     "identify": {

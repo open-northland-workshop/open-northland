@@ -20,7 +20,7 @@ fixes, before and after the fix.
 `data-pack/` describes how the source data pack is made from games and mods each user supplies: which file
 comes from which source, and patches that hold the new values and not the replaced ones. `npm run pack --
 check` refuses a patch that repeats text or pixels of a source that is present. The project's own graphics in
-the games' formats are not tracked.
+the games' formats are kept elsewhere.
 
 The app bundles third-party typefaces in `packages/app/public/fonts/`: Alegreya Sans, Alegreya Sans SC,
 Cinzel and Noto Sans SC, under the SIL Open Font License 1.1. Their licence texts sit beside them as
