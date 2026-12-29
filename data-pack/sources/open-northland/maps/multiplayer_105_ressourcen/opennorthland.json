@@ -5,5 +5,12 @@
     "name": 90100,
     "detail": 0
   },
-  "game": "northland"
+  "game": "northland",
+  "traits": {
+    "style": "economic",
+    "resources": "medium",
+    "terrain": "land",
+    "nation": "viking",
+    "year": 2002
+  }
 }

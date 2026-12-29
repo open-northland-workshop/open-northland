@@ -1,0 +1,48 @@
+{
+  "steps": [
+    {
+      "take": [
+        "CnModMaps/Battle_for_the_Four_Hills_MULTIPLAYER/text/eng/briefings/0501.hlt",
+        "CnModMaps/Battle_for_the_Four_Hills_MULTIPLAYER/text/eng/briefings/0502.hlt",
+        "CnModMaps/Battle_for_the_Four_Hills_MULTIPLAYER/text/eng/briefings/0503.hlt",
+        "CnModMaps/Battle_for_the_Four_Hills_MULTIPLAYER/text/eng/briefings/0504.hlt",
+        "CnModMaps/Battle_for_the_Four_Hills_MULTIPLAYER/text/eng/briefings/0505.hlt"
+      ],
+      "from": "cnmod-1.3.2",
+      "to": "NADESZLA_JESIEN_SUB2/text/pol/briefings/"
+    },
+    {
+      "take": "CnModMaps/Arabskie Wyspy - wolna gra mieszana/text/eng/briefings/0500.hlt",
+      "from": "cnmod-1.3.2",
+      "to": "NADESZLA_JESIEN_SUB2/text/pol/briefings/"
+    },
+    {
+      "take": [
+        "CnModMaps/Arabskie Wyspy - wolna gra mieszana/text/eng/briefings/Fonts/font12.fnt",
+        "CnModMaps/Arabskie Wyspy - wolna gra mieszana/text/eng/briefings/Fonts/fonthead16bld.fnt"
+      ],
+      "from": "cnmod-1.3.2",
+      "to": "NADESZLA_JESIEN_SUB2/text/pol/briefings/Fonts/"
+    },
+    {
+      "take": "CnModMaps/Arabskie Wyspy - wolna gra mieszana/text/eng/briefings/Palettes/font_dark.pcx",
+      "from": "cnmod-1.3.2",
+      "to": "NADESZLA_JESIEN_SUB2/text/pol/briefings/Palettes/"
+    },
+    {
+      "take": "CnModMaps/BLEKINY_NURT/text/eng/briefings/Graphics/Hero_Dead_F.pcx",
+      "from": "cnmod-1.3.2",
+      "to": "NADESZLA_JESIEN_SUB2/text/pol/briefings/Graphics/"
+    },
+    {
+      "take": "maps/NADESZLA_JESIEN_SUB2/opennorthland.json",
+      "from": "open-northland",
+      "to": "NADESZLA_JESIEN_SUB2/"
+    },
+    {
+      "take": "maps/maps/community/NADESZLA_JESIEN_SUB2/**",
+      "from": "open-northland-restricted-assets",
+      "to": "NADESZLA_JESIEN_SUB2/"
+    }
+  ]
+}

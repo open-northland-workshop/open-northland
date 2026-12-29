@@ -1,4 +1,10 @@
 {
   "version": 1,
-  "author": "StachuMMV"
+  "author": "StachuMMV",
+  "traits": {
+    "style": "story",
+    "terrain": "islands",
+    "nation": "viking",
+    "year": 2024
+  }
 }

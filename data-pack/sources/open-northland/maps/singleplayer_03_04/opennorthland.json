@@ -1,4 +1,10 @@
 {
   "version": 1,
-  "game": "wonder"
+  "game": "wonder",
+  "traits": {
+    "style": "story",
+    "terrain": "islands",
+    "nation": "viking",
+    "year": 2003
+  }
 }

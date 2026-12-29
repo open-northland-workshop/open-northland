@@ -1,4 +1,11 @@
 {
   "version": 1,
-  "author": "Ares & Jozenkow"
+  "author": "Ares & Joz",
+  "traits": {
+    "style": "coop",
+    "resources": "high",
+    "terrain": "land",
+    "nation": "viking",
+    "year": 2024
+  }
 }

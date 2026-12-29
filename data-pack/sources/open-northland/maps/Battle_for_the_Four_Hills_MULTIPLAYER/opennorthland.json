@@ -1,4 +1,11 @@
 {
   "version": 1,
-  "author": "Jaymer"
+  "author": "Jaymer",
+  "traits": {
+    "style": "military",
+    "resources": "low",
+    "terrain": "land",
+    "nation": "viking",
+    "year": 2021
+  }
 }

@@ -1,4 +1,11 @@
 {
   "version": 1,
-  "author": "Mikulus"
+  "author": "Mikulus",
+  "traits": {
+    "style": "military",
+    "resources": "high",
+    "terrain": "land",
+    "nation": "viking",
+    "year": 2024
+  }
 }

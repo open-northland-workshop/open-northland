@@ -6,6 +6,7 @@
 import { campaignPictures } from './campaign-pictures.ts';
 import { cultures1Sprites } from './cultures1-sprites.ts';
 import { film } from './film.ts';
+import { frameShades } from './frame-shades.ts';
 import { groundRepairs } from './ground-repairs.ts';
 import { mapText } from './map-text.ts';
 import { stoneGate } from './stone-gate.ts';
@@ -24,6 +25,7 @@ export const programs: Readonly<Record<string, Program>> = {
   'campaign-pictures': campaignPictures,
   'cultures1-sprites': cultures1Sprites,
   film,
+  'frame-shades': frameShades,
   'ground-repairs': groundRepairs,
   'map-text': (files) => mapText(files.only()),
   'stone-gate': stoneGate,

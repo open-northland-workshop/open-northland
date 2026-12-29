@@ -5,5 +5,12 @@
     "name": 90100,
     "detail": 2
   },
-  "game": "asgard"
+  "game": "asgard",
+  "traits": {
+    "style": "economic",
+    "resources": "medium",
+    "terrain": "land",
+    "nation": "viking",
+    "year": 2002
+  }
 }

@@ -4,6 +4,11 @@
       "take": "CnModMaps/Zgielk2/**",
       "from": "cnmod-1.3.2",
       "to": "Zgielk2/"
+    },
+    {
+      "take": "maps/Zgielk2/opennorthland.json",
+      "from": "open-northland",
+      "to": "Zgielk2/"
     }
   ]
 }

@@ -16,6 +16,8 @@ export interface CampaignPictures {
   readonly palette: string;
   /** File names of single frames, such as `"map": 2`. */
   readonly frames?: Readonly<Record<string, number>>;
+  /** Cut out of single frames: from row `top` down, the columns of each row, such as `40-52,60-90`. */
+  readonly holes?: Readonly<Record<string, { readonly top: number; readonly rows: string }>>;
   /** The dotted way into each stage from the second on: a frame each, or frames that each hold the way so far. */
   readonly routes?: { readonly mode: 'segments' | 'cumulative'; readonly frames: readonly number[] };
 }
@@ -36,6 +38,49 @@ function draw({ first, bobs }: Library, frame: number, palette: Uint8Array): Dra
     rgba[i * 4 + 3] = outside ? 0 : cover;
   }
   return { x, y, width, height, rgba };
+}
+
+/** How far one of the three passes that soften an edge reaches; together a blur of 0.7 pixels. */
+const REACH = 0.0976;
+const ONE = 2 ** 24;
+
+/** Softens a line of coverage once: each pixel with a little of its two neighbours. */
+function soften(line: Uint8Array): Uint8Array {
+  const own = Math.trunc(ONE / (REACH * 2 + 1));
+  const beside = Math.trunc((ONE - own) / 2);
+  const last = line.length - 1;
+  return line.map((value, i) =>
+    Math.trunc(
+      (value * own + (at(line, Math.max(i - 1, 0)) + at(line, Math.min(i + 1, last))) * beside + ONE / 2) /
+        ONE,
+    ),
+  );
+}
+
+/** The drawing with a hole whose edge is soft. */
+function cut({ width, height, rgba, ...place }: Drawing, top: number, rows: string): Drawing {
+  const hole = new Uint8Array(width * height);
+  for (const [i, row] of rows.split(' ').entries())
+    for (const part of row.split(',')) {
+      const [, first, last] = /^(\d+)-(\d+)$/.exec(part) ?? [];
+      if (!first || !last || Number(last) >= width || !(top + i < height))
+        throw new Error(`no columns ${part} to cut out of row ${top + i}`);
+      const start = (top + i) * width;
+      hole.fill(255, start + Number(first), start + Number(last) + 1);
+    }
+  for (let y = 0; y < height; y++) {
+    const line = hole.subarray(y * width, (y + 1) * width);
+    line.set(soften(soften(soften(line))));
+  }
+  for (let x = 0; x < width; x++) {
+    const line = soften(
+      soften(soften(Uint8Array.from({ length: height }, (_, y) => at(hole, y * width + x)))),
+    );
+    for (const [y, value] of line.entries()) hole[y * width + x] = value;
+  }
+  const out = rgba.slice();
+  for (const [i, gone] of hole.entries()) out[i * 4 + 3] = Math.round(at(rgba, i * 4 + 3) * (1 - gone / 255));
+  return { ...place, width, height, rgba: out };
 }
 
 /** What a drawing covers and the one before it does not, cut to its bounds. */
@@ -66,14 +111,18 @@ function added(now: Drawing, before?: Drawing): Drawing {
 
 /** Pictures of the campaign screen, as PNG, from the library the game's menu draws. */
 export function campaignPictures(files: Files, options: unknown): Map<string, Buffer> {
-  const { library, palette, frames, routes } = (options ?? {}) as CampaignPictures;
+  const { library, palette, frames, holes, routes } = (options ?? {}) as CampaignPictures;
   if (!library || !palette) throw new Error('expected a library and a palette');
   const bobs = readBmd(files.read(library));
   const colours = readPcx(files.read(palette)).palette;
   const out = new Map<string, Buffer>();
   const add = (name: string, { width, height, rgba }: Drawing) =>
     out.set(`${name}.png`, writePng(width, height, rgba));
-  for (const [name, frame] of Object.entries(frames ?? {})) add(name, draw(bobs, frame, colours));
+  for (const [name, frame] of Object.entries(frames ?? {})) {
+    const drawing = draw(bobs, frame, colours);
+    const hole = holes?.[name];
+    add(name, hole ? cut(drawing, hole.top, hole.rows) : drawing);
+  }
   let before: Drawing | undefined;
   for (const [i, frame] of (routes?.frames ?? []).entries()) {
     const now = draw(bobs, frame, colours);

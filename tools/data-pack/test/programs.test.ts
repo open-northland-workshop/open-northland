@@ -3,10 +3,14 @@ import assert from 'node:assert/strict';
 import { mkdtempSync, rmSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
+import { inflateSync } from 'node:zlib';
 import { test } from 'vitest';
 import { bobOf, COLOUR, MASK, type Picture, pictureOf, readBmd, writeBmd } from '../src/bmd.ts';
 import { kept } from '../src/cache.ts';
+import { campaignPictures } from '../steps/campaign-pictures.ts';
 import { audible } from '../steps/film.ts';
+import { frameShades } from '../steps/frame-shades.ts';
+import { writePcx } from '../steps/pcx.ts';
 import { stoneGate } from '../steps/stone-gate.ts';
 
 test('a silent tail is no part of a track, a pause is', () => {
@@ -92,4 +96,63 @@ test('a stone gate is the wall\u2019s pillars with the door between them, on bot
     () => stoneGate({ only: () => assert.fail(), read }, { ...options, wall: { h: 5 } }),
     /number of a frame: v/,
   );
+});
+
+const square = (side: number, colours: Uint8Array): Picture => ({
+  x: 0,
+  y: 0,
+  width: side,
+  height: side,
+  colours,
+  drawn: new Uint8Array(side * side).fill(1),
+});
+const filesOf = (files: Record<string, Buffer>, only?: Buffer) => ({
+  only: () => only as Buffer,
+  read: (path: string) => files[path] as Buffer,
+});
+
+test('only the named frames get other shades, and only of the named materials', () => {
+  const bob = bobOf(square(2, Uint8Array.of(16, 31, 32, 5)), COLOUR);
+  const library = writeBmd({ first: 10, bobs: [bob, bob, bob] });
+  const options = (shades: string, first = 11, last = 11) => ({
+    name: 'a.bmd',
+    first,
+    last,
+    shades: { 1: shades },
+  });
+  const shades = '3 1 2 3 4 5 6 7 8 9 10 11 12 13 14 14';
+  const made = readBmd(frameShades(filesOf({}, library), options(shades)).get('a.bmd') as Buffer);
+  assert.equal(made.first, 10);
+  assert.deepEqual(
+    made.bobs.map((one) => [...pictureOf(one).colours]),
+    [
+      [16, 31, 32, 5],
+      [19, 30, 32, 5],
+      [16, 31, 32, 5],
+    ],
+  );
+  assert.throws(() => frameShades(filesOf({}, library), options('1 2')), /expected 16 shades for the ramp 1/);
+  assert.throws(() => frameShades(filesOf({}, library), options(shades, 11, 13)), /no frames 11-13/);
+});
+
+test('a hole is cut out of a campaign picture with a soft edge', () => {
+  const palette = new Uint8Array(768).fill(9);
+  const files = filesOf({
+    'a.bmd': writeBmd({ first: 0, bobs: [bobOf(square(9, new Uint8Array(81).fill(1)), COLOUR)] }),
+    'a.pcx': writePcx({ width: 1, height: 1, pixels: new Uint8Array(1), palette }),
+  });
+  const picture = (rows: string) =>
+    campaignPictures(files, {
+      library: 'a.bmd',
+      palette: 'a.pcx',
+      frames: { map: 0 },
+      holes: { map: { top: 3, rows } },
+    }).get('map.png') as Buffer;
+  const png = picture('0-1,5-8 0-1,5-8 0-1,5-8 0-1,5-8 0-1,5-8 0-1,5-8');
+  const start = png.indexOf('IDAT') + 4;
+  const pixels = inflateSync(png.subarray(start, start + png.readUInt32BE(start - 8)));
+  const cover = (x: number, y: number) => pixels[y * 37 + 1 + x * 4 + 3] as number;
+  assert.deepEqual([cover(8, 8), cover(3, 0)], [0, 255]);
+  assert.ok(cover(5, 8) > 0 && cover(5, 8) < cover(4, 8) && cover(4, 8) < 255);
+  assert.throws(() => picture('0-9'), /no columns 0-9 to cut out of row 3/);
 });

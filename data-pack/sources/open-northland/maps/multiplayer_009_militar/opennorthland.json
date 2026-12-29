@@ -1,4 +1,11 @@
 {
   "version": 1,
-  "game": "asgard"
+  "game": "asgard",
+  "traits": {
+    "style": "military",
+    "resources": "low",
+    "terrain": "land",
+    "nation": "viking",
+    "year": 2002
+  }
 }

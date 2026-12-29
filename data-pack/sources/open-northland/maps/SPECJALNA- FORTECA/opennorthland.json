@@ -96,5 +96,13 @@
         "owner": 6
       }
     }
-  ]
+  ],
+  "author": "Funatics",
+  "traits": {
+    "style": "coop",
+    "resources": "high",
+    "terrain": "land",
+    "nation": "viking",
+    "year": 2002
+  }
 }

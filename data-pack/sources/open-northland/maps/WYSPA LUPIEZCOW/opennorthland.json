@@ -1,4 +1,11 @@
 {
   "version": 1,
-  "author": "Ares"
+  "author": "Ares",
+  "traits": {
+    "style": "military",
+    "resources": "high",
+    "terrain": "land",
+    "nation": "viking",
+    "year": 2024
+  }
 }

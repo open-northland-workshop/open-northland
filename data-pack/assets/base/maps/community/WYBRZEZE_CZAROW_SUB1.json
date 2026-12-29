@@ -9,6 +9,31 @@
       "take": "maps/WYBRZEZE_CZAROW_SUB1/opennorthland.json",
       "from": "open-northland",
       "to": "WYBRZEZE_CZAROW_SUB1/"
+    },
+    {
+      "patch": "WYBRZEZE_CZAROW_SUB1/staticobjects.inc",
+      "sha256": "4c54cf0296e6b1a730d3dcd94a8b091b4a6d6b632ff22d3ed9ec864651b09733",
+      "why": "Place half as many weresnakes, as the author's campaign edition 1.0.2 does.",
+      "edits": [
+        "@ 8-9  delete",
+        "@ 12-13  delete",
+        "@ 16-17  delete",
+        "@ 20-21  delete",
+        "@ 24-25  delete",
+        "@ 29-30  delete",
+        "@ 32-33  delete",
+        "@ 36-37  delete",
+        "@ 40-41  delete",
+        "@ 44-45  delete",
+        "@ 48-49  delete",
+        "@ 52-53  delete",
+        "@ 56-57  delete",
+        "@ 60-61  delete",
+        "@ 64-65  delete",
+        "@ 68-69  delete",
+        "@ 74  char 53 delete",
+        "@ 75-76  delete"
+      ]
     }
   ]
 }

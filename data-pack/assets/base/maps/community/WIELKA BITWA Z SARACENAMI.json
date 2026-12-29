@@ -13,6 +13,11 @@
         "briefings/briefings.txt",
         "strings.cif"
       ]
+    },
+    {
+      "take": "maps/WIELKA BITWA Z SARACENAMI/opennorthland.json",
+      "from": "open-northland",
+      "to": "WIELKA BITWA Z SARACENAMI/"
     }
   ]
 }

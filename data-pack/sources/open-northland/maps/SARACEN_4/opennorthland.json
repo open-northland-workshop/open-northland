@@ -1,4 +1,10 @@
 {
   "version": 1,
-  "author": "Jozenkow"
+  "author": "Joz",
+  "traits": {
+    "style": "story",
+    "terrain": "land",
+    "nation": "saracen",
+    "year": 2017
+  }
 }

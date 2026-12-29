@@ -1,4 +1,10 @@
 {
   "version": 1,
-  "game": "northland"
+  "game": "northland",
+  "traits": {
+    "style": "story",
+    "terrain": "islands",
+    "nation": "viking",
+    "year": 2002
+  }
 }

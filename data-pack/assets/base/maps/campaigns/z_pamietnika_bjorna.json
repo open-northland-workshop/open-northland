@@ -1,0 +1,8 @@
+{
+  "steps": [
+    {
+      "take": "maps/maps/campaigns/z_pamietnika_bjorna.zip",
+      "from": "open-northland-restricted-assets"
+    }
+  ]
+}

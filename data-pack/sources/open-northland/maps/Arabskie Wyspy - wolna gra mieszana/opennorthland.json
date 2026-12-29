@@ -1,4 +1,11 @@
 {
   "version": 1,
-  "author": "Emilando - Knut"
+  "author": "StachuMMV",
+  "traits": {
+    "style": "economic",
+    "resources": "high",
+    "terrain": "islands",
+    "nation": "several",
+    "year": 2019
+  }
 }

@@ -1,4 +1,11 @@
 {
   "version": 1,
-  "game": "wonder"
+  "game": "wonder",
+  "traits": {
+    "style": "coop",
+    "resources": "low",
+    "terrain": "land",
+    "nation": "viking",
+    "year": 2003
+  }
 }

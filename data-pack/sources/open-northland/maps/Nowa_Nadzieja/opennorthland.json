@@ -1,4 +1,10 @@
 {
   "version": 1,
-  "author": "Joz"
+  "author": "Joz",
+  "traits": {
+    "style": "economic",
+    "terrain": "land",
+    "nation": "several",
+    "year": 2025
+  }
 }

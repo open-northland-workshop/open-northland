@@ -164,7 +164,8 @@ below `assets/`. Steps run in order.
 | `map-text` | `map.ini` and its five includes from a packed `map.cif` |
 | `strings-text` | `strings.ini` from a packed `strings.cif` |
 | `cultures1-sprites` | a sprite library, its shadows and its palette from objects of Cultures 1. `with` gives its `name` and `frames`, each `<library> <bob> <palette> <x> <y>` |
-| `campaign-pictures` | the campaign screen's map, title logos and route pieces as PNG, from the library the game's menu draws. `with` gives the `library`, the `palette`, `frames` by file name and `routes` |
+| `campaign-pictures` | the campaign screen's map, title logos and route pieces as PNG, from the library the game's menu draws. `with` gives the `library`, the `palette`, `frames` by file name, `holes` to cut out of them and `routes` |
+| `frame-shades` | a sprite library, `name`, whose frames `first` to `last` have other shades of the same materials. `shades` gives for a ramp of 16 palette colours the new shade of each |
 | `ground-repairs` | ground pages joined at their block edges, edges in the colour of their ground, an edge for deep water and masks without their dirty column, all from the game's own pixels. `with` lists them |
 
 What a program made from a `folder/**` is kept in `.cache/` until the code, the options or a file it read changes.

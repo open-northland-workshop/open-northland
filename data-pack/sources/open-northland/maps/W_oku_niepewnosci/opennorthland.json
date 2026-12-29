@@ -1,4 +1,11 @@
 {
   "version": 1,
-  "author": "Dzejkaci"
+  "author": "Dzejkaci",
+  "traits": {
+    "style": "military",
+    "resources": "high",
+    "terrain": "land",
+    "nation": "several",
+    "year": 2017
+  }
 }

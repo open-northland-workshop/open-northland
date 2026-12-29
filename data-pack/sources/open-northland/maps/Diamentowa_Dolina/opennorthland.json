@@ -1,4 +1,11 @@
 {
   "version": 1,
-  "author": "Joz"
+  "author": "Joz",
+  "traits": {
+    "style": "military",
+    "resources": "high",
+    "terrain": "land",
+    "nation": "viking",
+    "year": 2025
+  }
 }

@@ -1,4 +1,11 @@
 {
   "version": 1,
-  "author": "Proszak"
+  "author": "Proszak",
+  "traits": {
+    "style": "coop",
+    "resources": "low",
+    "terrain": "islands",
+    "nation": "viking",
+    "year": 2023
+  }
 }

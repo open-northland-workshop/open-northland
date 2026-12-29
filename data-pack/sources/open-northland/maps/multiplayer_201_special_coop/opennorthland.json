@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "author": "Funatics",
+  "traits": {
+    "style": "coop",
+    "resources": "low",
+    "terrain": "land",
+    "nation": "viking",
+    "year": 2003
+  }
+}

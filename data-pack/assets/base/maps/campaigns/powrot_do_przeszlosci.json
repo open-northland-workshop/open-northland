@@ -1,0 +1,8 @@
+{
+  "steps": [
+    {
+      "take": "maps/maps/campaigns/powrot_do_przeszlosci.zip",
+      "from": "open-northland-restricted-assets"
+    }
+  ]
+}

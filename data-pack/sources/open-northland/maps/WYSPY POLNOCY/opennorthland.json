@@ -1,4 +1,11 @@
 {
   "version": 1,
-  "author": "Jozenkow"
+  "author": "Joz",
+  "traits": {
+    "style": "economic",
+    "resources": "medium",
+    "terrain": "islands",
+    "nation": "viking",
+    "year": 2017
+  }
 }

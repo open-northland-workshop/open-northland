@@ -1,4 +1,11 @@
 {
   "version": 1,
-  "author": "Ares & Jozenkow"
+  "author": "Ares & Joz",
+  "traits": {
+    "style": "military",
+    "resources": "low",
+    "terrain": "land",
+    "nation": "several",
+    "year": 2017
+  }
 }

@@ -1,4 +1,10 @@
 {
   "version": 1,
-  "game": "wonder"
+  "game": "wonder",
+  "traits": {
+    "style": "economic",
+    "terrain": "land",
+    "nation": "viking",
+    "year": 2003
+  }
 }

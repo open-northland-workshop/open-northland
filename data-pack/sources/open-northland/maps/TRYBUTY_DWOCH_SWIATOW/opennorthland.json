@@ -1,4 +1,11 @@
 {
   "version": 1,
-  "author": "Mikulus"
+  "author": "Mikulus",
+  "traits": {
+    "style": "coop",
+    "resources": "medium",
+    "terrain": "land",
+    "nation": "viking",
+    "year": 2023
+  }
 }

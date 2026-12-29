@@ -1,4 +1,10 @@
 {
   "version": 1,
-  "author": "Jozenkow"
+  "author": "Joz",
+  "traits": {
+    "style": "speedrun",
+    "terrain": "land",
+    "nation": "viking",
+    "year": 2022
+  }
 }

@@ -1,4 +1,11 @@
 {
   "version": 1,
-  "author": "Zohanowaty & Jozenkow"
+  "author": "Zohanowaty & Joz",
+  "traits": {
+    "style": "survival",
+    "resources": "low",
+    "terrain": "land",
+    "nation": "viking",
+    "year": 2020
+  }
 }

@@ -1,4 +1,11 @@
 {
   "version": 1,
-  "author": "Proszak"
+  "author": "Proszak",
+  "traits": {
+    "style": "economic",
+    "resources": "high",
+    "terrain": "land",
+    "nation": "viking",
+    "year": 2016
+  }
 }

@@ -1,4 +1,11 @@
 {
   "version": 1,
-  "author": "Zohanowaty"
+  "author": "Zohanowaty",
+  "traits": {
+    "style": "race",
+    "resources": "low",
+    "terrain": "land",
+    "nation": "viking",
+    "year": 2024
+  }
 }

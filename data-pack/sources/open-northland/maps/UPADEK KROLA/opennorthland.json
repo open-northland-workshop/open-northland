@@ -1,4 +1,10 @@
 {
   "version": 1,
-  "author": "Ares"
+  "author": "Ares",
+  "traits": {
+    "style": "story",
+    "terrain": "land",
+    "nation": "saracen",
+    "year": 2020
+  }
 }
